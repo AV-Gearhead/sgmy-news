@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:16:26.797531+00:00",
+ "updated": "2026-12-25T21:26:28.753650+00:00",
  "sources": [
   {
    "name": "Gov.sg (all SG agencies)",
@@ -38,14 +38,13 @@
   },
   {
    "name": "Gov.my (all MY agencies)",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Bernama (state news agency)",
    "ok": true,
-   "count": 93
+   "count": 95
   },
   {
    "name": "The Star",
@@ -95,12 +94,228 @@
  ],
  "stories": [
   {
+   "id": "771e47698c5fbb6c",
+   "title": "Deep Dive - Best of: Living next door to conflict - Finding a way out of neighbour disputes",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDZsRks3R3hsYWFqSnR1b2l0OEJMME9Va2hSUF84T0hOeW5lb1NiRGNIT0Y5bW96YXIzVTVreVltZGplVzJMbWRKS293VGdFb2xockVPSWQ2cEh2SGd2ejhYM3R4SGxzaEdnLWMzSGd2TXFaZUg3WWc0SG1jaXlpWk1BQXFiRzU1aGZtT1BiR1VkdEQ5ejdYLXAyUGdhQXVYeGNQRC1td3ZwNGpKeDVWSlVaVVY5V0Y5b2VEWVowYw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T21:21:29+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "eea66a7e4d09a53a",
+   "title": "Money Talks - Best Of: S$100,000 a month in passive income - how does he do it?",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUpsWnVFaFhGczJyYTlXRFlhUmJ6QmNaMHNSU3FVZWk2T2xqT2Uyc1d3SWthSGdIeVRibll6d1ZRYi04cHlmN0RNUC10REtoU2NiWXpKWDI0QXViNG9PQl9hei1KNnN5WlIyeFBTVjB2eVR5T0lSZ1hKLWhoRnIwQkhqY0JNLXNSaC1sdUJ4eHRzZEFwaGpDSzB0cDcxTHI1WjZRZS16NHJwVV9QX3I3RHNpcw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:58:25+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "ef13207b5c575a67",
+   "title": "Teknologi baharu tidak harus mengatasi nilai kemanusiaan – Raja Charles III",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWF9SdmVmYkI5TVpzZXotbWJhSHpXNVN2TG9CUVpvTFBHT2tKTWJxVF9MbzR6eHA4c3ZHeWFmOWJPaEkwYVprd3N4VU12elhrRWc5UFVQMlpyZ2dXRnpkOWFWZ2N5OV9WWGtrUmpfVDQzSlpKbTl1UDBuUTlGRmZ3eTBUaFRydURTVk1wLU1iVy1oT0NSZkxZbUZfQnVQSXR3NjJwM0lwb2VsbkNkdDNRaFI1aDhPSVBROTlIWTdKS0liRVotRXg4WXV3UnVQS0IyWE1Ic3AtVDlzaTdMZGc?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:50:30+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "a711b707dcfdb1b2",
+   "title": "Tiga maut dalam serangan dron di timur Sudan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPODBvbkZOX1BYUzNWZGhBemxCb1RKc2VjQjJqQU1RQjlDbFMxLVQxcjZqRDd4M25pajNtYnFUQzJQcGNiUmVtOUkyTUJ5YUVIX3pnR2QzbU16WTVicVJ6bE01YmxFTDdDTFQwc0RoZ1NfTWZtOTFrQm50dGplREVOVGZtTm9ramxmYW9VbnhraWZ3Rkc0RnVJelRoZW5Pb0pndDVoTndtMkRqQ29ZS3d3NEgwdVRPYUU?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:10:29+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "fatal"
+  },
+  {
+   "id": "1585e4672e0870f3",
+   "title": "CNA Correspondent - Best of: The politics of borders - Who decides where countries end?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmtRMHRkT05xYzJFdnhabk94cldqN3pEWl96Y25KNUlvSkRQQ29ITjVYVHRzRXBvYTNrd3dPYmtFZ1ZUd3U2dk12SFRQbEJfbUd5YlFQS2UwbVJKM3lKaHIwOTVZYlM1UXBWa1BhWnBrTFU1UllPWGpETjZtOXRYYzB0QjE0YWFoSGVDLVBQSm94WUxYdFczQjZiYncwbHlfQW91cWVoMEt5bEtVckVRRkJ4M3A0cFFQV3c?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:06:14+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "7c7e0fe183a3cd5b",
+   "title": "Brazil swelters under intense Christmas Day heatwave",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGpiTWRwNXRucDdDYTNVWXZHNDFhQm9QYmtBdVJudmN3RXdQZTlfSUs3QkhfN3BWRFJhQkJFR3JQQTJmbkxaZElkSFF1QVRjXzJfbHUtQkdibUtJRVpoTmdjekxSTVNMUVdQQm53ay0xY21qd2lhX2NlUjlGX3ZOOTl4bGV0WTBuNGRob2hCcWY?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:06:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "22d00bede8e49884",
+   "title": "45 vehicles damaged, 21 people injured after bus rampage on expressways",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHVlQWphYlFGaHBpckN5MnlUWFJqV1Jod0huWUtvSF81WVF0U1QxZzRFZUZISkpSaHljYWFqaVN0ZWZKb0daOHI4dUZ2bVBNbUpfcUItVlQzbGJ3bWphbGZoNHdFNjdtU0k1MU1yemwtRmtMcm1FQjg2bkRBYWpIQXV1M0VtRXJyVmp2N1Z1bmJDSWxmeEZxT0w1UGxmR042Z1hiWTBkakdBMzVGVGlNVmNWeGM?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T20:03:54+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "19186161f788377e",
+   "title": "Penyelenggaraan Sistem Pada 26 Disember 2026",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZV9iYkhTSEYxaHhZOW1HaFE0SHhhZHJ4LUYzaUNQbzJ4SUxmX1JjU1BUR2lYbDV2THM3TERnWmlGcEw4bW9IMzB5V3NWaWJqNktPZWpvR0l0MnNQZVdNVWtBYm05NG1HLV9XbDZwMA?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T19:53:03+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "767386de772dd040",
+   "title": "478 suspek ditahan dalam operasi banteras penipuan telekomunikasi",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1BUMC1yX3FwZ2pZNWhJRWRGRnlDZ0JCNXhtcGJwOU1CaTNGM1YwUUQ0NS10QW9Qck5Cdy1WaEszVHpnWi1pdmQ0SVEyQWlzYTBYRnV6OFpCUW9tWDdmS2gyc1RYYjRyTHJoQTN1WkVZclZoV2dmR2ZYRXdZMVFMaWdRZ3FrSFVTdnN3amJ5SnE4MktERS1iSlA4cmZoWGJLdkFfZTh6R2NRaXhTR2FLV3UtZWllc2l5X05XZW96Sks4QTJfQ0FnWDB3cW1NUTlOUlJJ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T19:05:46+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "4c4443859b9ab04b",
+   "title": "Miami Heat dancer says she is doing well after collapse video goes viral",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1NzS1Bzbml5QzhGOThseEVaNHBNdnJpV1pvY2I2cDFUdXRINUgwdnFfN21ndzUxdVFTOWdzNkhxa2M0a3hIeEN6amI2bExtMFRXNDZ5RGlyU3hDZTZHVkQwRDRmVDlqLVh5MEdic2RfVzZlTFh6ZUFlR1BtTVdvTktodnZHZlg1d3B0ampMU0tySVdOWGV2MjQ1LURYaTgyVW5FQ0tLMk9IOHkwLUhSemMwckhlc0VCOGc?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T18:33:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "3b5e3c9dfb6b51ac",
+   "title": "The Star | Malaysia News: National, Regional and World News",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T18:27:24+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "c77828f794cc17ca",
+   "title": "Social Work Intern - Family Development Division",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kak5QTTNHdzJWMFFNYWEzNGpiNlVITkwyanlJZTFRV1RzcXQ0S3VCNWZjSmlYYnRubnY2X2JkcmlKVXc2dVhxS2QtX3dxWmttLWF4c1Ezcw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T18:19:28+00:00",
+   "source": "Gov.sg (all SG agencies)",
+   "country": "SG",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "0640d4632a5c2d3b",
+   "title": "Bank Pusat Brunei tingkat kewaspadaan keselamatan siber sektor kewangan",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd0xVWVRBeTdDN3piTXJ1TUlJUmpnY2Z0TEh1WnZkY09aOVY2VVFmWnFBdnMtNmRPU3VaYmx5UmVQeVhVcng5RV9ja2FwQ3lNcWNsUVlqZWprMnczdi1laXAweE5hU0Y5aGlBdXFSYk0tVHNJMkVFUzN6dGZhMGg5MEhCWkJPTXJyV2tvRFZnYnFES0l2cTl4OGR6UUFCdHVURUtPRTBnRVJsS2Z1WEJnLWpSTjFTZUdURHlObEN5TTdRZngzVlowQjh5SmIwVE9xTjNNSUttVEgwdmM?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T17:58:39+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "2e17a1be2ecc123b",
+   "title": "India cadang akauntabiliti lebih ketat bagi platform digital",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0FMWFptV3g1bUVHaUl5N0k4NXFlcDdKeWY2RzZqUFh3ZEhhVFA2SHVGdkhwb3c2ZDIzVHQyeVNNZ1k1VXNjUkJUckJrSmJpMGNwcjNtLWROZ2JJeFBkb1pMaUVPaVRSbk9ZVklNNVhFZmFvTWNra0d6dTVYZ0JlcUtMY3k1ZEk2XzhoeVY2NjEwbFZGc0JEMUNsVjFTTEFiM1B5dW5mWlBRajJtUG9oTkV6UW9WdlJhaEVWZ2ZzZGJFU2FqOGE1Y1p3c1E?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T17:44:26+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "efb154bdcae053fc",
+   "title": "Ku Nan’s son joins Selangor Wawasan",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ku-nan-s-son-joins-selangor-wawasan",
+   "snippet": "Tengku Daud Shah Tengku Adnan was registered as a member of Wawasan’s Sungai Buloh division today.",
+   "published": "2026-12-25T16:14:10+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "b652eacc424add37",
+   "title": "Anak Tengku Adnan Mansor sertai Wawasan",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/anak-tengku-adnan-mansor-sertai-wawasan",
+   "snippet": "Wawasan Selangor kata penyertaan Tengku Daud Shah membuka ruang kepada penyertaan golongan profesional.",
+   "published": "2026-12-25T16:07:58+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "4727f26ddd3b5c04",
    "title": "Aduan Istana Kelantan, JPJ gempur geng lumba haram",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQandRb2VsU1BNN011MzZ4alFkTHpMTTM5SWVJSzM0V1BPNmtwNHEtTmp6bVg4LXJOa3MwLS1OcVZ3cVNIVldDczRSbWtXVmFzMzFFc1E0Uzc5c0diS1QzVm54cER1QWxUMUx1QkU5bm1BcTgtSC1nSklHeVZlMDFxV2RSUGJ4amxPT212REJ6R3F3SEJpaE5KaGxQQVY3NjBIb2ZSRzVn0gGrAUFVX3lxTE02Z1phTUJmc0h1amJGOWFzbGZNSFg4UVd4dHdsQ1N1WlhUaEhmRlZiR0hhNC1IaFBfdFdTMnQyb0dIMTJ2MzV4NzUwN1RwQm02MmZ2OWJKblJrU0hVeGF0ck0tWTVHTG5XeWtteTZoTWozY3lZODI5S1F6MC1FNGx6NUhmRDdwRFRGY01FdXdxNGpXb1RNdE10UC1aUDlNYWNia3JSa3MzMjJ6bw?oc=5",
    "snippet": "",
    "published": "2026-12-25T16:07:33+00:00",
    "source": "Berita Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "6f87e005fa46fb0f",
+   "title": "King Charles III says new technology must not ‘eclipse’ our humanity",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
+   "snippet": "New technologies are developing faster than ever, but they could never replicate the 'fundamental force of compassion and selflessness' taught by all the great…",
+   "published": "2026-12-25T16:07:30+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "4d05e33934e6c9e7",
+   "title": "Rohingya tunggang motosikal tanpa lesen, beri alasan bawa anak ke klinik | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMjNWTHZ5RGFHT1ROdnc5STdRdkJVMnFyLVYzV19RcnNOY3FSYXJlMm1GX0RleTJKZ2tuVGlHU1VYZVg0b2JCcGdaMGFUay1HbWZEclZtcV9JYUVZVkplTFRfQUZXZmxHcElMajlnLTRjYnFpQlVBaEUwVFFsQUVKcGlMTFQwUTlLU2RaYnNBdTZvejY5RC01YXFmTUppRHNwWVI5TEVvUHozZEl4cWZUVzdGaFpLUDZxOXdxZE1uem1CZVVQRllJSzBNdVLSAVxBVV95cUxQWTA4N0U2QmZWbFZRSkMzbmM3TXF2M2xFd3ppb3J5VENUdER3TkpQaDNQMDdtak1NNFVXOThFZTAxYV80VFpVZnB1VjV0MWZNdWdQLWE5aVlJdDN1NQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T15:59:00+00:00",
+   "source": "Sinar Harian",
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
@@ -119,13 +334,49 @@
    "severity": "other"
   },
   {
-   "id": "1585e4672e0870f3",
-   "title": "CNA Correspondent - Best of: The politics of borders - Who decides where countries end?",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmtRMHRkT05xYzJFdnhabk94cldqN3pEWl96Y25KNUlvSkRQQ29ITjVYVHRzRXBvYTNrd3dPYmtFZ1ZUd3U2dk12SFRQbEJfbUd5YlFQS2UwbVJKM3lKaHIwOTVZYlM1UXBWa1BhWnBrTFU1UllPWGpETjZtOXRYYzB0QjE0YWFoSGVDLVBQSm94WUxYdFczQjZiYncwbHlfQW91cWVoMEt5bEtVckVRRkJ4M3A0cFFQV3c?oc=5",
+   "id": "cc2c68444797ad56",
+   "title": "英王圣诞致辞 科技再耀眼 不能遮 人性光辉",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSjdZUWdoTnJ2cDZQS3YwYWxWZG11d1hOaGV6UVVEUFFnakd3RjNCektLdXNfVVNRVEo3a1FlTUN4bnZtSE0yb29VY3RTdUFyMVppUzhVQVA4ZDF6VG5OOGNyM0Zzc25lTXd5dl9Yekp6Z2lKREg5Z1BfbFQ4d29SRHJ0YlN2Z0JOQmxDUWowNE5LWlRwZ1dJOGdNdmNXSF9xaUxGN1FyeU9oRDJ0dGdNM04takszXzJ2SERvdWZMZkt3bW0xRjFUN3BDaDl0ajFyVDNMTWhXU1BnMDVubWdUb01tTjNFdVdzdGF2NWxZQ0FtdEZuNzZ6YXU0ZkVBOGlxMFZaVVRkclFUd2JPNkdGd1d3VEVDNzFxQWJFZlRWZzJ0Sm5UZVd3a25BcGgzdw?oc=5",
    "snippet": "",
-   "published": "2026-12-25T15:36:14+00:00",
-   "source": "CNA",
-   "country": "SG",
+   "published": "2026-12-25T15:52:14+00:00",
+   "source": "China Press",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "ce49a1f8bd8a3dcf",
+   "title": "China vows to retaliate against US chip export controls",
+   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
+   "snippet": "Beijing warned that the legislation, which tightens controls on semiconductor chips and chip-making equipment, would cause major upheaval in global production…",
+   "published": "2026-12-25T15:46:45+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "9e5ee5cbd6c7201d",
+   "title": "Operasi padam api Kayu Madang masuk hari ke-10",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/operasi-padam-api-kayu-madang-masuk-hari-ke-10",
+   "snippet": "Bomba berkata 0.85 hektar daripada keseluruhan lapan hektar tapak pelupusan sampah Kayu Madang masih terbakar.",
+   "published": "2026-12-25T15:45:35+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "975253333635b933",
+   "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/pope-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
+   "snippet": "Pope Leo XIV called for an end to the 'darkness of humanity', while highlighting the growing civilian toll in Ukraine and insufficient humanitarian aid in Gaza.",
+   "published": "2026-12-25T15:33:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
    "group": "non-gov",
    "lang": "en",
    "severity": "other"
@@ -143,12 +394,36 @@
    "severity": "other"
   },
   {
+   "id": "3fb73f1a1f93b15c",
+   "title": "Christmas rice distribution rumour sparks deadly crush in Nigeria, killing 19",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/christmas-rice-distribution-rumour-sparks-deadly-crush-in-nigeria-killing-19",
+   "snippet": "A senator who had organised similar Christmas Day distributions in previous years was being questioned, according to the Cross River State police spokesman.",
+   "published": "2026-12-25T15:28:24+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "364d433e5d2a27b7",
    "title": "Aduan dari Istana Kelantan, JPJ gempur geng lumba haram",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkJtTWZoMlVGck5wbTN2TGsxcUVyaTJMel9CNGhfVFRUbnNoLWhaMVJiWkNlT1RORE56YTgyQkVpV19HblNSYUpoVTFGbUdKVkNPUm9XQXBDQmJzR1BTNldqSU50Qy1IX2xHMUlwRFVpaUlTZGpGZUZyT0JvQ0ZZVmRLUkdOZDRtNUYzMUszVThCbXpjYXJzTVlaMi05V0d6Vjh1M0VvTDLSAa4BQVVfeXFMTjVkQWZfTWg4OUNkUGNoUzVXMG1uLVp0NWFlbnFUU0c1UWt3cXZoVVBaTU5YOEJieXd3Zmh5N253aEVfMElMU0diQlFUOFNzS2pQQlpyQkFxb2RFZkFQRkNXVjB4b0t6VFl2WnJTTVBRVDYwT2xuTzN5Unl3TVlUamluWDBtN0U1SGF0ZjFIYXpzamVLandFSGRiMGdYNVFfWXNSRHlGOTBsNjdRWC1B?oc=5",
    "snippet": "",
    "published": "2026-12-25T15:27:59+00:00",
    "source": "Harian Metro",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "66f7458b269898d0",
+   "title": "Akmal Cadang Mohd Sany, Rayer Ganti Menteri BN - Berita Harian (BHarian Online)",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdEl4LVFrWTlMTm8zR2FKaWRTUklZb0stbHVhR2o5a1FQTlA2TUdFUlI2QnB6Skt2N2lMbW5vYTJCaUhpUzZVQ2VnMUlsZVFiRzlmc1VB?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T15:25:04+00:00",
+   "source": "Berita Harian",
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
@@ -167,15 +442,27 @@
    "severity": "other"
   },
   {
-   "id": "771e47698c5fbb6c",
-   "title": "Deep Dive - Best of: Living next door to conflict - Finding a way out of neighbour disputes",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDZsRks3R3hsYWFqSnR1b2l0OEJMME9Va2hSUF84T0hOeW5lb1NiRGNIT0Y5bW96YXIzVTVreVltZGplVzJMbWRKS293VGdFb2xockVPSWQ2cEh2SGd2ejhYM3R4SGxzaEdnLWMzSGd2TXFaZUg3WWc0SG1jaXlpWk1BQXFiRzU1aGZtT1BiR1VkdEQ5ejdYLXAyUGdhQXVYeGNQRC1td3ZwNGpKeDVWSlVaVVY5V0Y5b2VEWVowYw?oc=5",
+   "id": "cb1ba6217605544e",
+   "title": "HIDAP DIABETES, TAK BOLEH MAKAN NASI?",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzBneDdHRV9oamgyYlV6dkQzZFFkMFJieWExYm5RRDNDU2tuRW1kRVFrRFJ6VVp3a3VuaXRYNEJ1dktSOGVCS1h5WGR3Ni1HdUdCbkFvUXkxdHoxODdmUFRaNTlZQzhrRENPZXloMldZdmRHRWRrcXFVNzdMdFRjS0N2MXc1RjlsLTFXNzJqWU4wT0tucGJrZDFfNG5saGRDRVJWMHYxUTV0OEpNSWM2Zkh3ZGdia2lkcm1LOWVRZ01VblMzQTU4bU9jVQ?oc=5",
    "snippet": "",
-   "published": "2026-12-25T15:21:29+00:00",
-   "source": "CNA",
-   "country": "SG",
+   "published": "2026-12-25T15:21:00+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "40eb8cf787b59245",
+   "title": "Asyraf Wajdi minta ahli UMNO jangan serang Johari | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVU9hVTlUNlg1RXRhZVdvbGprV2pPSWhkdk1hRElham1ZYmd6Z0k0ODdNMXNOSlFPZXV2M3lta2xDaExzcVlXTFVrbHptZm8zaTVOYVllcnBucVJxTzRfQnVSUnRvQUlYWXNDeXB5eENIQXVIOUxxd0Rza1dHeFpPeFNKRVJBbkNpWUU2QVlZeEtyc2JIZE43SzJCNWVoRXVfeGhMUmRiQS1na0l6clZZ0gFcQVVfeXFMUEo2M1hRVXZDNjNWQ2lnQm5JaEpuYXZIRnVsQUVnRE9NWThYa29yeGhybU5DVWVnUjZkQ1ItR2M0azVzNXNJMl9oWjBpcG10UElCN2I3X1I4dEFMdFk?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T15:16:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
    "group": "non-gov",
-   "lang": "en",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -251,6 +538,18 @@
    "severity": "fatal"
   },
   {
+   "id": "c1aad5c0caca6d5e",
+   "title": "Sabah's sovereignty as part of Malaysia non-negotiable, says Mustapha",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQklMa18xVnBQUlVoUWR0Vk5HY2p3SE1kSkl4Z3FHN0ZGV0ZBUHNTV2ZfSkJnTXpDU0hNUDFHNXVRelVzZElNSGcwMFM0YU91Rmd2NFJBQmpKdFZ6OHhDaHZGczFlaGFNYjN3VzBJSGlTRVhoNUlLLUl3d29OWmtla25BTGNTeVlwTkl0RmhNYVY3UGk1Uzg4YUZzVldObUVseWtZUGZTbF9rdFRuc1hiUEFHUFV4X0l6ZjlMVw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T15:03:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "3a01f25b2d3e9477",
    "title": "'Perang' beregu lelaki rebut tiket Olimpik Los Angeles - Berita Harian (BHarian Online)",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UY0t5ZkFZQW5Xd0ZJdWI3WUNNZExUYmhZV2VKRmxqWnNsOGhuSTJoN0txQ0Jhd3YtTFBvMm5kT0VRb24tWkU3RmpTX1FRWVZXdk14ZEln?oc=5",
@@ -311,15 +610,15 @@
    "severity": "other"
   },
   {
-   "id": "eea66a7e4d09a53a",
-   "title": "Money Talks - Best Of: S$100,000 a month in passive income - how does he do it?",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUpsWnVFaFhGczJyYTlXRFlhUmJ6QmNaMHNSU3FVZWk2T2xqT2Uyc1d3SWthSGdIeVRibll6d1ZRYi04cHlmN0RNUC10REtoU2NiWXpKWDI0QXViNG9PQl9hei1KNnN5WlIyeFBTVjB2eVR5T0lSZ1hKLWhoRnIwQkhqY0JNLXNSaC1sdUJ4eHRzZEFwaGpDSzB0cDcxTHI1WjZRZS16NHJwVV9QX3I3RHNpcw?oc=5",
+   "id": "30bb05394914e794",
+   "title": "以独立人士上阵日拔州席 阿都查理遭公正党令7天内解释",
+   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQejJDV0hTRlduajRLVGhWN2hiY0N1RFRRcnVPV1dQaWlITndPYXdYazVMdmNEcVJLdkZjR0lTMG1JdHQ3WlNXOUN5NE1SQnYzT0xYekQzUk9SNDA5YWhoSWRMaS1RZmF3LVVrbjlOUjkxZ3lSR1ZBZm8ya1NsS2hUMVhkWDFPY2FQMXhWTEpXel8wdE12UHRGd3VFQUVEcUtlWlUxLWloWkNDNENuVUpJOVIwV2tBSlpwWUc4RkpVTlAzRjVSMzYzRHlYZlNodWlLSENmNm5BRE85Qkpxc0tFMFhZU21sR0JZdzhsVnBFZ2xhRXRlSTBVQzhrT214QnFNbUdndHVsR3RaV2dJZjVCX2RBUnpNbmViQ0RtM3NvdlBnOVFpLXNMVzZoZzBheUllQWQ3bEY5QWRnOS02djJKa0lSYlNXZ1pmc1dZMHdWNm9KOWkxemUxekRRX2o?oc=5",
    "snippet": "",
    "published": "2026-12-25T14:58:24+00:00",
-   "source": "CNA",
-   "country": "SG",
+   "source": "China Press",
+   "country": "MY",
    "group": "non-gov",
-   "lang": "en",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -327,7 +626,7 @@
    "title": "Firefighting efforts at Kayu Madang landfill in Kota Kinabalu enter 10th day",
    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firefighting-efforts-at-kayu-madang-landfill-in-kota-kinabalu-enter-10th-day",
    "snippet": "A 1ha portion of the 8.5ha affected area remains on fire, says the Sabah fire and rescue department.",
-   "published": "2026-12-25T14:55:13+00:00",
+   "published": "2026-12-25T14:55:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -359,30 +658,6 @@
    "severity": "other"
   },
   {
-   "id": "1e7fd5a475cebf73",
-   "title": "狮城有约 | 捐肾救妻 丈夫不离不弃",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHh1SW9nRlhqUEhnN3M3ak53eXJnYTVHQjlwZjNBZEpnaG1DSXY2WWJXaEw4aU16RHNuT2lMM2FKVXpuZ0E4ZHptSFBYcThfX0NyNl9iMjk0eDhyNVdIekVuWnJyQjBqRmJZbU1HbjlYUjMyOGxWOE02T2hqZnhJZjZB?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T14:44:59+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "466742324c5bb691",
-   "title": "Firemen rescue injured hiker at Cherok Tok Kun",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firemen-rescue-injured-hiker-at-cherok-tok-kun",
-   "snippet": "The 54-year-old woman has been taken to Bukit Mertajam Hospital for further treatment.",
-   "published": "2026-12-25T14:43:27+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "major"
-  },
-  {
    "id": "bd4ccb87329ffcdd",
    "title": "Christmas in Singapore brings communities together, with hopes for a more peaceful world",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWUxmX2Y4ZGF1YWpueGh1WnR5SDlYeFk3cHF2VVBPWXBpNmlzaTRWQV91eVJ5SVRrdDhIeVhTNFF3cVpBbk5qUklNd2pmb0RUUEpvLXIxMVlsUTlzbmJFVC1KZml5UXJnVHVMT1NYd1J3RzZ4M3RDaFZXLWMxeW9FdkFmMkR6dHRjN0lhOWtQb3FIX2otanU5NENXaEt3VFhVb054aFlpNHlpWEdHZmcxRUdkN2NqbTkwM21IZ0Fncw?oc=5",
@@ -395,11 +670,35 @@
    "severity": "other"
   },
   {
+   "id": "466742324c5bb691",
+   "title": "Firemen rescue injured hiker at Cherok Tok Kun",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firemen-rescue-injured-hiker-at-cherok-tok-kun",
+   "snippet": "The 54-year-old woman has been taken to Bukit Mertajam Hospital for further treatment.",
+   "published": "2026-12-25T14:43:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "220ec6f37dd4fd44",
+   "title": "Singapore says data of 1.1 million residents may have been breached in a healthcare cyber incident",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnlMc2dMeVFmRks4WXkyX0JmQm9tRVVWS3V4UFdJQnZBRXdsTkEwbVREcXMtdlFwTDQtaWFSR1U2VVZxcmRvLTRfVWpveEZSS2JWTzNnNnFVQkthMTRIT19mOEUzVlVFbVI1cWFsZ3ppd3M0U0tXZmU2LUI3S3U2VnM2S1JxblhZWFc3cFdCWXhOWGVpV1Nwazd1YXFZLXVZTnlPaURZeWlocnFsTWZoU1BEVFV1ZTZtaloxb09HZGUwVllWMVB2c0dJeS1xR2ZqMzV4QXBnNS1EazE2RklwbmxxTkhCU0RRWHo2Y01tUS13dw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T14:43:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "443598054fdf9673",
    "title": "Thai Airways appoints first female CEO",
    "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/thai-airways-appoints-first-female-ceo",
    "snippet": "The airline has appointed aviation business chief Varangkana Luerojvong as its CEO, succeeding Chai Eamsiri, who left following criticism of the airline's…",
-   "published": "2026-12-25T14:37:38+00:00",
+   "published": "2026-12-25T14:37:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -419,6 +718,18 @@
    "severity": "other"
   },
   {
+   "id": "8624e81e7c96955a",
+   "title": "Bomba selamatkan wanita cedera ketika mendaki Cherok Tokun | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ21XaTcyRnpHUGZVczZuVmlfQU1XUjVwYVBxeDlkZFpJTTZxNEZXWUlvYi1mSXZPMllLOG83TFk5T21WcE96a1JyeDBfdi1ubVFPYkdBd3Y3TVdkMjRwaGhJNU1RZHU2RXdyOF8yZXFwczljWVNIVF9IcjMyWkQ1blRyemg3dkxTY19JdzFwX3dmeHdHX2F4ZHpwOXJ3clNZZXNldUFQQUhwT1V6UmdBeWI2NEpoRjDSAVxBVV95cUxNSUJuaDJJX2VocG0zcFVtLTBKeVFBSlktNEt4V0JRcENHMHljdWxzUzlRTHpLX2REQzYyZU1vLVVTRGhKVjhTUWVxMGljcXc4a1hvOVR5Z2otazNvYw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T14:28:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "major"
+  },
+  {
    "id": "89f70be9bd8cddcf",
    "title": "张达明为治鼻咽癌铂金中毒 亲揭近况：眼现重影、手脚不听使唤 | 娱乐",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVYnVpU2NjNmZkYmF4Y3daZ3duT3Z5U3Mzemx6WWdGTmtvMm9MZHdhRFM4M2ZhVkd0QU9mOF9aMUFUdmZlcVcyRWd2WlRTWF9rQlI4X3lPM1RNeGZsbmxTTVVRYXJpMTh5NG5uNnBEaGdxQmY4NWlMcg?oc=5",
@@ -435,7 +746,7 @@
    "title": "Kedaulatan Sabah dalam Malaysia muktamad",
    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/kedaulatan-sabah-dalam-malaysia-muktamad",
    "snippet": "Penguatkuasaan undang-undang di Sabah terletak sepenuhnya dalam bidang kuasa Malaysia sebagai negara berdaulat, tegas Menteri di JPM (Sabah dan Sarawak)…",
-   "published": "2026-12-25T14:21:59+00:00",
+   "published": "2026-12-25T14:21:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -467,18 +778,6 @@
    "severity": "fatal"
   },
   {
-   "id": "0e2664e895199521",
-   "title": "PM mempersembahkan nasihat kepada Agong terima peletakan jawatan Ahmad Zahid",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRU5LTU5TMXlMb0cxbDJlS0RWNDZuZ0kxMnBHV0FYd1BHWHlIWmVBOWFyTWtEbGRDdFJlTXdLcURMRlpiaHRrUmxRLUo3OG1BMC1UZDVDTUpMbnBLd3NYNzlaemN4NmhKWmNYcG50TDN2VDlERW9JUTQ0RkRVMU5LQlFNV09WQVVJQ3o4MS1rNXp0SDJYNW9FWXFlak50V25QZi10S2xpalROeHpNcW9GdXQwLWdRVEdEM2Z6dk80T1bSAcYBQVVfeXFMUGdad2N4bTlYeVR3VW43WXhiMkViOUNydTJmaFNoR0RuU1o4X3YwdU1rY2JObWNUTEtlaHNuZ0lHa3Z4ZVJGNlhYRm9WUGxxRjQzdk1TUkFGaHZ6bFRGQXdtX0YwcXJqX1lJTDFPZ2lSNVp0ak1HRGZxM2hPa0xyaGRta3pOSWQtUHZidTZReHVtXzFOS1RDcGlRbTVJMEVfS2Vxa3N6dWNORUdvQ3d1NGM2M1ZZLVBvY254NEItNFAtQ1hKSDZn?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T14:07:30+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
    "id": "9f418c8acb41e75a",
    "title": "抱恙蹲路边获热心安娣照料近一小时 女子康复后发文寻人道谢",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRFR2Ul9RZlpGbUh0V2JUSzVhOHlJdlJlRFpLMVp3RDFvUE1MdGRCN3JvOXRmX2J4dDRaeXEtRVdMU1pnMjFWcF9xNG1KM3Fwa0pDb0Q3bUtkTTRHeGh5TlJKSFRpWWhEd2tPbnZZUDNURG9oaW04Z2tneC1Dc0E?oc=5",
@@ -486,6 +785,30 @@
    "published": "2026-12-25T14:03:26+00:00",
    "source": "8world",
    "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "7e37caa619b68173",
+   "title": "Seventeen new airlines expected to begin operations in Malaysia by year-end",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNEh6WVBjbDN1SVhjTm1oMjRIMkdDdlVGQjg0dWxqXzJqNUZzX3pqQms1OU5JVXhEVXRoeXJZSUduQ3JpczJZZGNlbkRxZjJwWUQ0Y3JuNWIwQ0hXLUFCOHgxWEtyd0YtU3VRcEx1SF9LLWk2UXB0aDhjQldXWkRHT2Z0ZGtGdUc3R1V5LThuMUxGLWhyckZDeGtoXzdReVo4RmE4OU9WYTR4LVhsa1lqamRGaUFvdHpTb01GRWhieHhGQjg?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:58:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "734f7fa432535bd9",
+   "title": "印籍轮机长突呼吸困难 海事执法机构连夜救援",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPbGdxdVNLeUtQaXRyWFBCSDVPSTRnTUdoOVhwTVZhaElYTlVIU1E0ZVlYMURfWGpNVkwza1Jza3FnSjFVcUl2ZXR4MWUxZkNsUTBtYW12VW9ia1R0eGVsUFNCTkhoSkhoWkVLZ2U3eU1EVC1ZS1pyRUtOT3d1d3dsMGhJa1ozRUhwbjFING5YZWd0NWlKUU9nbmt1Qkd1S2pHMUpCN2t1TlV0bGpkd19BZ1Z1UW9fWUZFeUNwcXVRMU5IM1JZZm51Sm56ZzRBYm9QM3QzSWNMdjAzRzBqVndSSnU5NjFfSlV3VWVXdHo1Q2h1N29mYnI4LTZGYTZBUlB0dUlKY05NWE1iU0Jrb1M1UElBUVBJaFB2cGk0SFZRdzlCM3dNZDhQZXcycG5KWG9MSGw3TUdXckhIV0VNa2lidlhfQQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:55:14+00:00",
+   "source": "China Press",
+   "country": "MY",
    "group": "non-gov",
    "lang": "zh",
    "severity": "other"
@@ -503,6 +826,42 @@
    "severity": "other"
   },
   {
+   "id": "41a6358c1546c715",
+   "title": "Pempengaruh asing perlu miliki permit kerja bagi promosi berbayar di Thailand | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkVOcGZ1V3d1d3RoWnBjNFNpdDB3Y29lWkNtcG9JOFZvckp0RVhEbTRfUnU5bk56YnNnVjFHVjU4Qlo4eWR6QTMzWkpxc1FtWVdueEdZSnhRRWdOU0N3OFZabk4xcWxWRk5IWkEwRzVNeWo2ZlFWRnQ4NGhGTlZpYmViN3FxSk5aQ3JZM2t5VFpnWlphazZPSHJOMF91Q1pUZ1NjZERySWxjdXRwcFdYbTFXUDBYeGo4cWtEaGpkVGRsUEZuTWlidzd30gFcQVVfeXFMTUE0dDc2M1Y4M0hvMXNYSFRqcG1iWFljd3ZzZ2pRdlFSSzNCSDlMYXh0OEthd3hRd0tBM2twekVOZWRja1NKc0hKV3BsdnFwYUtCZzZ2cnJ0QjNmcFo?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:50:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "16327b3c1ec43fa7",
+   "title": "Kayu Madang landfill fire: Operation enters 10th day, 2.1 acres still burning",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ25XN0tGYVl6ZDdxRGs5bExYQm05SXo4dk5hRm1KY3pXY09uTFNZcVdKMU1YSjJUZ05SS0pUaW11WWNzQVpTM2JfcXdmT3o3Q3dhX1BSUklnSFh4LWY3eDE1MTlIYmR4STVCa3laUWR1QjVENU5vejlMa0dFSVF6WllkTGtOOVA3d2pQNlBoZnhsV29JcVpsOEFTbi1tTHliZTVfaTFSZHUwZ1drYVo0OTN4VWlJM2ZOQ1N0TFU1WlI0QQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:47:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "be4b797672396191",
+   "title": "Elon Musk says AI will be smarter than almost every human at everything by 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2xhdzVhZnM1WHBYU094c2FPb29UUTdsbVgzR0ZwTTEyZkloM2ZtcUl6N1hYQmJmVXc2UVhaZGNGVl94a1c1NUZ1TDVGdmY1ZmJLUmlSbUNqckZQVE1vZFhNcHFYanFkN2xzM0lGX3pjWlRTTmVhcHY2aVQtY0x4blJsblE0MWx3clRHUWF4eWltNEZhN1Zid08waUdUbTZVZlk3VWVXX09qd0IxVTZEakV5TUotN0FFQTdtWTlqRTBTc0M3TjdPVDgwdXlPcUNLS3cxV2tFWF_SAd4BQVVfeXFMT1N0MllvSEN2MWprekNnLXpsREliUHcxdGxVNVQzQnczcTdDR0toWFF4YktCNGVvbzRTbGp5dkZrN1lCX1kxRll1NEJ1X2thR3l0ZkhoVFluS0pxMmlPWG5iejFwdHE3TmpfNnctOFhJZVk4QW1DVHBwaUdJeUlpMFJmV2hubUpkY3Q1bDU4MExqVkxSVV9sc0FJcE9fNFYzVmg0aFhsN2ZSSXJ6RkwyMjJBbXJ6TS13SlVqUnczQUoyVUFsMmpGTGpnclNja1hELWhGdkxObEZ2aWItUmVn?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:46:45+00:00",
+   "source": "Malay Mail",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "ba8dc29c679e6283",
    "title": "King Charles leads royal family at Christmas service",
    "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/king-charles-leads-royal-family-at-christmas-service-without-camilla",
@@ -512,18 +871,6 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "a44c9d5d3df53879",
-   "title": "东海岸 | 星洲网 Sin Chew Daily Malaysia Latest News and Headlines",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xa2ItYlNZMUhVa3hDMDN3c2tRck56c3JIaVA1ZTA1UklFLXBIQzdtc2pCV1RUNDdnQ25KbkJVU29feFplZDlobg?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T13:43:29+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
    "severity": "other"
   },
   {
@@ -551,15 +898,15 @@
    "severity": "major"
   },
   {
-   "id": "3b5e3c9dfb6b51ac",
-   "title": "The Star | Malaysia News: National, Regional and World News",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41S0MyQngtV0VKd2h5ZVZac3h0ZEFrMVZhVE9STGVqb2U0UHNwamJrOGJ2bFFtQzRNRXBpYzJULXY?oc=5",
+   "id": "3a1527679482ac5d",
+   "title": "教宗良十四圣诞文告 吁世人正视AI风险与全球战火 - 国际 - 即时国际",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JNzI3WDBqa0tISVByUmt5VE5zODRaU0lPajhGMzdEYkZYZWc3bDVpWlVPM1NyNnE0Vk9HRjhyeTZNR3VzRWw1UllQc0xXUXNqZFQ1WDg1SEs1cG1OQzBxQTB6MHo4NGVoc3JxMVFhaw?oc=5",
    "snippet": "",
-   "published": "2026-12-25T13:34:03+00:00",
-   "source": "The Star",
+   "published": "2026-12-25T13:34:33+00:00",
+   "source": "Sin Chew Daily",
    "country": "MY",
    "group": "non-gov",
-   "lang": "en",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -599,15 +946,15 @@
    "severity": "other"
   },
   {
-   "id": "f9492bc585cd37a3",
-   "title": "钓鱼遇持枪逼脱衣 20岁男子遭新手男警性侵 - 国际 - 带你看世界",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xMnBGMTNGRDF3UE0zMXNOb0I4WGFzOFFac2QyTVFnRmdUTElUZF9Ca0xBalhBU21GQURKQXBqOGRnT3BYM2ozYkV4blpyYUZ0U3pVcG0wNl85UTZMMG1uRmZ4a3hKc1RwWi1DcU44WQ?oc=5",
+   "id": "fbd83f536f2fa8d4",
+   "title": "25.81kg bunga ganja bernilai RM2.06 juta ditemukan di pesisir pantai Terengganu",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT0p6VThkUngwTVp3SkhzNkdvMzZkSGxpcC0wN2FYMmJjaVRscmJUVXJNaWQ5dGFyZnIzNHVHMVlnN1VVdFNVTmpOM1NkSTZVOGh4WmFUSF90MGc4cDFUM0FnSGdyNkU5TVFuNjNQS1Z6QVVwelZFQjN5NG9kZmp4bkg0YWFqT3RDQzVDUHJUelpzeTBuaGRuNm8zTTdFOVZUR1p5dWxoaE1TalZWQkRNeEVybnlCdnkzM19YT25QTmUyMGZDbks2ZkRWTllCVF92QWx2QUptckhFVTlLaEE?oc=5",
    "snippet": "",
-   "published": "2026-12-25T13:24:12+00:00",
-   "source": "Sin Chew Daily",
+   "published": "2026-12-25T13:24:22+00:00",
+   "source": "Gov.my (all MY agencies)",
    "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
+   "group": "gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -620,6 +967,18 @@
    "country": "SG",
    "group": "non-gov",
    "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "a73f4792869be583",
+   "title": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRmWEdTTEE0cXNGQ0t4NExuZDExX1dlZU9fTVpSejdhQk9vcnVadlVpV2ZBeU9PQXBhdzE2RFFvTmpieU56ZHFpUXNtcVpkSWJ3Z3NqV0FwYm4tTHZtUUktX1RzZTd5bmJDMkFRbHZkU2U4dDVMTzNaQ3ItbDNFSHM4MW5qQ1ZVTklXek1YQ2NPYlA0YmV5VXMyVWduTjNnOHFabWpoTjRUWkN0UTFqcndvV1JyN2Z5eFVBVENHX2tBWjhiVFMyaW9Oek5qQi0xWkJ6N1pZQXZXU19hcXVzMQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:18:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -647,6 +1006,30 @@
    "severity": "major"
   },
   {
+   "id": "ee4accced20ffc10",
+   "title": "Nam News Network (NNN) - Malaysia Categorically Rejects Philippines’ Renewed Claim To Sabah",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ19DYmlSeUlIR1R0VEMzNFNIRFlWd0o2WGlTMFJ0cXJ5LU9vY080RUJQQ1I4dG03NVA1QmJFUlY4a1Ywendfb0hzUXJhWkp4b3hnbGNfcWFmbTVKRHc?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:12:43+00:00",
+   "source": "Bernama (state news agency)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "72ee56e04eacf646",
+   "title": "普华永道高层与黄仁勋在台上共饮威士忌 引发审计疑虑 - 国际 - 即时国际",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WEtaeWdhM2N6QUlNc3FoejBSUVVIbVkwSDNMWUh1Mk5vZWpUZFBOMFROQTRfZ1ZDcVM4V2paQ2VEdlVULVpCbklKMDBSQQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:12:25+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "5a3994d4031ce5fd",
    "title": "Ketua jurutera kapal tangki sesak nafas diselamatkan Maritim Malaysia",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY1ZvUjhsMlQyRlVPRU5xTGNXU1U4VHMyNHFlNjNmSWtpYV9WN19lSlR5a0NMR0xjNkdxeGlRV3ZCM1d4TWdrYjI5Q2x6b2pBQ3Q3MVQ2TlVrTTlKb0trMUxSemdSZ3pOdG1nYlNvQlRmSkFMXy11SEVYR2FxODVuVUdsNDgzTkFVVm9ZdWx4SmNzSDVHSVpOTU9BM3UxNkxiYllYdW1vZk5uT2lwNDJYZkROeHJwcVhUOGt5ZdIBwgFBVV95cUxQWk0tMUtQQVhqTWJQNVNnUWtGYjZfSmI3TEt6b2xxSl9CUEtKZGgySjRmVDhHR2tYZUtsckFrUm5KVWxydEtrTGxyMXZxOVZhWm9nXzQ2T1FCenc0MFhPS2RaN3B2ZEZyUEo4eHJOZlg0NFhYRUI4V2FJanFpSmVfalE4TGlpYU9OMWhWUlhtV1k4TjhydWZhSExfSkl3ZFJOVXhsZmZ2dXNtZWhYc3Rha0FIdzJQa3N6YmlYWVNBREpUQQ?oc=5",
@@ -657,6 +1040,18 @@
    "group": "non-gov",
    "lang": "ms",
    "severity": "major"
+  },
+  {
+   "id": "4cc461c0528ad0c1",
+   "title": "中国办展纪念收复南中国海诸岛80周年 重申主权主张",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44d2VjYlQ1OFFWdEJEOEdab05McF9SSkVqa2w0MDE3aVI0ellvZGw5blBVTUo3SEplUThhMTZoSVVNV0ljb0t4dkZuNXJtS1h5U3BPY3FoM2p4d0JwWDhBME5XMC1yMnl1X29v?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:06:00+00:00",
+   "source": "Lianhe Zaobao",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
   },
   {
    "id": "a015ee7622b5070e",
@@ -671,6 +1066,30 @@
    "severity": "fatal"
   },
   {
+   "id": "1e7fd5a475cebf73",
+   "title": "狮城有约 | 捐肾救妻 丈夫不离不弃",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHh1SW9nRlhqUEhnN3M3ak53eXJnYTVHQjlwZjNBZEpnaG1DSXY2WWJXaEw4aU16RHNuT2lMM2FKVXpuZ0E4ZHptSFBYcThfX0NyNl9iMjk0eDhyNVdIekVuWnJyQjBqRmJZbU1HbjlYUjMyOGxWOE02T2hqZnhJZjZB?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:00:59+00:00",
+   "source": "8world",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "4015e0cd62917fa8",
+   "title": "45岁母冒用女儿证件出境 自认“长得一模一样”卡通关闸道 - 国际 - 即时国际",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1semhfclFsM0hhWWJ1UWdmMm1zNDk3ZE9XSDI1cmNWb3BYUkNZNXBhQlhCSWpMT2tiSTY5U2syTUZ6Q20xR3lZWFRlVWkxRlFnY2tXUnpjWFRVTEhHOWF0bGpkNnlvb09vMGg3NTVIOA?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T13:00:04+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "c7da85c910deaa56",
    "title": "Johari utamakan kepentingan negara berbanding politik kepartian, kata Salleh",
    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/johari-utamakan-kepentingan-negara-berbanding-politik-kepartian-kata-salleh",
@@ -683,6 +1102,18 @@
    "severity": "other"
   },
   {
+   "id": "ab8021f6a3d9d73b",
+   "title": "Kanak-kanak Gaza berdepan musim sejuk membunuh ketika krisis kemanusiaan meruncing",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVHczdDUtNHZkUExjOXU1cy1KOWxJQk9qNXpveG16UVgwUGNlQjhyMmtMQ3dkOWw5T3BiTDNlNm1lZGFJQUdJSDA5R2ljekVDN1FfTGliTjVKOGQ3RHhRR0k2Nkd0dFBFbFNtR3NwQ1A5TzI0c0l0WlpodHFvUDVtOS1DejVvbGVsMm1LZGpTbFpjX3J4ZHgxeEgzLW04VmNvMGdfQ0F3cVhldWpPd21JUnJpRlJ1WkxzVU1xcGx2Rjg5a21sQVdJcFFBUUlCeTZjNWY1UHBZTERLSWl0VmdOU1cyMHg0a2RLUkE?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T12:47:24+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "f958607904daf53b",
    "title": "连撞多车巴士司机中枪身亡 警方已联系死者家属",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNERkNjh2a2lPRFZTSFdERkRzVkY1TjYxNVg3clA1SnowYlJ3NVF6c2h5TEYxUmVSdlhHbUY1MmJMRDZRMDZvZkxTU1JHdGdKTTBuRGZVdFZaeENLczdNTVJrcWpoRi02S1RXdDVtWXZxYU5SUExYRHdEWjZqaDVUX3lwY2NaMmgtakp6UWhJdllTNWxC?oc=5",
@@ -692,6 +1123,18 @@
    "country": "SG",
    "group": "non-gov",
    "lang": "zh",
+   "severity": "fatal"
+  },
+  {
+   "id": "1495c8763a3add63",
+   "title": "Probe finds Japan defence chief failed to seek info on officer’s death",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkZwVjY1U2dkUzF2cl90LUluMXgxSVNLM3p6djV6UU9HVzZIcmxZTWhVdW8zLV9sZTBKZUMwYk54eG5walluaEJGaTVwcnR6Zi1keWR1ZW5WVWgxa2pydU1YNWx1bXYxWXg1QXVESmhVVkVUUlZWQmhJY25pVDFqZzNKQVVuV2xoaE5fOWdlck9xVExsenppc2xoeThnbHRicjlfSlRYZXBTZV9HLWZxMlU0Zw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T12:42:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "fatal"
   },
   {
@@ -708,7 +1151,7 @@
   },
   {
    "id": "ab946d0ebeaf05ed",
-   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkFVMm1wQ3FfeWJPb3plWFJfR3B0TjM1MnVwdHVNZVdKWFk2TDJzdHdQaDZSaXdGbkJXU2ptVi1rdzVoaXZSZ3ZsOE9NN0t0UHNsbi13UTQ3MGlHdV91T3dfdzNVMXBNTDY2OURQNGU4eFptLXdIaWVmV3BBVGRTSGJ5QmpkYVBiLXZIcVh3TWNHVEktUWF3SmNFMklzZ1M3RGNkNklESQ?oc=5",
    "snippet": "",
    "published": "2026-12-25T12:32:00+00:00",
@@ -851,18 +1294,6 @@
    "severity": "other"
   },
   {
-   "id": "a93451fa2d54984a",
-   "title": "古城 | 星洲网 Sin Chew Daily Malaysia Latest News and Headlines",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oa0szR2FKMHdlNHVFSGotUmVSMlFzaGR5SUhjNS1VTURxRk5ubEhJMndVczV4UVRqWlhvZ0RobXJwdl9I?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T12:01:44+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
    "id": "7441c15da9cba1f4",
    "title": "《狮城有约》12月25日",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG41VUhlRVdrSGpTMXUyV0tTMXhZbHktR2xsbkxFTVJfYUdvWU4ybTk2Q1Y3SmZLUTUxRTRVRFJWbDU5MUx4R3VpbE8wMlhLQ3FaS0tpbjZ4cnhHS0RRWlVwQXlPbWpOVFZXczBKMHpSZkJ2SWY3SDl3bmFsODlEbjc2M2dlSFlGeEE?oc=5",
@@ -920,6 +1351,42 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "be3d3d18d601e3cb",
+   "title": "South African sprinter Munyai dies aged 28",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE1xMENSUnFuWVJKTy1YeEhLSHdmVVEwQWpBSGZtVnBDYkdOeTdrTlI0RVg2Q2UxUFZRQk5nNHZCQm15eWhGZkRSTUkwVHBNaGc2dXRZX3ZDNTgwRmVxLXlIeWNJZWFzX0RHNG9UdEYxVzNVbm5HNWdnMmFFNFNIbnNsekpIQXFGN3NWWHhNOTFVUQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:59:47+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "0f8b7130265b6dc5",
+   "title": "Iran bantu kapal China lalui Selat Hormuz ketika konflik dengan AS",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOHltMlVMWDFDbjB3SmZOanBLMUZsT3U1Nk5ZUGF5UmJPc1hEWkJXTXJRVklBa25NT3BIUkR0bW5NYWVlSkxIc0FQTHZwTlhGcUlJX2Q3UldkaEsyYkRrb2dLU3RKU0dMajRQZzNTYXVtM3JVYndDNkNpSk5KSmhaYmwtQnVVQVRPWjdTY1pNRXRfQWN0UGN1Zm15azdkRHlEM3J6TGM4SWhKMERfUlVZQ2p1LTE5YWE1WDV4MzJMc2VIdm1najVNMnpXakNCTTQ2Z0g5Zg?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:56:24+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "0557f414925c35f1",
+   "title": "JANGAN JADI MANGSA ULAT TIKET, BELI MELALUI SALURAN RASMI!",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObG51Wk80Rk94X0dlcENGdW1GTVdGbXdOYUEzNmlPMEwzUWN2c0d3NnNLdHB4b2NlWjRCNnlvOEJIbWZSMTN5SmZrY2pzdEZiSzJ0UjNsOVZzX1ZGS2Y3cWV6YzViZ014NTA2MC1jUzBBNlJrYzRMelNGSVhNaGQ2eHJCR2ljQ3UySzN1SnVLbmZxM0lNX0RrQUZYZ2owaWQtX2d1enhLeFpCR0NjTHBCU0ZBTWdVRXdCa2c1Nk4zUUthSFhNU3A1SmtPRlFDOVkzNzVmZXpuRDJHMndKUGtNaTJYb2Qxalk?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:56:10+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -981,6 +1448,30 @@
    "group": "non-gov",
    "lang": "en",
    "severity": "fatal"
+  },
+  {
+   "id": "d77dddab68dc5537",
+   "title": "Paras Sungai Golok masih tahap waspada, trend menurun",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR1hJQW94Z05YWnpCbVJZMEV2SV9CWnpwUEZZZWZiM0hzNXk5b0Y4Qi1HaUVDQzNrLV9YQ1BycG8xYkZSdVNkcjZnNnpjQU1BcjNJRUJkSlB1bTZFRTdsYnFmTVhJc3VKbzBQMFc0N0hTb0RwR0IwM3EtMUNRc1pFVWZ6WERYMDBaMk5PcE1nYzhuR1pTUEl5QnJJS1BIRTh6aXNVT1oweDhBcDc0ODRRcDBlM3Zad2tiR0dqM3hRMnZyNkZFSThV?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:37:14+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "8342c67569bd67d8",
+   "title": "Why no US readout of the Trump-Xi Miami meeting even after 6 days?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU3F0MXNJcE84SFpjajI5WnVTQnR6LU4zMTJQVjNFQVVmMGEtcWU0bWtiQjE5WmhlU0VXWG10THpEN1Q5Vm54dmIwYU9wYkdMMDBENWtGaldHeFVvY3VCM2tDR1pWMDI4SkktRVFtNlJPZkNzSGhIbm5leUpoQjdCQ2NYY1V6S1dyVkxGck9YYzlrc2U2bzhYRElhMy1SVzBoVjF4ci1QM2tVWmNNYlV4V0FxS3hPX0F0blg2WHI1RmRBOGp6alY0?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:37:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
   },
   {
    "id": "b47077306f27cc1e",
@@ -1055,6 +1546,18 @@
    "severity": "fatal"
   },
   {
+   "id": "3ca5d195a094c13f",
+   "title": "Police widen search for missing 84-year-old man to Pengkalan Hulu in Perak",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDJ4VG5IVlZEWFVra3h4WXBSMFZiNGpWX1NXcUdNQW1MVmNKTEhrQURBRVFiRlh1LVZlaWpWUnluQjZYdE1VMFJuNXdSUGpTWm5CMmxsc251a2dBRzMzQXE5eHU0YjJBamhvcndRaEVaa2NfQ0JxWDB6enRxdGRkR1pRaWRxUGxlbGJCSU1kTU1OWml5NFMyVFZaUGd6RVoxLWlWRWI1dWxBTEw0Z3RLemFtM1NxclRBa29TYjQ0dEZxNGFCbUtweUI3MHrSAdIBQVVfeXFMTzNEeEdxS2stZF9MNzRIVVJxZjZTaVFoTUtfU2FGTDJKS3VpZHN3MmVHRmZaYURCZXBEa2NmQ1pVdk5WMTFjSGhNNVJyNmtfQy1GU3JmZEtndEhHUlp0NHNzdjZMMjdkZWJ5LUV2TDRTMkd2VmFfeFFYUHlHdk5CdU5RSUpfcWlBdnE5bTE0VjJ1YlF1V2o4emQ1WV90aEdTTXBmaWU2UVVHUnl2U2JNRUFTMHFySnVaeUM4Vnd1X2xUckJySzB5SXBQSWs0ZDQ1UlJ3?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:29:01+00:00",
+   "source": "Malay Mail",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "9cffba8e885bee30",
    "title": "News",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhVmxUa1lUanY4dEU0VGdXQnc0dVUwdHFqUDZyQXhqMVhZd3Nna2pIcmhXLVFmOEdWeUJJOWJ5aTVSWTR6dDVwTGhrOUpYZnc?oc=5",
@@ -1079,15 +1582,39 @@
    "severity": "other"
   },
   {
-   "id": "b83632ee830b4f9e",
-   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
-   "snippet": "Markets in Hong Kong, Seoul and several other Asian financial hubs were closed for Christmas, leaving investors with few chances to react to the latest…",
-   "published": "2026-12-25T11:26:04+00:00",
-   "source": "Free Malaysia Today",
+   "id": "952136af9695fec2",
+   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2YtMjBBMVMyZWpwb0hudUFzVi1vdVlrOHRkY3lSRkJ1SllORWlXeTlhTVU2VXdVdlhUY19DZm5JNU5OSlZZX2Z5VkU5THpKeG5ubjB5ZHJ5X0trWkFCcjQ1bFU3WC1LUHVWWGYwOWFEZm9WRS1QbDNHdlVPS2ktSTVudzBVUktBWWp1Ti0wb3Q1R2xyT0IwVy1XbkhSZGxzWDdmUEx3?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:25:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "18ea6585ac24b460",
+   "title": "Japan approves a record US$82.8bil defense budget, ramping up drones and stealth strike",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZmlPRG90QUo1dGx2a2todlAyZ1RTdHo3YVNmRGFFRzJ5WUZLeTdOU1BqSGFlUlM2QnN4WTIyTWo5amJKN0FXWkQ3MXFDTUF5MzV2VGVtcy11UzBVcnhvNlptVTRjMWlfQS1fRGVhdHBqWTZHT1NKeGlZQ3FqQ2hmSHVTbl9VRHhyaEFfOG45amgyVFQ4OWFvUC1IM21HRHp4M0pFUTNNTnpVeVlDZXZGU0hlbExrY3prNzdVSUpBbTBoQWdhRGR6cnd4NHZpVW5feEE2NWI5Rmw2bFp2c2ExUg?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:25:00+00:00",
+   "source": "The Star",
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "a50738a122eab46b",
+   "title": "Pos kawalan dibuka, puluhan anggota digerakkan cari tentera hilang | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFJyMnVWcU9zZkxNb1d0UWRld1VYbFJEMTdmN01QalBBWG5IMGFtLVdqRDFQYkoxVnYyeGhtSGRnVHM0aEZJa1BJcjV1YzhDV3dtVElIQThhWUxjZWNUWWFtUFptQmJodlVUaDlmajhpWDBmTkZXdTVQS3JGVjNZQndYS0tUbEVYV1QtRThEUnhZb2h2d2tJUXB3T25lT1ZhcUtDamM2RzkwYm5pVTBoZmFTRWl0dWJnMUNsQnFiR3NCQjDSAVxBVV95cUxPbjJsNmRDbXNwdGF4Tm1aTzlKZW96cmx0elBfZ3NwVWcxOWI0ZTE5emFoM29zMzdfZU8tdE00Rks1T2w5LU5QN2dpMWd6SjRVc2xnSDlqUWV0U0s3YQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:25:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -1124,6 +1651,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "d2520459fba61184",
+   "title": "中国多地明确不组织跨年庆祝活动",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JVmc3bUhJT2dvdjIydjNZU3B0T3M2Ni1SX0h4X05LRjkzRE44OUJmbVFPWGhFdm5kaFMwUVJDOHhUTmd3WGdQNUdVcFdNSWJEeWw4MnVIWWFTUWhUSGJmeDZIYUJsUERKVHZZ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:11:00+00:00",
+   "source": "Lianhe Zaobao",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -1187,6 +1726,18 @@
    "severity": "other"
   },
   {
+   "id": "95e83a9fc90ac038",
+   "title": "Penyokong yakin Man United mampu kekal dalam EPL",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3RjSXh2QlE2cnV6UldtNWRpbnJmTEVFS2hqaFR6cDBlaFowbDFtTDF2SmJpSEF5aDNsWTFLUjUyQmswYVJkRElxM0ItMEE1RzdWa2VMcXRoU1ZvclZnbmRJcE1aR05ZRzlSc2dDZ0ZocEVpZktOaFVJVWFxejVwRDBndmg4SkowY2FkRndlNGlSeTN2MDJoajRDTnhramJHTUZ5REU2VE54Qm5NRW5USmFCWWNPYVhnZkE?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T11:03:10+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "d82110c4401deb1e",
    "title": "22 bayi didakwa lahir menerusi ibu tumpang ditemukan di sebuah rumah di Kyrgyzstan",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMGxteUVGVW5aS2E0TFB4dTg4WXFiYzlvWXFMRmFCMExycDdaRThDcGN1YnBmNUVISzVaOUIyRno3aFI0UmRLNmxzRHJLZ2lucElwT3cwUTN4WDl5aVdTYl9Ea29CVGE4SFpkZm5kNlRzbjFqbS1ub3pwSDFCQUd0dUV0QTE4NzJGWWZfZ0RkWlhZbHBxWm1uVDc2RThNWW5GamdCYTFRVldQajNHbFBfbnc4TEF3YmhOMEVSd19PRkNlM1XSAcgBQVVfeXFMTy1PUGVXZnhFZUJNbncwdHZBNFp0T0RYRWdyeUFfTU9ma0hGWV90MkZxLXE4b1M3TXk5aERfSHJvUVFaeGpaNVJPblpmOGI1Nnc0NWoyanRId2hFb1JDNGg0RGUtLVQyUEN3ZXhCSDVHV2RkM3F3QjRDMU90MzhGMndNTXdIYTNSc3pmUXkwci03eXlSLTJrc2ROc01tRThKM2xCN0NvVE9ic2pKR1I5dW9rSGZ0T0dDX1VockhoVDB1eWg5YnNlYlM?oc=5",
@@ -1199,15 +1750,15 @@
    "severity": "other"
   },
   {
-   "id": "e66f4afcb9bb5365",
-   "title": "Lady Nancy goes for four in a row",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemRFaE9TTjRIWlZydmNlS0Q1akZyTjBLS2l3UTNLNENDVHpIR1VBMVlFU1hZcnVXYllNVEJLa0o5ZmEzT19Wa0FQbFlWR05NLTl1TGtkemlsd0FYTkZVYVA5Z2hQNnVzaWtPUHg2SjVMN0lyYU1FeHFsN3pqN0ZLVQ?oc=5",
+   "id": "0e2664e895199521",
+   "title": "PM mempersembahkan nasihat kepada Agong terima peletakan jawatan Ahmad Zahid",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRU5LTU5TMXlMb0cxbDJlS0RWNDZuZ0kxMnBHV0FYd1BHWHlIWmVBOWFyTWtEbGRDdFJlTXdLcURMRlpiaHRrUmxRLUo3OG1BMC1UZDVDTUpMbnBLd3NYNzlaemN4NmhKWmNYcG50TDN2VDlERW9JUTQ0RkRVMU5LQlFNV09WQVVJQ3o4MS1rNXp0SDJYNW9FWXFlak50V25QZi10S2xpalROeHpNcW9GdXQwLWdRVEdEM2Z6dk80T1bSAcYBQVVfeXFMUGdad2N4bTlYeVR3VW43WXhiMkViOUNydTJmaFNoR0RuU1o4X3YwdU1rY2JObWNUTEtlaHNuZ0lHa3Z4ZVJGNlhYRm9WUGxxRjQzdk1TUkFGaHZ6bFRGQXdtX0YwcXJqX1lJTDFPZ2lSNVp0ak1HRGZxM2hPa0xyaGRta3pOSWQtUHZidTZReHVtXzFOS1RDcGlRbTVJMEVfS2Vxa3N6dWNORUdvQ3d1NGM2M1ZZLVBvY254NEItNFAtQ1hKSDZn?oc=5",
    "snippet": "",
-   "published": "2026-12-25T11:00:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
+   "published": "2026-12-25T11:02:53+00:00",
+   "source": "Berita Harian",
+   "country": "MY",
    "group": "non-gov",
-   "lang": "en",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -1256,6 +1807,30 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "a44c9d5d3df53879",
+   "title": "东海岸 | 星洲网 Sin Chew Daily Malaysia Latest News and Headlines",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xa2ItYlNZMUhVa3hDMDN3c2tRck56c3JIaVA1ZTA1UklFLXBIQzdtc2pCV1RUNDdnQ25KbkJVU29feFplZDlobg?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:48:49+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "a9ce7969775f4410",
+   "title": "Tech star Elon Musk expects AI to surpass humans at everything in 2027",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd2NaNVZXYjRkWXB0cWVGTlBVQTY2cXctVzlRR0J2VlBpeG5lVGNTM3ZiTDdnM0dmemFhcU9LUEd3LWNqbDZxZWRORi1pZnJtLWMyQUVOTHFDQ3p0dzRzWFo0UWZkbGdNTGMtOEphRDZGZXRWbnY4d1Y1amhMYUNzYWxmaWJVYmcwMkNDMzB4R1B0cW5pWWkxSjl0V3BmWnJJWHVJRV8zVnp1cDVFajhneTQweVVaRG1DYUl4RGV4OG5FYkQwWXVMbXpFNERoZw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:47:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -1631,6 +2206,18 @@
    "severity": "other"
   },
   {
+   "id": "04d2d647c5900bea",
+   "title": "Cabinet Ministers Extend Christmas Greetings, Call For Unity, Harmony",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrN016d3JOZXFPNG1HMnBSYVVkaVdacl9leFRSYWhfNk1CVldhT3FSSGdRY1YwUFNsenJtZnZWNjI0NXJSWlZvMUo1WElLVXlOamNzQ0JnNjZWalhuZTM0cXZBOEk?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:37:26+00:00",
+   "source": "Bernama (state news agency)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "f90023db2bd39ee9",
    "title": "France’s Interior Ministry Hit By Suspected Cyberattack Targeting Staff Phones",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhZkNDTDkzY2NTSGU0aFlWOEhCcEVmQnVsX05XNVVfVGtaN0FiTXBVa0FjMXFrdkZsZnAxb2FhODU0V1BhdlpQSzVEUkdndHBGbjNCLUN3aTlRaDlWTDlZN1dB?oc=5",
@@ -1832,6 +2419,18 @@
    "country": "MY",
    "group": "gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "ed1a84eae9dad5ad",
+   "title": "PM ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmE3cGlva0hYRzhJc0VfblUxZzJldjhBajFsZ3pPckZwUTRITjFTYkhYVkpfcWotYlkwZmc2c1Y0VUFGWlR5NnBxVmJKVjF3YW84WFNka1JpSzcxSlBIazNvTklBbTdKa2xNV3U5SVl4blZZWmdFQTlYZ2o5VWhPWm5mRm9ySXVDQk9xRkpMMzY1TFRQLU9IeGt0M2lEUmNGeUp6VDNSNXl2d9IBrwFBVV95cUxPR0RPbzlWaERjOUdkSm9sVlMtTlVpUFkzZDlEZE9Kb1EyRHUyS3VKaktFRGQ1bnRQZnJkaUc4bDRMQVBDQlhTYUIxSXBxZU9CTjI4VHBIZnRJa0RIYlhnbEdGR000TWhWOXRVbEU5cXljVGE0QkZUZVd5d0lKQmNvaW9wckNLczBjMUJjTVlhVFQ0RXVUbXkwX0U2MWptNXJIU2dXRlE5ZjAzTnVzOWtB?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:31:16+00:00",
+   "source": "Harian Metro",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -2099,6 +2698,42 @@
    "severity": "other"
   },
   {
+   "id": "8241fc0ca819c7ab",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXllaXFSbUJIbDdwZXBuejRZemRKeXo0aHZTdHBhOXp5aGZscGhkNnNmOUxQaGhYNTllTzBvYUd5cDJqSTV6dGlic0JMZlJQR191VC1GWmZmcVg5NUxyc0RiYW5iU3NLYlF5ZUNiQ3cyNVljemp5OWFNV0ZBNEpPOHRGbkFKdFZWbWVCS2dsSnNqcTJ0RHNmcmxJLUVnWFVKWVA0emEycWpBRjAyU1JiZnFwNEtBNFc0RllUSWtxMXBBYUstN0dFcTZsTWc?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:21:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "b4a67085d4025a88",
+   "title": "圣诞节车流量增加 国内多条大道现拥堵",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpVkZCOEhOOElyclVKQWxJRWhoYWxobVdSWXlPbG5vTVlneGRHYTFlX2h5aThsZVIwamNKZVFjVDNQY2twd1RrWjROWWFPc2hMTVR4SHltTXZNS3Q3QWdsMFBYN2NScmpTeXhreGk1OA?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:21:00+00:00",
+   "source": "Oriental Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "a66a28eb2bf13b13",
+   "title": "Musk jangka AI atasi keupayaan manusia dalam semua bidang pada 2027",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWEIxUExpY3huUVc1dGZMX2QwbUJkemE5OXVIX0hjQzczcll3NjBlTGZPaFowMndielVwSmJpRkhLVHVReGdsMHY0R2lHZVYteVQzRGdvZ3ZYOEJMX3Jsb0Z1OTY5ek1qNnNZY0NvRGVzdWFFQm1HZVp2RS1QdklvdE1wNjdpZEpTVkEwVVhJMVgyQTFlcWJoY2JMeXFLNEhZLTBqc2k2RFZBWHljdVpsckVUMkwwN19aNkQyVFJ0dFRHdUpkTmhBdklNMDNwR0hNcElKUjB3?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:20:24+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "d3e3d0fd354864b3",
    "title": "England's Asa Tribe out of South Africa test series after surgery",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzlNY0xCUHZJT0t3cl80TC1jUHZxbmZfMXVVcmJSLVlyeFhwNi1vRG9FeWVTV1FudzI2S1BRLXN4V183QlpDZnI1VFZzeEtRNHZISWpnTjNhM1dWUlpuaEhoekZEeTl5Ry1YdUJUeVpXNDdScjR2VUE2NzlJNEgxTHM2RmxyYlNUUGhhQnpqY2F1VTBud2MtZG5XU0tBQTZ1?oc=5",
@@ -2144,6 +2779,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "b763c2bb517ab4c7",
+   "title": "Maradona kini boleh bersemadi dengan tenang – Dalma",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNnNJNHpDOWxqVFVCbVZaMVBRWk8xSDBWUDk1TVRWN0N0eDE0MXJUbVRjVUtsZUhoa0dwTFF5cWRveU9CT21wSWpoVlc3eU1uT2xqY2pxY3ZHaGtKLXRqbVdIX3BXSDRKRUxWWHE4NE1lV3pmUVFfTWNRRHlpaGpvWUdyWWxwbkdRTW5MZVpBYTluWTQtM2dZejFQdU1qek1ZSWlORTVyOVRwR1VUdXlGWTZ3S0ZWWVo4YjRn?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T10:12:20+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -2375,6 +3022,18 @@
    "severity": "other"
   },
   {
+   "id": "640a3f2fd286c777",
+   "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ2VXS0c5eU0zZ1VGTkdtMXFmTHNmVFNTMEdXdGRwRWthWmlBYVlzZFZ5ckVSY054bmJIVDJjdFNZZ3hMVXBRdFk2X3UxSkhnODBNRnlnVy1Ia1U4Y1RnbXdQQ3NHSUNoUjVraFpOLXpFSm1lUFAtYVVCRExla2dxLVRObzYtSTRFTXluXzEzQnNPYUtGemd6R2d0Z1pvSlBqRU1vcGVveEQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:57:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "58758948798ffd3b",
    "title": "Anwar vows tougher crackdown on abuse of power, warns against favouritism in contracts and scholarships",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY0ZHRGxRaldUd1g0X1JrRFZ0cW94NWdWazB3TXRIT0plWk15QllQX0d5bUNWUmJMcXdodnRIOHdTSERuWEJNSnExSHBMVU92eEVTaVJmbWszM2ZEVmpUcmtvVzU3M0lYYWgzOEFVSUgtRDRZOTRWU2V3U3c4Y01MY0NhR2RONk42Q1dXdTNTNFE0c2J0T1ljMEl1UXIzaFNDVGxHcXVoMTFCajEzRGNETTBrWEN0bTdacEpuMTdmcFB6UFhBRGJsOUF5cFdBelR6aHNKQXhzaTFDTkhHSWRQc1JFdGpsUG1jaG9PZWpkajlNQdIB9wFBVV95cUxOMlJkWVN0Z20xeFRDbWVTTmp4Qm5yVkZqdTI2NzU4OVpMdGlHeUN1OHVFSVZ6QVFURTJnR1hDcVFNVGF0Q2FEMU5Nb3N3dE1ZVjZXUExZWVF0MW02MmJqMzhNY2lrTnNnejZyYmRDakpRZ01mV05oSG40SjBNOXVLWVpmV1hlVHJTbW5ZWGtTem1ITjh6ZXJlb1FqeDdjN1FBTjE0VV81amxzQlFSWklPNHRudnphaWtpMl9WcGYyZTVFd1lVekJzTG1aSFNRUlR2RXdpYVF6S2dYQlQ0ZEN6ZUFGanF3WnFlek4wSGpNaDVKVFdtWkNj?oc=5",
@@ -2447,6 +3106,18 @@
    "severity": "other"
   },
   {
+   "id": "52bdb65f70853fdd",
+   "title": "Sukan SEA 2027: Mike Mahen harap atlet bina badan dapat sokongan MSN",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTUZ2dG9lYXczY1FQYjN0eU9PdkpENnFObEN3UFdQQlh6eVVxcFpkNTBYS002RkRYU3lGbVU1VGhFdllxaFN2Sm1ERWIzTHY5a3QtSEtkS083WXlYUUM1T3VYS0dRdXdCWW1HQ20yLWplbWRjc2t4MGR5bS1SRW1wamVHZEJqZERxcWd4VDdrWmYwQl83Y1lwbmdtR0wxWUhMcmNySjQyT0hUVUdBb215VFRGSEtWWEM3RXMtUklvU2xhMzRITmg4a0xVT0tlN21EVFJr?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:44:33+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "e0471838dba3eba0",
    "title": "Amaran ribut petir dan hujan lebat di 10 negeri | Sinar Harian",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1l0QUNyOUh4NUFnSlBoY1N2RG5VWGN4MlJGZ291NGYxcW9jdWdibGxLelBDSml6NmZPdzQ0MGV1VG91NG1nbjd4T3JoRlBkSU5xVmlSelV2ZFdRVGR1Zi1mMmU1Z1FmVVJEODJhVXFTcENiYXNBRGhhdkRwbTdaUXQ2NlVHZ1Y4SDJRLU0xcWpNallmMkxSV2o5Q2lvY3VlYnZBaDVjU2RTZzjSAVxBVV95cUxOYzZFSS1OMmUwWlc1c2toQTZ3OW9TaTgta0lweWNkUXF3UDM4WERrb1BzbXBBQXNGVkFOWU1pa09mTkg5azRQX2hhNlBkbjJKQUlObUEzVUVQaXdRSg?oc=5",
@@ -2480,6 +3151,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "09ab56e80d8f0e40",
+   "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWNXOHctcTVhMWNmZkhqUWtodmxfNko2alNkZVZXcmh1ZzBYOWJ0RG5GUTZtdmQwY2dSNVpkUW5IQW16cW1sOHVvM3NSOWlDWG4xbGJIMEFxTklSWm9xSFY5ZDNvTjlXY3BRcnhtaUR6UkhhUXBNUWVSX0RhZHo4MmxGelE1dFg3OEQyZlNfNGJ4bWp3SnNr?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:42:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -2519,18 +3202,6 @@
    "severity": "other"
   },
   {
-   "id": "d7b8abffe6744dbd",
-   "title": "Japan says data of 300,000 people exposed after cyberattack",
-   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-says-data-of-300-000-people-exposed-after-cyberattack",
-   "snippet": "The Mynaportal government services portal may have exposed names, addresses, 9,000 identification numbers and 11,000 bank account numbers.",
-   "published": "2026-12-25T09:38:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
    "id": "d67d25444ba69204",
    "title": "Sistem ‘Parlimen Penggal Tetap’ boleh kurangkan ‘politicking’, kata NGO",
    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/sistem-parlimen-penggal-tetap-boleh-kurangkan-politicking-kata-ngo",
@@ -2555,11 +3226,11 @@
    "severity": "other"
   },
   {
-   "id": "728a374a48bcebe8",
-   "title": "Shorter PSL season, family time lure Marsh away from IPL",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWjl1Y2xhbmZFNmJUNHJ2QXhVNlFJQVR0SktONDhLTWdfNmUxVzMteUgyaUcwNlBOb3pOYi1ZU2tqV1NMZEhTcGJabHIySHlwRU1jTlJfR0xCNEN0eXEya2dpN3hwdzFFemNYV2I0bGUwMHRKcHFCTURIWkx4eHc0TnZiM2F2blBHbmZES0lLQ1VUUFZs?oc=5",
+   "id": "7aa1e7f2bab50d13",
+   "title": "Delhi-bound SIA flight returns to Changi Airport due to technical issue with landing gear door",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbmk3TUN4M2w0VzBJSkdUNHcwbmZyYmNxNVhNYkFMYWx5YVIwX211b3hXZ2g3U0Q5aklVdTRVSGlKcU9wRFdlbHBfNW1QWDFRUkhsRTRoYWVxbjZLR3g2b1V3cWZzSEs1cVZtYmdNbjUyb3hzMXVwQmdIQ2FGeEpzNGc1dzJfRURaRGZnY3g2RFo2R1FxSUhLeDl2NWlFdnlzRGVUaTVwcFdKSHJwdFBBbUlHZmJJMFMzUi1xZFptM2FRUHhObUxYOWZ5ejhiUQ?oc=5",
    "snippet": "",
-   "published": "2026-12-25T09:37:00+00:00",
+   "published": "2026-12-25T09:35:00+00:00",
    "source": "The Straits Times",
    "country": "SG",
    "group": "non-gov",
@@ -2575,6 +3246,30 @@
    "source": "Berita Harian",
    "country": "MY",
    "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "6ecdef7c43f4d6cd",
+   "title": "Shorter PSL season, family time lure Marsh away from IPL",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2tGeHJBZzV0ZDdrT1FoWm1OTFJaVkhJdExVOG5kS3M4WUZSVk1FQ05kRk1MN3ljOVpLcTlwWE9kRFBNQ2NBbXBvS3g2c19PVFBXMTY5REV4UURQbDgxTnVvcHBYOHRMVFhrejBvOVNLT3Vmby1XYVd5YjZOZVF0R1NodWo5YUNiVHlWVHEyeXo3Q2FuTzNOd1dEdzc?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:33:10+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "743560c171999fd8",
+   "title": "2026 beri pengajaran berharga buat Pearly tingkatkan prestasi",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzEtZjNsZjZ1WUo0NGdkR0tDUTRpcHpUUHdVbUUtb1hmcFlib0syc05zdE9obXdGRV81Z0RqNHMyNG5zcGxPWnE1dGp3eF9GSGRPejJNWXpXR0JreXgyUUNkQWpJd3lQazM2c2tjOEV0cF9UdXVWUkl1dTBjTnpHWlgwbjFjMTR5WDBGOXBvWW5wbG5FeVZmUkF0Qjg5b1BOQWdjUzdQOENCWl91M3ZiUFRqMTVGZ1lYcWpfYmFTMXVvaFA4TXVtMVdfQQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:31:26+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
    "lang": "ms",
    "severity": "other"
   },
@@ -2651,6 +3346,30 @@
    "severity": "other"
   },
   {
+   "id": "febf3f7679eb2747",
+   "title": "Nam News Network (NNN) - Japan Digital Agency Says National Id Numbers For 9,000 May Have Leaked",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EdXlSVHdRUGhMTUt6SXdDelR2am9paktIcUwzMmhHYmJub2Z4Q1E4THkxaU8tS0Jpc3RRNkZQa1dnSVYxSkVjclVMSnBXX2loVTZqOWY0dElHc1pmRFE?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:22:13+00:00",
+   "source": "Bernama (state news agency)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "3b5b1aeef501adfe",
+   "title": "SAR diaktifkan kesan anggota TDM yang terjatuh di Sungai Sedeli",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3I4T2lybkpzZXN4TTdjakZxZkxCeUVXeWZZNDV5elpDRGxJT1FFQzBMbjRXaGNjMDcwOTgxT2owRC1LM0M5c1BfekdyTEVjaVlvOW1ZNjR5dFl1UHAwb19vMDk3MmNydlVieEdnSGJudWdtX3dZb1NFVHU1emFXUm5hMUxneGp1d195RVN1TW9ZOHZBeUNSS01DUk5wSWRRY21xT0RyMVZMeHpLMVVXSmdsUEJKMVJrb1BCS3l2Rzg4WWZ1Vjl0Wg?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:20:05+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "829744fa023d14d0",
    "title": "Tiga kali tanah runtuh, kali ini laluan rumah pula tertutup | Sinar Harian",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEgtMGtzTVVYbjZsZnItelJLaHNieDFUOFNiSVYzZjlIeFZYX1NFeS1VdlNzUGtDaUpxTHZiLV9FbktPU05pcllPOU9tRUZ4TkZVcTFHUklhSG95VlBJaU1GNWN5Vm9QOU5PRGxTS1J0ZXBsWkNTb0NjMzRaUXJfWHlQVlIyYml0UzVIMXVFM1YyTTI2SmVtU2pGRFpMZnZ0R2N2VWl1RE13WU5xeHF0ajUtSm5fVFF0a25tY19RWdIBXEFVX3lxTE9MTXBVLXJ4VHNiTWU5Tm9mVnVvRUNGVkJ3Wi1ock5HSm1GRWFkZEJHN1RIRGJ1ejBzUVBPQlhLTnBVd3R4dVpVV2szVUlzU2RkMUl3bTlvdGU5TjRW?oc=5",
@@ -2661,6 +3380,18 @@
    "group": "non-gov",
    "lang": "ms",
    "severity": "major"
+  },
+  {
+   "id": "c6842e02e0ce4b2c",
+   "title": "Data peribadi 300,000 pengguna portal kerajaan Jepun mungkin terdedah",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2FmZDdPeU9zSGo5ZlY1X19Fd25CbTgzU3MxU0tjX0p0YTUtcUJST1hWblV4dHhVWndRaDFRX3dvbHJUNkRYTDRhcFF4QUV3WFNGWVVqajBpR3FDeS1JN2RUUVBPRF9DVHRIMjFPd0k0UXpWZkk3c3czVEkxWElSSy1mSmpaS2pWUmZKOU9XdG11eldfOWdlMm84SXBLN1hFdHVGSk8zc2lVVmlMV1JmMHIyY2RIdzBMN2U2SnZUQ1ZUNFc2LTlNRFhxdEZndjlGLTE3czNpNA?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:15:22+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
   },
   {
    "id": "e03cc336097020d9",
@@ -2696,6 +3427,18 @@
    "country": "SG",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "da23dc22a330bdfb",
+   "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRy1ZYnFMd0R5WnF1ZDMxb1VYUmRLRjRlX3REcUdKZkFyd0FCb3hMUVdCcFZEc2dYY0tkOER4OWdYNER0N09Hb1Q4R3plSHhUMjZqS0NLdFhFM1JxU1gzUTFsdUIwRzFtRUtlWldpamdyQjJQdy1QN1JOVV9HSC1Fenl3SjJvOE11Z3VSbEVyd0MzcFpLS2Nvc2UzZVRLWUlIbF9MRS12ejc2d3c0LWZkTHZEOUlFbEctU0ZyY3A1WXVlOGdVUi01ZXQ5ajZ0Mms?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T09:11:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -2807,18 +3550,6 @@
    "severity": "other"
   },
   {
-   "id": "f686307904c4e28c",
-   "title": "China says US should ‘cease threats of force’ against Cuba",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/china-says-us-should-cease-threats-of-force-against-cuba",
-   "snippet": "China says it will continue to firmly support Cuba in safeguarding its national sovereignty and in opposing external interference.",
-   "published": "2026-12-25T08:52:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
    "id": "0df7d3733af947de",
    "title": "Unity govt has produced results, no need to change it, says MP",
    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/unity-govt-has-produced-results-no-need-to-change-it-says-mp",
@@ -2891,6 +3622,18 @@
    "severity": "other"
   },
   {
+   "id": "6bbca40ea9f8a9a6",
+   "title": "Minyak sawit Indonesia, Malaysia dalam kapal sama bukan bukti seludup - Kastam",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE04M09WYXNCVzdQbEpkREJ6aEFXd3h1c0MwMW0tZ0lCcVpaNWRIMUFDd1p0SFVoOEtobkFma01BVlhRNE1kUzFPSk9tY3VWSHNSUGRIcXNLdDdxQ3B2ZkJiajhqdzZUUHNkZzZocC1FLXF6Y2ZvcWJabWRJamFCaHljOEoxS0xvQjRuUlFRb3A3bnlOYy01eXBfdTYwc2xpM1l2TmlHUmxjejF6NHhYaWRkWl9VYkRNeHgyNDdwLVc0UGtBbUItVG1OQ3QwMGdMWDVj?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:47:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "d03e389a0924623d",
    "title": "患者做CT跌落后身亡 广东医附院：涉事技师暂停工作",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TamIxSUhVS3ZBTGlDbUlkQmU3RkI1am53dmx0dlh4ekN3ajQxNXdQZEJCWTMySndxaEoxaG0wRER5ZURxY014WXQ5UXJKU0FuMDdXcS1MNEV1SXRKSkZqVVlTWm5JajU3Q3Aw?oc=5",
@@ -2915,6 +3658,18 @@
    "severity": "other"
   },
   {
+   "id": "e66f4afcb9bb5365",
+   "title": "Lady Nancy goes for four in a row",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemRFaE9TTjRIWlZydmNlS0Q1akZyTjBLS2l3UTNLNENDVHpIR1VBMVlFU1hZcnVXYllNVEJLa0o5ZmEzT19Wa0FQbFlWR05NLTl1TGtkemlsd0FYTkZVYVA5Z2hQNnVzaWtPUHg2SjVMN0lyYU1FeHFsN3pqN0ZLVQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:45:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "ede221f096cd9afa",
    "title": "Trafik di lebuh raya utama mulai perlahan sempena cuti umum",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUhQRVRzRXI4eDdmSW4xcGN3NXFad0hGQWdCV3d1YVB6dmIydU5EWkh4SjNyTEZYbU9Yb3NjcV9MVEwzTElBTmQyWjVWX2sxbFVoeWpQM1R3VVFweW1WeFFFQllzU1Q0enIxNFFpd3I2eW9zQW5jRVN2SEZiVkZIREFTTnJ1OHJZWEp1bjFBdmZSN3BhVExHS0d1SFV5N0QxN3VrSWwxTVVKZVl2ZHpTM2c3UmlPMWRiMi1wS0oyd9IBvwFBVV95cUxPVUhQRVRzRXI4eDdmSW4xcGN3NXFad0hGQWdCV3d1YVB6dmIydU5EWkh4SjNyTEZYbU9Yb3NjcV9MVEwzTElBTmQyWjVWX2sxbFVoeWpQM1R3VVFweW1WeFFFQllzU1Q0enIxNFFpd3I2eW9zQW5jRVN2SEZiVkZIREFTTnJ1OHJZWEp1bjFBdmZSN3BhVExHS0d1SFV5N0QxN3VrSWwxTVVKZVl2ZHpTM2c3UmlPMWRiMi1wS0oydw?oc=5",
@@ -2924,6 +3679,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "7d9407891591b283",
+   "title": "China rescues four Malaysian sailors in South China Sea",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTk54RzdWSl9TdWZacEY0cFpQSFN4M0s2Q3dVcHRNMm9rZ1o0UnNJdXZDREpZM1htbURDOWFpN1dYSlJDcWRXdTdaWHBYRG1OaHZxaE1JSW1aXzdZaFpFVmR2UzFvdlJxUkdJZkV4a2lzRjhVVGFJZERVcTBZQU44T2ZObWVMOUMtUXV3dTRQZFlpemJiQnQwdmdoS0hqY1o3RVkzX1pNYUY2T0ZpWGQzcjNHaTljVl9LOEE?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:43:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -2975,6 +3742,18 @@
    "severity": "other"
   },
   {
+   "id": "1a81eb3ba5f6d7ec",
+   "title": "垃圾回收车在榜鹅组屋附近起火 所幸无人受伤",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSVhselJ3TVNHZEwwSEZVRExtTHFGd01GMFpyUjBkbHBDVWdaREpHNFR5S01WQ3RncG5nMmlSdTFEOTlSSXdJUlpoSTN2TURDTV9kbG5aWlR5enhxT0NBSGN4MHFBN0ZzNmFFeTZNUjh0M0RFc3VIaw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:38:19+00:00",
+   "source": "8world",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "major"
+  },
+  {
    "id": "3e34a2e59a5b31a2",
    "title": "Bina badan kembali ke Sukan SEA 2027, Mike harap sokongan MSN",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHJ0Nl9BeFk3ZGlJZHdIZ1l6aXFINkZBWWRoejMxTDBQS21rWDJNQkpQU1FtOTZHT3NneXpxa3lLYklIT0cwUE9UbUY0ckppdDdrcVd5SEkyMnRralViek13U2FIQ0c5eUV6SWJWd0o0YnkxMERyTjhnNUIzM09mREhlZXZPYkxHZGZvNVlndFhvTUR3NlZCcVEzYjF0dTRuQnlUYk9lWk44NU4wN0dfdWZ1VE5rSU11N2VDbVY5Q3jSAcABQVVfeXFMTlRydDZfQXhZN2RpSWR3SGdZemlxSDZGQVlkaHozMUwwUEtta1gyTUJKUFNRbTk2R09zZ3l6cWt5S2JJSE9HMFBPVG1GNHJKaXQ3a3FXeUhJMjJ0a2pVYnpNd1NhSENHOXlFekliVndKNGJ5MTBEck44ZzVCMzNPZkRIZWV2T2JMR2RmbzVZZ3RYb01EdzZWQnFRM2IxdHU0bkJ5VGJPZVpOODVOMDdHX3VmdVROa0lNdTdlQ21WOUN4?oc=5",
@@ -3008,6 +3787,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "eb88eda3b948cb36",
+   "title": "Soldier missing after falling into Sungai Sedili in Kota Tinggi during army exercise",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2xuOF8tWmg2Q20zdWtMMDZETU9lb21fYVd4ZUUzQkc5TWhvTk1GYUlLWVZ0cDJiQXJ2eW04UE9JVHMtU0FDZnd0ckhtY3pWeGVvV2FQcjRqLWtOSktLbld0dlBobzZRVkh4elVfSWpfMTVfWkNDTC1rQUVyaUoxaWVIWFdYajlqR19oVEp1X3dmdkdhNW9JRmUzZ3RqRWFPcnRBR2hvYjVGM2dkelVsZ0hfUW1ERWxDN3lfR1kxNVpDWlBEcFJuMEp6cU9lVWdUZ1cxc0g1Q3A1QdIB3wFBVV95cUxPTW9LQWNma2o4OFM4QTdqS1loeUJiaHJqQUxSbVlZWV9YYTY3NnpCVkpqSTNEZ05TTmVqel91cEJWRlRNWE5vOG9hQ3NISHdpeHFqX3hVTWZaOUJKUG50OGZ5UTZLaWxKMFVTNUhCTXFfZUJqTTZZSVdCWk5KSGxDVi04SVI1SmhLczlqR3NVY3AxdkV6S25tS1QwdThfYVdtWVdjQ05Rc01td01jZVdZNlhXTzJNZGQtU3ROY0ljYUVUNkRwR0NhemZqaTF3c0x6YjNZQzExeG5uRUN1dFNJ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:34:46+00:00",
+   "source": "Malay Mail",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -3119,6 +3910,18 @@
    "severity": "other"
   },
   {
+   "id": "0c8c9d77ac0b6487",
+   "title": "China says US should ‘cease threats of force’ against Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnA0bFNkZWJCYWpVRmRnR0J5cVBPQ0JDLUUtTWp3blJBd2w5NDBpc2J4QzNHc0RMU21LbjdwYS01TlJscW1qNFpQUFVURC1iQVYyOE5yZUhfZjRXT2pBcHhUdzhpaF9WdktvaDR2TVFxVm9BVU85aHRuUkZZYUVLVHFtc1ViOHlub29SLWNUNUNDSjFvOWR3eUdLNWFvUzlGREZvcmlBaE4?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:24:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "d1fed8b4c38f5327",
    "title": "圣诞节也曾是禁忌？美国圣诞节的历史变迁",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wS1lVMHN2LXlrU2o2TURWc29TY0VScjMzQ1hrSl9UaUk3VGw0TW1UT0M2ajZ4ZlZoYXAxZGF2cVNXdFV5TW5MNzhILW80RC1kNlIzN0tEdU5iTl9PWVF6N0dJdmo4SHQ4cVkw?oc=5",
@@ -3203,6 +4006,30 @@
    "severity": "other"
   },
   {
+   "id": "585bc5ad935673d9",
+   "title": "国阵退出团结政府|称仍获128国会议员支持 安华：没理由解散国会 - 国内 - 即时国内",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Gc3ZMM3ZMR1ItWHJtOHZzUHc5X1g4WVFMRFluWFBORGdGbjBJVlh4VXJ5TDBrQ283UkYwZ09RekJLVlJhbU5aSmx3TzBSbDhLbGw3T2s0WkZ2MExCWFJHcTE4MjhzZw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:16:59+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "be0e8ae66406eb27",
+   "title": "14岁中学生骑摩哆失控 撞路牌再撞电柱当场丧命",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVmZOenVJSXJfaWZHQUVZSHd0eEU4UjR2ZkFyOFNKSllMVGlqNDV3TlN3dUcxSWdjSUlHVjNTOUs1Q2JqVGZHaE11OTFnamFmaFhKNG5qSnZ5c0QzT3JnR2pjcGcxWHY2QlR3NnRuT0NVY0oxTWtFbE5fZWpUZlhNTGdKV253ZGs4RkNkQkRTY050dkxjSTlRX1VQU1F3MUJYTUdNaTdPTUVjZ3g5bE1WZkl5cjRiazI5MDk1U3pSeTdHNTdONm5hcy1keUR1bDJYZllsU2x3Nl9BVlg2cW9mbVVoVkxwOUlEVGlmQ2ZIR20zN240ZkM1Rzg5SnlMcVdpLTNkMks3clVGcTFSSlNIUlZibFhOaDU0bWhBQnlXTFVQSThTYjJYVzNOYXlkTlFFZ29selF3cmRJclZUOVl5Nzk0ak9tQQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:16:58+00:00",
+   "source": "China Press",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "fatal"
+  },
+  {
    "id": "7c9612134f14c52c",
    "title": "吉兰丹河浮尸案 死者32岁儿 延扣7天",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZDE3YTdjdm1FVG1NQTBaeWJUZFR2WXFQUTVHM3N0QUNzTEM2UEhTTGFjNFZpdjF0VExxd0FtSnd5ZWhxRkl1c0ozMnZsRWRRQmtfd01PWUQtTk0xNVAycXFpenJDWlR2YXo4Y2V5Q3plZlVXZDNVNFEyWnktNGp4LTl4Zm92YXVFUXMtVk1HNDc3LUdfT3Q5OFAtdnlXc3pzMF9yWUMzMjNjb29HLW5JbDBoSWtoT2FldHpYeUF4c3BaUTVYWTFiMmh0Sl9JYVlQQW03TlhidEwyVUk4R2hRNUpGTHZJdmlGc2FQb3l3NXBpV2M?oc=5",
@@ -3249,6 +4076,18 @@
    "group": "non-gov",
    "lang": "ms",
    "severity": "fatal"
+  },
+  {
+   "id": "6673a0d3cb54a20d",
+   "title": "Anggota tentera jatuh ke dalam Sungai Sedili, SAR dijalankan",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmVYODBObEJqbm1jNk1UVThYTTN2VmxUQlVuOF9HSkFPTUNUUDhyaW5maHlPMUNHaHlGSDkzRjU0bWkzcTZxYVRDTjZDRkRLRHBYNlAxS2w0ZnBpbjV6czVDYm0xcHZrSzNvdVo2VF9KdjhjNHVKUzg5X21FaXhJcHR4cGZhRWdIRmpPQU1ScERPenlYbFVZamhBY2RXbmRCQUZObm9QcXJBdVZvY0dLVjBwSdIBuAFBVV95cUxOVXVaaE9ONnRnVEdrYjZSTEtlaW1URlJFUzJvVmpZUjQ2WVIzUnBqRkV6ckhIaEVlNmtqZzdXbGVzYVBESld2N3hWQU1BckNhSlhkZzFSWUpKbWFNTGVuek9CT3doUDlyaVNYR3lNRjBxeUMzSzlZcjVRNlNwRWx2dE5VZFRybXBKTm9razl4dHF1bFp0T0d0Z3hzTXBHbVBuQ3BBRGp2dkxidEUteGNCa3BCZWdiMWJN?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:12:31+00:00",
+   "source": "Berita Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
   },
   {
    "id": "567fa9cddf78073c",
@@ -3311,6 +4150,18 @@
    "severity": "other"
   },
   {
+   "id": "6ed3f22f68ab014a",
+   "title": "Ketua Hakim Syarie JKSM pertama, Sheikh Ghazali meninggal dunia | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTd6cjh0Q0tBSldEdk5FRVBzRWs0YjBpMmM2eUZfMVh1OE9WdW9FZENHR0p6RGpzRjkyZzN2VzRZbmppeFRXeHFLVkNabEdZS2JKeF92RHNnT0NqUWZIaXFIcjVJLURZUTRrbExrdHcwZTRNMFJVd0FscEpBVjhKdldTeVFRelNJMkZqeVB0TkllQWx2bzdHbU9Lb0h0NDh5MWNhamxrVWVoNkcyaFV1TWN4ZjJPWkNBenduM2MtWdIBXEFVX3lxTE9BZ084VEJPZ0toX2pPLU9VYUNjNzBVMU4zVG1GMGE5MWxqQ0MtVGgzZF9DVjJRLTJGTGoyWUY3elVJcWJocFVMWjRjVzJNLVdkY3lCcTNIQmFjeVl1?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:06:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "fatal"
+  },
+  {
    "id": "a8c02b7df92c0ee9",
    "title": "昔反稀土组织促环境局 延长咨询期60天",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSEVwc0dpUHRUOHF6eF9rdlctSnZJTHEzVF90YWRKRENYeG5DQ0hhQ1BEcWJQZEhzcjZZdXlNVHJpVVNKd3djczgwcnZCLXVfZ0hHdmNwalBOc3BySlFWSHdGU0JqR0I0dGV2c05IdmpteWs4T0g2QlhaaExTZEhzX1Z6bWo5QVd5SDU4cUgwNDVPbHY0Q3AtakhoakdLYkUyM0xJMVY1cmlmMTRXWGNGdUtLNEpIX2xHS1lCZWFBRko3NTdCWDBBMWxlNU9GUVZfSFBNZXZfcjhSQTF1UUFmbFhINU0wTk5MVHdZWklRc2Y3RTRkUEpybDFCYWwwTDNSemNnNzliaWZDYmFLZFV6UnVnbHNzdw?oc=5",
@@ -3323,6 +4174,18 @@
    "severity": "other"
   },
   {
+   "id": "6cf8d9afaa6a92d1",
+   "title": "Automasi pertanian bantu kawal kos operasi ladang",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ1hSR011ZXRlVVdKcFh4WXdrZE1SS3Z0Q1VCX3JPMExMbTRSQ01hT3pzYmNJSWlQN0VfWEpvaG5sNVk2NGZfVmlwWm92dHJzcWh0eHdDMmtQTXFHM0NaS0ZLa1JXX2FIeWRZdlgxRTlKcTExbUM0c1ROc1lWNi1rNlV3bWF3VElhYTJfS1lBQWoxb2dYbl9lbElua0dINVp2QURzenlsMDJjZGZabWhlTGI0SE9rVEk4Nnl2X1VBTzhDcEk?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:03:23+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "47b1d0c064750f9d",
    "title": "Japan agrees to record US$10bil payment for hosting US troops",
    "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/japan-agrees-record-us-10bil-payment-for-hosting-us-troops",
@@ -3330,6 +4193,18 @@
    "published": "2026-12-25T08:03:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "38e0ce1d9c789922",
+   "title": "Japan says data of 300,000 people exposed after cyberattack",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmdYVlloa2F6TF9WeUJ6OERHb1Y1aDVoRXJsR21uSHlzREdYWF83ME5VUzhhX1VrdVd6Yzc1OFlWT3BWY1NtMzlMQ3hvWjB3SGE0SWFqajlsTElXYld3ZHRkQ3JPZ2pyTDJLWnc4alM2elR6UjhYTkFubjl0aFJXM241S1FqdGxaX3lQWWJUTWZHUHdDQjB0cDZDSmZxeWxtck1nVkN5VFc3S0YyajY5NTFGYW0?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T08:02:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
    "group": "non-gov",
    "lang": "en",
    "severity": "other"
@@ -3527,15 +4402,15 @@
    "severity": "other"
   },
   {
-   "id": "19186161f788377e",
-   "title": "Penyelenggaraan Sistem Pada 26 Disember 2026",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZV9iYkhTSEYxaHhZOW1HaFE0SHhhZHJ4LUYzaUNQbzJ4SUxmX1JjU1BUR2lYbDV2THM3TERnWmlGcEw4bW9IMzB5V3NWaWJqNktPZWpvR0l0MnNQZVdNVWtBYm05NG1HLV9XbDZwMA?oc=5",
+   "id": "ba1c0b962a4edef2",
+   "title": "The North Koreans risking all on the perilous journey to reach South Korea",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGYzUkxkNW5Xakk4MHhwb3hfNVgxVUVHay1OZ2p2LWN1aGtacmxLM2h2TkI5ZDF3bzZEODhCeU80eVZUSlV4UG15SVl4WTlGbGlpRC0zdEtaZlFYUjNwNGttUEhGdEZUYUNRdExZNDB4LW5LalBRN2pFOERaT0psVlRmQWhNWF9SNzZBQUNLMGVqbUd4OTBOVTVwTVo0YlFYVWR0V3dCcEl2dng5WjFxampaWGQ0Y005ZGc?oc=5",
    "snippet": "",
-   "published": "2026-12-25T07:48:41+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
+   "published": "2026-12-25T07:50:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -3716,6 +4591,18 @@
    "country": "SG",
    "group": "gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "dbe2382df45e086f",
+   "title": "国阵退出团结政府｜驳斥“全民共识失败”说 哈迪：工作尚未完成 - 国内 - 即时国内",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iNU1uTHc0cG1hWUdkRGFjc0dHWmZfYm1icUNaSFQ3SnFxRVVNTFcyUlNyVDhuZ2JTQll4Q3h0eElUMVhGbE9oWUdURnZhdw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T07:37:32+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -3947,6 +4834,18 @@
    "severity": "other"
   },
   {
+   "id": "1b18c780754f8752",
+   "title": "Red Tide masih dikesan, orang ramai dinasihat elak makan kerang dari Kuala Penyu | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTlnS2hoUXdqeHhsMlBBOG1JU1A5VUQ1bUlRZ0hKLUs1S0ZCUF9sMEtycUFrSUdvdkZaaG5XQkZUbEFuTGRBcEFGY1ZsYmdhalRKcGloT05qYnozMW9vUnlYakpRWHg2Q1QwWDlqRS1ISFBDYjhBS2M5UmpkSTdYcUt0ZEVuejM4SW9WVzNvWHZORkhsSGNDTDZ5OWpDNklhTll2SndBelozcnVkajIyNWZGa2NGRUJCLTZHLTcxR3hDbGlpUmx1LWJPS1YwTVVabkZBVU0tRGNFT1dMWVHSAVxBVV95cUxQZUhUdEczOExvS2I0bnlEX0dBbjZtX2tFWlVPbklURHN3SnVqQmc3VjhMckJZS0Rsd1RCZ3BUVVNoVUVNMXg2Y1BtNDBDODdwOXdSRk5IOTdtcWpjdQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T07:15:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "52abe0e33faf869b",
    "title": "Cable theft disrupts ECRL train services between Bentong and Maran",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ29wM2ViRzdyMndveGh5dm1kUUt3QldDMkpvZ2psOXB2OHVVV0NUSDdKNWZaZVRkQVd6R0R2U1VyeWNxQjlNLThSaXZpSnJPWVlRV0JEWkZ6aGw5N2NiZFpsd1RNdlVvaDlFTnpiOVFHalNLc2FhMnRpRDJaOWUtYkNVSjlhUkRRS05JR2Nianc2TDVRNlpxQkwwd2pmYVRKWFN1R0syVjF6THFTcWVVWmNnUmkxbEE0RXh4NGhOeWhhd9IBxwFBVV95cUxPUWxjX19HUTVQRjdQN1UyVXBseTQ3cW1TbHh5Z1cyYXNnUTRsOUpQYVdPV1NveTRNYTh4WmRMMUxKZ09lRmlPN2taNFJmQ2NscmZSY01TM2l4SXM3TWdWa0VJWllBMTh4OFRxTzlXZUVyS0NhN1FoUEp6MC1fQjFNMWpBbEpWZXFqa1FEYWZYaWFXRkFONkVEblE2WkpyQjNSYWZMdFFKNGNZUWswTTdjNHFob3RlaDdCdTUxR1BJZWNFTWxqNTNF?oc=5",
@@ -4043,6 +4942,18 @@
    "severity": "other"
   },
   {
+   "id": "479059563702529e",
+   "title": "又是别人的公司 京东采销员工平均花红14个月 - 财经 - 即时财经",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WZVBjZjRhYmxzcFNuQ014U04wc0J0bG42SjZZNlFoZS1hX0QtYXZCU2gtRi14SmJZd0ZmdlAyUTRERlhVb09WVmxJY3FqV25ldDN0UGxFVUVsQkM5d2FtZTJWZEZIMDQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T07:06:38+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "ec4386a1b436041d",
    "title": "Program Kembali Ke Sekolah: Lebih 3,000 pelajar di Parlimen Titiwangsa Zon Keramat terima bantuan",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTmZ6R0g2NGlwazlzRENyNEluMnFia19RUnZFMGd3SkxCc2wwbElnVVpPWnRDN0NHU2x5MW9VM0Flek92dUtxc2NIVHo4VzMwQVFvRENBUTRVNjRKN1NKX01VNXBndWtsMmJBRFlJR2Y2U2U0UFAxUUxZRHdXYXhqdmxKYnRaaXZNTnY2X2E5bndXa3ZGeEZXcnlYX1Y5X0JjRFB4MG9jVXVlbnBWSG11c2NScTYwWGs2eUFiSUxZSWrSAcYBQVVfeXFMTlZodUZabUZIcWhGUEJxcHlkMHVCQVd2SFl1YlRQeEFscUhNcTc4dXJmQVVMZ1l1dDltc1NxcEN0VGgwM2d2NWtRR004a1NUbm1DV3Zqd2xkQ2Ntb1U0enRna2MzbGNiMzdOdVRRT0dYUjRUYVdPV1B0NUFQLUstdWliVTdDTkM1ajA0eEJYX2h6Tl84SVEwQnZZYldfR2F6cmp2S3l2bjc0MkRyVXJPbFlOZDVZQ1VfUkNTVklNUWUyX0pyZDlB?oc=5",
@@ -4059,11 +4970,23 @@
    "title": "FutureYOUth Upcoming Happenings",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGdORExPN2paakNNamFEeExkUHBsT1lMbVFITS1zOWdTV1hmQzNEbUxDbUVCY3g0SFF0aXlQWkplZG56WEt0TkYtcUZGczhoeWd3YUxxNXlwQkcxcVJGYTlYaC1INjQ5U3JFX3oyVVFyd2ZBR1Y4c1NEMndyWjdMZEJZTUlIcWRjaThMX2RhclFnVzJBOXc?oc=5",
    "snippet": "",
-   "published": "2026-12-25T07:01:58+00:00",
+   "published": "2026-12-25T07:01:59+00:00",
    "source": "Gov.sg (all SG agencies)",
    "country": "SG",
    "group": "gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "aa02d101d91e13af",
+   "title": "Aliff Rakib sah bergelar suami kepada gadis Thailand | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWFYSnB5MkVWZTJjZF93VWlWMWhYY3NJUmhLbUZjWWJYNmxDbkxrbzU1YUd1Yk1wcGV2OGphb3c0OGdxRlZnSTV0cWFVU0QwbFh0T0xwaWpIc2hLOTRwak5ZeGgxMzdMZUZXcWR4c0RHMkVGYUlfcnRMZGlGdzVFTkJvS1kzeWtSTmMwU3FXZzg1X29GV0NMTkJneGRaYjhNR1dwb1pkREUxY3hSTkNtN9IBXEFVX3lxTE1yc25TbnJXNlJlVkU3dzAxMlZGUVZpSUpUeTRiZ3FKc09FeUJWMmpTYnJuQWVCelZqS1NETnpwTExTWXd6M3ptU0VnNWNTcEdEM0FLdTBTZGJWMFpq?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T07:01:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -4100,6 +5023,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "a93451fa2d54984a",
+   "title": "古城 | 星洲网 Sin Chew Daily Malaysia Latest News and Headlines",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oa0szR2FKMHdlNHVFSGotUmVSMlFzaGR5SUhjNS1VTURxRk5ubEhJMndVczV4UVRqWlhvZ0RobXJwdl9I?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T06:55:04+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -4427,6 +5362,18 @@
    "severity": "other"
   },
   {
+   "id": "814e1485d7611968",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEpycTJQRXg1MnpoVjc5Rno0cnh3Z3doc2N5bEdXd00yelFnYjhlT0xwM3pudl9ycWhCalRrbUFKRndRTVZISVAyb3NCM05VWElPRHVfZ044YXN0bU5Nbmt5YW85SXFQcnpGM3dGajVDdTJzTDd2Z3VrMzQtSGlXa2tDMy05b09Xbm03UzU4QzBweThzZ3hHUGxRRHdKQnVGUkVNQTQzUkRicjcxMV9RRDBR?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T06:27:00+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "7194395af1736431",
    "title": "民调：AI成2028选战包袱 美选民更倾向“零接触”候选人",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2dEo0MWY1Y1czZkgtZmFQMDFucHdXNUd3SmZHQWNKQXhBcjJ4bjgyN3JCOGtkaHFucC1JX0NMa1I2aWt5UFpVVU56bkJzT29Ba2d5OUNxNTZWLVhwSF90SGRvSVNjVlpoOXhR?oc=5",
@@ -4484,6 +5431,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "d244a5b8342515d3",
+   "title": "女股神最新动向曝光 减持辉达增持台积电 - 财经 - 即时财经",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHeFhnU1hvWXhMNFl4V0ZlWXg0NGpScXFheExrOWFOUWM3QUtNS0tBR2xKYWNjYkduSk9wNFl0NFJJVm1UWEV0RThvR2JiM2lQUFpZWnMtaFVYM1h5QTFtalJBaFVJMFE?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T06:14:50+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -4619,6 +5578,18 @@
    "severity": "other"
   },
   {
+   "id": "b9ca02853e53386e",
+   "title": "否认失党籍说法 佐哈利：只是遵从元首谕令续任部长",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXZvb2NhamFfcXZESWF0RmlNRHNNYW1iek5oZzFNQkIxeUlvQzZpVWRZcGJqdm45VHcxTjJIWWtDNDF2RE10UlVVUzBUcHNhTUNQMll6aVFUZzFCa0NUcjlVRnY4N0tSbThHLTFHVXh1Vmw0aUZNaUdEQjIzOFIwOUZHTUNwMmllei1NXzZmN2lpRDBxb0tEUnhfTWsyLTJwaEJZVFZ2d0QtYUE3OU5odU9OSlBUQQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T06:02:11+00:00",
+   "source": "8world",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "3c28a00b8789b181",
    "title": "Pas sokong UMNO tarik diri, PRU16 perlu disegerakan – Abdul Hadi | Sinar Harian",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbW52RTc3b1Fjbkxxb2xlVFNOQ3J3cEdiblRvQTh5UXJzTzlvSkdHMXNyV1JkTE5iRmVtaHZ0VkhTX28yOFlBa1RPMGgyNElsUURJcDVvSzRiWTZ4Y0FtV1ZxRjZaYzRucFBYd0RWcFNOY2NDWHNoaHlJWDFITGw2NTFXTnRNbmp6M1I5MmpZUHR3aE9sT3hSb0lBVHVrOGcwU1NGYW16Y01pSGxWN041WWwwcXJKY3VRMWJ1b3J5S00yaGpzT0w40gFcQVVfeXFMUEdZdzNueDdYaDkzSmhmdHJxUU55a1AxOWs4RlJMcjk0cC1RbDk0cjRpdXFoT3pMU3N3RjViSElpQnBHS0VhZ2ZzbkdNOWhLLTNnaWdmTFcxUzlNV1M?oc=5",
@@ -4718,6 +5689,18 @@
    "id": "0f03cb316b601a9f",
    "title": "Trump says he’ll decide on Cuba military action ‘over next couple of weeks’",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWW1JOFR1OEN1RUV6Ukc5QTBNRUNfY0RUY2QtLWpQYkVZVHdVUVVkcTRQX1VnZUlmY0hpa0d0SHdaejhlWE5GZjQtdUdKQzRPZWN2R0dKTkxob2QwdHVQR3pFNnNJZkFUaV9CZHhsNkwwSmZsdEFEcWtUSFhIUXZTQmU5bHlJUVJTTU8xNEFqd29EdkdEb1dNVUZ5b3ZJbnpkZUZjMnVVWHVld3QxVm5KWHY0VHFaalBrMW5fTHpzaUhqX2VYVlHSAcsBQVVfeXFMTkhUbmktTG1hdXpUd0JnampkX3NTS0U3OWRfSmhyTFM2MFNvd1oyTDM2OHRDREwzVFRMZWs1NnhoZ3l6dXNJWlN6QnlldkFLSml4RXRpZzIxV0NjTHM4VEQ3bXgwYlBVVG5iYkZTaGFFT2o1bVFTQjd4dmtQSUdlaXRxSDFWZThZS0VsQTc3V0pMdGFkRVMxNU9WeHFnd0pOR2d5T0hPUTJHUVZldTFsdEg3bERZMThTWUYtelhwMldlY0ZmWlBGLXNwaW8?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T05:47:45+00:00",
+   "source": "Malay Mail",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "78286797798587b2",
+   "title": "Singapore police arrest man near Pioneer MRT station for carrying cleaver in public",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNDNvUHpjSUpqTXlWRDVIY2J6RWVJd2NtSlZ0bUIwZmtSemJNcGY5NmJHelM4ZjJmUG8wRFhMZE9UTXlhaDV4c3g3QmhEVjdRVHFLNDh5RkNOY0xGOGdGa2VHTU5mRkVPcnlBSnNwSXFDVmIwa1lxUkk4elBTTTRnTmwzWHBjNWV4MjVjQ0JUS0tsRmE3VWgyUjJTSFFjZk5MSlc4eElFblRiam5QQXJuY2g4WWpRektqdjVJNkFTN1Z1VzRrQ3k2YkxhNVJrWFZpVmlXY1pYMElSUdIB3wFBVV95cUxOZVUtVkhyOGsxWFJUd1dfT0xOWU9KLVNxRmhpbGJTamRKckxaaERoalo1YlpoU0lBRXpnNGJjRGJOX2FDU0ZrRTU4NWlsM0xBYlNteVV2MlpRUThITUprOHpxMWxoR1F4QWxrSU9qTkNYcHFKbkhQWEFSbEliYW4yQm1RbzJJTTRVdGgtVkNWcHZxTkFZZzJCaFZfb0JkNE1WYXVJR1RnNkpQQVZKU2Q1Rm5PR0JVT2lNamJiYWs4c3RDTWFtNjduX2FvVWwzeFlrY3dhVGpFcnI4YW1WZVRj?oc=5",
    "snippet": "",
    "published": "2026-12-25T05:47:45+00:00",
    "source": "Malay Mail",
@@ -5291,6 +6274,18 @@
    "severity": "other"
   },
   {
+   "id": "2d51585a75a6ee83",
+   "title": "Trailer crash causes 20km southbound jam on NSE near Ipoh",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVE5TcEVGb3N6bmNvUFdsMmhDLUhCOWJPcUhlX29acHFjMElHTlRrRjB0alh5MThtREc2TVg0amlBRlkxLW5RcXZFenIydV9uai1KWW44NHViT0NYLURteC1md0QzR3dDb2FJa0QwS2FjX2VJQURoTGp0ZmFaVkstV29ldEJtZGtrWVhlYnUzNENnX3J1ZTNnb3lRT2Q5VUxka01GWWpkSWh5NTQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T04:57:00+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
    "id": "544939c2b63ea5c1",
    "title": "Christmas Day congestion: Heavy departure traffic at Woodlands Checkpoint on Malaysia-Singapore border, says ICA",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYklwbFl4ek1DYVhlYzkzXzViRy1ibGZsNGQ5YVAwMmlHQUUwYWc3ZFdzSE9vRDBndDZNN09QUUZsZnVVelJqWEwwNTI3ZXh4Z211ZUQwMTFld3l5eWpXZFN2MktVZGFyMHk0a2tKcXE2Y09yVElmMEVxQkdXYU9rVTR4ejlJMG42Z1dHRWpQTFNrbFgwLVF3dXZzUE1Hai03SmpWU09md2tSQ3YxVExxVnNLdWZCVnYzN29vLXVnSXZKcHlJTHNRMm1MdUFmSXQ4Nk9yZ216RHp5Tk1QcXBIZTlBS1JkS2NwT2hfYVVhdkVTRkNfblNGcGdIRXBzUdIBgwJBVV95cUxNVm9pLXRfRU9ZZXdqMm1VMzY2OG1CTkhfcC1XWDZ5d3Z4Rzg1ZkVOV3BranRTUF9ORG9oLUdCdWZqdWVsbjBPNEQ0YmxyNWUyZzg1ZFlNbDkzVlpYVWo3QWpoeTEzcHlNdk1VVk1oMlJkNUZIS1NHb2o4Wm82TzN3aHRtMmJiMjhMeDhlX0VQMFUzOUVHLVgyRjdaOGZmajl4eWdIY1p6VlJvWjFSU2cyUWRUdGwxM1NpUVZQdEE2TkJEc2xVSkJjM3NtcVVIUTRYaTdWbjdpdFlqaVN1NlRieHV6QWtPNi1zSFh5bEFRY2FiUjFnaUVITUhaQU9QWDU0RFJV?oc=5",
@@ -5321,6 +6316,18 @@
    "snippet": "",
    "published": "2026-12-25T04:45:31+00:00",
    "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "81c3cc3a7971b7fa",
+   "title": "外界促延长EIA公众反馈期限 环境局：须遵守既定程序",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQc0d0MEhwUVBNdmlJcFJBY0loMjFxWWVkZlNuRVBIMjZhUkZLRFZUOVEtM25VZzVsRGt3aXgzZ0ZYLUpmV0dkci1pZGdhS053bjhkbUxGWG52VW52TXhNRXdiUW9FM09Md2JTbkVNZTA1Y0lEQ0NHb20yaU1vQ3ZZUGV0NzBaN1dTZHV6RnQ4TFNHMlZ3dVNtaFRqQnc4SE5ld3ZicENNc3ZlLWl0M1kyNWQ2WlR1OFU1WjVSTTNGMFBOWmF5SGRlczMyY0Z1NUc1YnNrblQyUTlZY0FyTjhWX0VKNlR4eXBLd1EzNUV4Z3JGRUxmOUJ2a0hKcHJUSkNUMEhJdGlhSWQxM2hNbnJCaHo2Nk1aX0ZzSnpRYWhPODM2SEZhZE9VazRlQnpnTXRUa1JLTTI2ZUNvWGN4T1RXeERlanBPQlQxSmctVnhra2ZuTWs?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T04:44:22+00:00",
+   "source": "China Press",
    "country": "MY",
    "group": "non-gov",
    "lang": "zh",
@@ -5396,6 +6403,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "950cfb2710d10a0f",
+   "title": "Sailing To Phuket Offers A Different Holiday Experience",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90WDRKTGFuZEhXcTJwbFNqa0JwaWtPc3RXeXVYNVZxN1JVUFFJanlDVXBMQmR4MmExMVlvWUtDSkp5M291b1VTNUh1cWxGU0JvamItMjhhX2hnMjFvZFBfazF3?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T04:35:31+00:00",
+   "source": "Bernama (state news agency)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -5735,6 +6754,18 @@
    "severity": "other"
   },
   {
+   "id": "dcb379899be84077",
+   "title": "Rakyat Selangor perlukan mandat baharu, bukan hanya MB baharu | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGgwZ2xGS196ZFdTYWVuZHV3UTFsWUVNaHRPU3VjYXJCbkt1MVVoTW9sQUw1RDZ1UUtzTGt2Y0tOMFphczFxWTVQUDA3bDFhek9COEE0NThYN1pqQWs3YjU1ZXlnYTJLR1g1WnBQVGVST0pSdEZ1dmYzVnFaVGdsTkhMOGc0MnVqeS1NUzl1OGdXcEpCQW9kak9UdGFRTWJ3bEtWeWkyQjYxQzItV0NIZ2VhVmo3SUFfYXpiddIBXEFVX3lxTE9ORWt5NGxfYUw1Z2R0YUoxTVRlVzZ6TU5RX3dZZ1NFNTVqRmJUd21nSVg4d2dkb0tOczA4VmZUOFdyNTNGSUtwRjFjelBrR0I3LXFGN3dXYXpIcjNp?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T03:58:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "87f56f4ac347abad",
    "title": "Kes mayat wanita diikat baldi berisi simen, anak mangsa direman 7 hari",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGRVNGhQMGJFa19QSUR4dkVHTHBtOE1MMVZLS25hU29DRWFSYUxnanJadEFsbWxOYklHNklualhZT1I2NTk3Qm90V1V3SGVOOWJmLTZMaHpldkZ4d0xTdHVickpQRk5UWlk1UHJVZXRtcmZjMW9mTmNXZHI5eDVRbGtaZDltTUlreVNfaTgwWTZodHNmekQtUEJoZG0tU0ZXeUxoTnAwRml2aWFmRFhicVZKcFFrZVQwaXVhZ2xBMU5fc213Umo5OHpKZjJlcXVPT3k00gHGAUFVX3lxTE5hNTltR0RSR2NKMWt5aUw0VV9aaXBsdGE1WllNLVpqVUhtc0NsMWk4cExiUEItQktKTFRvRnNlUFNfV0hLd1RscVdqM05tT2o5Q3RlWFNrVUZDX2JNa01VRHk1QlBtMVdSRnRGNV8wQ2lYOG1kRVdJVG50X2FSNnJDWkQ5ZFZucDFpRXdwcXh2T0FyckU3VThERDFtUFM3Mk9lYVV3alJVRVRReFFZSnZLZ2ZxQ3VnelU3Wlc3UV9fellHQzRnZw?oc=5",
@@ -5795,6 +6826,18 @@
    "severity": "other"
   },
   {
+   "id": "69840a2b136db9ad",
+   "title": "UMNO jangan lengahkan titah Agong demi kepentingan politik – PKR | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaGNwZ1htek1mSlVSamgtVEdLNHdGYUpXajF3RkJXc1pVTnV3dzFUUnBUMG90N2JKVjdwUGpVVUF6OXhoNkl2TXNlckx3MVlsR0o2Qzc5bWt6bV8tVWs1QnR2bTZuR2lFM0MySkZxejNBOHV3RXhjWERTRzZoVVR3YkVxUFIteWJaUUNHZXZWWTVjZTczQTFTeVJwWDFCckFxY0ctNkM4WkJtd2Y1b2FJd2prMXpKWWs1REVzODJHX3ZRSzFnV09YZ9IBXEFVX3lxTE8zVS1tMzJQME1OME1keFFnSENrYU54bjE5bHNWcVlhMDhnQjdrMWYwMEhoVTg1ZnE4RHJrbFZoS0d3dFpicUlsbW9TWFIxczhyQVo0bHNSWUE2bHF6?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T03:46:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "074492dec6f4efd7",
    "title": "AKPK FEWRC dedah penganiayaan kewangan antara ancaman utama terhadap warga emas",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRC1VZzlkOTdabGhXSkU0RGhLbjhJRWlnU05xTWljcVVfdUh3UHQ1blEzN19hb2tmWkcxRGp4a3hWWDZpQzVPVlVza3JUdktNN3JwZ0ZBSmppd2Fxd3ZnM0dyRDY5YzVCVVZ0VnFaR1Y2RnZCMXpuRjZlaGdMZjZZcWRUODk4TDQ0STlrUFJqVFhaQko5dVpxdW16ZVd5R3dOSzdwcFk3X2tuQlpuT0RXSjd1RmZrNlZaYXJGU0R1OElwWXBORkHSAcsBQVVfeXFMTnBCZG9lZnpkWnFlMDdqV0ZPYnFjbklZQlFZU3NDUnlkWURSa0dBNFlXbXByM1lSaVFPdDQwMkhvT0FXV2xzX3JmRTUtQWVZM21QdVVjcWhFc0ZUVmlmenNGQW1FLUZmNXk1dmJDdGhDX3dWTm9yTlIxQUJvazdiYUVqVW05NktCSGdqQ1FwYmZ3RFdNOFpMbS0zNHJFRVhpd3Nja1h3d2RLX0JobUppb1Jnem8wWTM0R3htcDF1cjA2bDF6OGhuZWY1S2c?oc=5",
@@ -5803,18 +6846,6 @@
    "source": "Berita Harian",
    "country": "MY",
    "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "8b953104466290c4",
-   "title": "Empat individu saman kerajaan berkaitan vaksin COVID-19",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGhPMlFuRTJaN3puWGFfTGRIbHVzV24wVnRwUVc0b2ZEYy1ld2ViUF9rem5yelpxNU1GQ1drMlJOMXBSRzRCNmhFQW1qbnJybGQtMVlsZU1XMFFwcWRiQVMxbGpNenJTeTdfd1piUmpSOXBCeElpRGN0bGR0d25EQVRCQjkzZVo5Sm0xOXlWY1dTQlkzVU8xaFA4djI4UEZUV1BocGF3d0hLZ3UwcjFFSmVqUTZDd1U1eTQ2WHBtWXZHTldoYlhSaA?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T03:44:35+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
    "lang": "ms",
    "severity": "other"
   },
@@ -6167,6 +7198,42 @@
    "severity": "other"
   },
   {
+   "id": "90863c775b2b6bf6",
+   "title": "中国异体字大系. 篆书篇 | Zhongguo yi ti zi da xi. Zhuan shu pian",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KbzRrVGJsbGUzX3Y1eEhEVlduakNwWmRQUzlLX1NVd1JibXpQSl9laFBfUnRndU8tMmd4YmVuclkxdGtFVDhyQ0h1ZGVuM2Y1Zlg2WXQ5VmpVNXdhR1lGeEtnZENMNVotUGRFT1ZvSmpfQXpJRmxuQnlqaw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T03:09:46+00:00",
+   "source": "Gov.sg (all SG agencies)",
+   "country": "SG",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "be69fb752fac7911",
+   "title": "向中企泄露OLED技术 LG显示三前员工二审刑期加重",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HSlJNX1RndnloanhHbDRtSWoxbEJTOHE2X3o1REZfRlVmaWRUM2FWR0dTOFJDU1V5eHZ3cnI5SXRDZWRhYnZ4d0x6VVBiNmlXTlV5SlJ2RUtvS2pDTWlSNTZRWDBkZ0NVV1pN?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T03:09:00+00:00",
+   "source": "Lianhe Zaobao",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "a16c91d0ab1a8818",
+   "title": "喻今时如冷战巅峰 教宗平安夜吁仁爱谦卑",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQVUlsTW95cXkxenRVWXM4YWZ6Ry1XNVV5eVU4OURWN05YR3F5bk03cGtwdVBaQU92cWFtMGgzY0JVVVhrRUxfQnoxT1RnZzdEb0VWamxwekhuTWpPOFo3M19LWVRMSVB5c1JMUzlRM3JTdUFFNThycVlaNk5rbG91OHpRUEhkUkRlb2kwU2tIclV5VEoySTFOakhyaENfOXhIMFhDcWtvVEN2ZDRIbkNBRFdUSWZXdF9hMGh4M0dKUUNmV0NiWkU5eVJMYzdPREw0d0xHRXZPQzVrSHdvS0FtamM1UEYzYy1YWDBMYkRMZXo3R2ctd0locVA5T0l1YWhiZVI2SXRwQ0xCY1BIYkU1Z21zLUhpNk45cGJKXzlIVWR4Qm5vOWRqcnQzYw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T03:07:51+00:00",
+   "source": "China Press",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "587af340625b7cfc",
    "title": "'Loading bay' Hospital Putrajaya dinaiki air susulan hujan lebat",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlBhYWFGMDN5NjdVdlBYTUM3VGVLSTM2ZTZWbG9OMFA1LURPRXAteXJKY2tYRllIMTlmVDVoUGhOSjREcFlzUTF4SDFxcV9FakZpdXdTZWpPNC1Landfajhvb3ZnZnA2ZmhBSm11UndONGsxREpIQVJwMGN6U0pOT0JaMjhCYWhHVkp3bjlNdlhNRER2Ull2eWp4VTJOMHkyT1lFQi1ETmdUQlFUYkZvaWNkWnJ6NE3SAbwBQVVfeXFMTlM0Q0NOM2cta29PYmc4SGRHeDd3cVBCb0JJY1FMQXdEbk1fNnUxZmFWUm5XRTFqcVZCTEpDR25CM2xlbFEwVkVidUVKcmEtMXRvOTlmUzJLejEydm1jaC1aRFJ5NHIwQW5hT0Vqay12cWhISHB4ZjZMNnJrZUZjQUYtUklzMlBQLTlCLXdvSS1tdlFNQ0pZaFlicWktUFdHSUh4ZlNCMnUwWm9QWEZiaWJLbDJ3c3prZGNQZGo?oc=5",
@@ -6260,6 +7327,18 @@
    "country": "SG",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "1a4afc3f42f6cade",
+   "title": "获赞基因太强大！伊能静10岁女儿身高直追妈妈，逆天长腿成焦点",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jaEhNdFZ2TGd6Q2F6cWpIcFdqTjM1eHRrS3ZkcWJQTG9DZzE3RG04X0JuZ3ZjZjY0ZmF3SlgzOE5uWDNhenpSbzdlTWhyUWFXUURxc2NvNExXbDBURHNvS2ZVdDlmalpBc1piZEFR?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T02:57:22+00:00",
+   "source": "8world",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
    "severity": "other"
   },
   {
@@ -6611,6 +7690,18 @@
    "severity": "fatal"
   },
   {
+   "id": "bf3806fd1127ac64",
+   "title": "今天你懂得生活了吗? = Learning to enjoy life | Jin tian ni dong de sheng huo le ma? = Learning to enjoy life",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hNHJxb3YteUNlTlQ3Q2pxZzlHdmlfdkpDQTV6OFAzMXpVaUtleHpQQlQ2MFVQRG1YU0pmT191Y2duQVJOX09KUjctMjNGOW1VbUdUeUgtVF9kZk81M0N0TXdiSUNxT1BEUERfbXliS2w2T2I2SHVsci0zSQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T02:27:10+00:00",
+   "source": "Gov.sg (all SG agencies)",
+   "country": "SG",
+   "group": "gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "c15a738e66287ac8",
    "title": "坠“假警官”电话骗局 官联公司退休男痛失逾49万 - 国内 - 全国综合",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRWhKclhfTjVMOWVfZ1AyUHhsQXpJa3d0TkZZMDNGVDczdm1oRng4VENqMHFkRExWVlZtMVdBTDRQLVFvdmdZZXFGTzVUa0pPb2JPRWp5UXZkeUpxU18xeG9xSURlZw?oc=5",
@@ -6700,6 +7791,18 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Kd0NSaFVzUm5NY2o5dFdFV0FDbk9QVjlVeUhwbDhJdnhCc1FkY05kMWxSWkk4RUV2TWk3RHQ2bDRkWTg1eHc0MzZZMUQ3ZzlRMUJKd3c2VkZaSkg0d2dPZjRnLThPM3BYMGc0?oc=5",
    "snippet": "",
    "published": "2026-12-25T02:21:13+00:00",
+   "source": "Lianhe Zaobao",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "7644ba526a15b537",
+   "title": "驻日美军五年分摊费破纪录 日本出资百亿美元",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xb2NpUzRhRU5qRlczLXRybkdsbUQzamZvMlRZNU9IdzZzY0NqSUljak9Obi0tM1RKdWJTc29rTUV5R01fZHROUDg0UWxac0E3cWtNMUltZnMyZGwwM3ZzelFFa2U3eFZpZ1Mw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T02:20:53+00:00",
    "source": "Lianhe Zaobao",
    "country": "SG",
    "group": "non-gov",
@@ -6827,6 +7930,18 @@
    "severity": "other"
   },
   {
+   "id": "3081c1748788b29c",
+   "title": "游艇黄岩岛海域电力故障 中国海警成功救起4大马船员 - 国内 - 即时国内",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UaVpQemUzUjdyNERRVUcyTVBjTEtSbXkwZUF5a2UwNlZ3aFRnLXpJSC1ZeTdZakV3ajZITXlIMHM2RE5IdllRbTdNUWdpR1dyNklOWGJFdkRxUUlpZTBOeHB0aEVEdw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T02:11:42+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
    "id": "4bb2502fd89be96f",
    "title": "纽约地铁女乘客遭袭奋力反击 直言不想成为下一个梁杰财",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdjNzMHl0RFhnN29kZ0JpZzd3UmhidmhLRXNNYnpaa29ocEM0amJFUWR3dThNWDZxUFZ2aTRzckNhdTZiLVZvUVlOZzVBc3N4VjdWajNxX3ZyOGdwYWpmT1dad29GdzdvUjdBbFFxaHZiOG1FWTVVUFA1a3VpWkJoZDloc3ZsQlZubXlKRnNVdFdDdkFtSllhckRNN0dwdDZZYTh2QXN3?oc=5",
@@ -6861,6 +7976,18 @@
    "group": "non-gov",
    "lang": "zh",
    "severity": "major"
+  },
+  {
+   "id": "d21190f02e7c6726",
+   "title": "中国嫦娥七号探测器发射任务延至明年执行",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05SFNBcFJ4NHFDR1BoSU9hY1JnMGxwcWM0Y0Z4dE5kNGpod3dMXzlHV295VzZtVnJBbkY1QlpoVF9KeW01SXhXMGE3c0o5UlB0c19adGdrQ3J0SmltT1lkd3R6ZVJOQm9wQmZV?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T02:01:37+00:00",
+   "source": "Lianhe Zaobao",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
   },
   {
    "id": "e43ddccb500e9c68",
@@ -7055,6 +8182,18 @@
    "severity": "other"
   },
   {
+   "id": "db4045665bcdf8d3",
+   "title": "Last supermoon of 2026 lights up Christmas Eve skies in Singapore and beyond",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjV5d1M0alVyUjM5azlZbUlkcTIyZi1DR2R6YXpHa0Vsa0RKOGhTNnQ4NjRrSlVlWVZBREtRWmdXSXFyRTlIU1ZCTlRQaWxRWnk0V3I5T1AxeDVnWlE0a3R2Z1pjVks3NnE1RXcwZVgyamlpY3pKRElFYlpsRTRtN1BmNHBKU2RpS0FUR3FfRm55TnMtQjlaVnlRWGpvWVhNQ2JOeXFPaHd4YUV2Q3hrNTZwV1N3Zw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T01:35:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "016da936a98f1fe7",
    "title": "Isu sambung bayar Honda Type R, pemilik dipukul lima lelaki disyaki penarik kereta | Sinar Harian",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT1hLQ1p2X0p0QXc5MnVnSzl4Y28xek0wcS1YSkMwM1JiWGIwenRkVVdVcEM5bmp1Rk9PV1dFdzBxcnhLaUs1ZjZQV05sVTVCMm9pNWxoRnQzSmNzZXdjM3g5SXFWNDlpU3dMNHR3MC1wMl8wR0pob2tqTGdxeEtwbmU1TWRPdkxUcGtqTW1NLWMyeUs2UHM2U2p5TWoydFd1UkVXRXlXQXNKTmdhRElmLXVTVTEwTzJqRy1uV2Q5X2ZqQ3dNeEJIY1VnRHRCb2JQT29HU09NV3LSAVxBVV95cUxPdThBYXhMRzBTS1RRLUg3SjB6OFNleS1ZbWtMM2I0Tkp0WEtfYUZVM283dFRUbk8wRk9nVlVuRC1oQ2g3Vk5yanJFRkpWWHRlMUU1RWJNemdqQWhqSA?oc=5",
@@ -7091,6 +8230,18 @@
    "severity": "other"
   },
   {
+   "id": "eaa3275b526fc157",
+   "title": "MALAYSIA REAFFIRMS ITS SOVEREIGNTY OVER SABAH",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTM4U24xVWpLRGxJbmV1WklnR1NsTVZDbjNTVm9QY3d3bXpYenNJRkpNNnhfelNRSE9oUWJqLTZlcDIwT09aU3BYUlVwOEp5ZXB5RzQ5UWxYTEZTLXdKY3V2alh1UEpOOE1tWmZFRUlzcGhjVTl4TEUtRm40N0JIM3huckRGV3pITmZN?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T01:31:44+00:00",
+   "source": "Gov.my (all MY agencies)",
+   "country": "MY",
+   "group": "gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "1b8a08a88f073d6a",
    "title": "日本北海道及东京周边等地 未来几天料迎强降雪",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Z0pGR1JxdXpyd01FZDgwX2xlNVcwRXo1NWVqVGJiQng5R3pPc1dPX1VDcnI0ajlRRXA1VlFSTmhnTW9qQ0JPbkpzQkpHZzR1OWNQU1V3MW40OTg?oc=5",
@@ -7098,6 +8249,18 @@
    "published": "2026-12-25T01:30:28+00:00",
    "source": "8world",
    "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "bb12662b5b5c0073",
+   "title": "钓鱼遇持枪逼脱衣 20岁男子遭新手男警性侵 - 国际 - 带你看世界",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50SnZpeWg0UGVFYU5YSGlDbGxETEZGdHZMcGlvYmY1NFllRFlfcU9NdC1OUWlmRXJhMU5MMlNBZV8tRllYZGFlRTh6OGFvdw?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T01:30:18+00:00",
+   "source": "Sin Chew Daily",
+   "country": "MY",
    "group": "non-gov",
    "lang": "zh",
    "severity": "other"
@@ -7208,6 +8371,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "2003056924ae7d03",
+   "title": "Bergaduh kerana kerusi direbahkan, pesawat terpaksa berpatah balik | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTZucjFpVGVZM0FyNVlXSktSQktOa0J5WlJ5Wk5XbkN6SnkzQmxjenpaTk9aUkc4bzJjeUE0bTJScjM1RzZXemdSVkpJenJXVnRuRFFUZHg0cGJid3YzSzNDek9sNXZ2UmRjMTRncEs0VHYtX0lDcEl5UV9HRk9Pdlhoc2xQSkVnWm1EWWczQVlYSzNjNHVqSUxWMF9OZnp2MDhmRHoyM1U0R2FyUXNMQWZ4LW5zZ3Z6SUHSAVxBVV95cUxQS1A0SzhsUzl0ajJkZDNsSXBrWjFsMHZ5ZTRRSlBvSExMdXB2ZUdkTkt4bkpDVmtBcDlSTW9JcG1waWI1YkFwWlRhMnV3bzFwNXlrV3dEX1lmRWV4WQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T01:20:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
    "severity": "other"
   },
   {
@@ -7439,6 +8614,18 @@
    "severity": "other"
   },
   {
+   "id": "2e645d5cb5802ed7",
+   "title": "Tujuh lelaki Indonesia suspek kes judi online hadapi siasatan di negara asal | Sinar Harian",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdGpzd3JqdmZiUW40cVhVc3J1VFN3amRIMnZ3QktPMXVrV3hCd0RQb0xVZWdpWUpCQmlnVWk2OEVJMTdqYV9lTHJvREtHbzdoY2VraWJuSWRuMG9qT01tZl9JZDNEaGFuMl84b3o3bmotcFd4VUlFajdzczlTWm5vVkZHQjhyR0NUVGVGaHlOT3ZEMXRLZFd5QnlaUXpJSG80VFhHeUdYTU5RQmllQTZHVEFWcXZZdGpQalJRVjloRXB1bEpoWlhURS1VM1BGOUdwS0HSAVxBVV95cUxPdjVwOVBUTHZERFBvOXkwOFhLWjBIUEhqMmcyY2RWVXd5S2FUaTY1X1FlNnA3dTdyc0lpcEZUczJrTkdPSmQyc1JhQ1JPZ3VXbUhWX0xnYkFRRDZ2eQ?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T00:59:00+00:00",
+   "source": "Sinar Harian",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "ms",
+   "severity": "other"
+  },
+  {
    "id": "c5b3c7ed188b8a81",
    "title": "ATM pantau sebarang provokasi jejas kedaulatan Sabah",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTF2VXdUUEVzVjVSdjRNYlBZSW9LY0drYnhSdWktcEhfbUdyX19QaHNOU0YwRVNLelRrU3MyQ3J4RnBfOV9oS0d2Q0pjVENOZXpyMTNiWXMzQ0Q2bUl3SVFHSW54X0RKRS1VY2RidDdqYnJVcE5tMkp5NUpUQ1BGQlJ2cjRwZmpjOUU4dlE1dE54cVdWcGRMOWdNQjBsbUpMMUV4aVFaRWVsNkNHenVPWNIBtgFBVV95cUxOcnJXeFlRY0tqM3M1XzRtU2xpdUl2UlR1RWNKMVRyNWNRMWU0U29LOXVqZlBKZFAxeUZpa2VlVnZ6Yl9PUklRR0c1dU9iMzNQN0dDRUtUWWMzUVg0WC1DZ0gwMW5tMUoydjd6blV1YU94UVgyTUFGWkVEOXRCX0RlV0JvVVVfeVp1emxZV25fdmd1cFpFd1gxclBaMXZfdjBveTJDUnhoZTVBMGxzbjI1VkF0T0dIZw?oc=5",
@@ -7637,6 +8824,18 @@
    "snippet": "",
    "published": "2026-12-25T00:35:30+00:00",
    "source": "8world",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "zh",
+   "severity": "other"
+  },
+  {
+   "id": "b78401a7c49e5c92",
+   "title": "香港金管局要求银行假期加强值守 防范网络风险",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84enN2SFBDdkhwYmQxbFlDTHY3TWhwZWdrUzBhMlh2YUt3ZzA5TGpodlNfSUtrdWROZ25WcS1PSU94U2VPSzl1dHV2SF9IZ1BVcnN4cmF3T0hjRENmNG0tQkFJdjZlcFZaQ2t3?oc=5",
+   "snippet": "",
+   "published": "2026-12-25T00:35:05+00:00",
+   "source": "Lianhe Zaobao",
    "country": "SG",
    "group": "non-gov",
    "lang": "zh",
@@ -8171,6 +9370,18 @@
    "severity": "other"
   },
   {
+   "id": "a3d05ae6488bf186",
+   "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSTk0Rml3R2VqUVdQcE9wNEhhSkNGaUpVS1U1RElTdmxlSlFWSDBEMTR1Q0dsLUtxR01YcGpPNkJPdXVNdXkzei1NMVQ4WXpUVVFvZm5Nc3BXQnBpZ2hwR0JhOXhBa2x3MTl4bVVYWnExNTcyMlZsNm93X3Q4NnFSVVlVQTczX3VNYlk5ZFgzOGVza2ZxemNHc05pajdMQWE0cl9FdjlsRk4teTZybS1oRnZMaTlpTXk5NkF6ak44U09RZ0JQZmxjdmF3RVI3dw?oc=5",
+   "snippet": "",
+   "published": "2026-12-24T23:40:00+00:00",
+   "source": "The Straits Times",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "f687f0c4adafe31d",
    "title": "Jo Ghani: I will obey King and stay on",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSG5taTY1SFNsbDU2Rjc5UWFwamQxSjR0TUttUjFYRlpXMnlUTjFyR2llTU1KcGlZNzA3QWlfc2RYdEoyNGo3UjBxRjM2YXRDTklucEdPVmdDUG8wVWJvUUlTWjlIc3ZwYlAwSExkNGwzd3JlVFZmMzBxMXVVV2cxY2JOeE9uMlZlZUJrdG44d0I?oc=5",
@@ -8228,6 +9439,18 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "ms",
+   "severity": "other"
+  },
+  {
+   "id": "5e40e2868243d3cb",
+   "title": "CNA Correspondent - The Other Side of The Scam Call",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWhVb1F4bjU4Rk56TklXX19pOGlmaWs0TGNkcmQ4dURHend1b1pLaXpYQjU4YjRMeXIyN081YVNRcGFNUGFRYnpXRUlGenlYZGV2aVFpOFotY3Q1Y2xyX1JxbmI5dDU2OUI1WWsyQ3BOLUdDa05KUUNfdG1wdVlLTWRBS1R3NHhBc2lhdWZNUS0zemZ4cm5YN3FwXzlQekMyZVNnUA?oc=5",
+   "snippet": "",
+   "published": "2026-12-24T23:31:43+00:00",
+   "source": "CNA",
+   "country": "SG",
+   "group": "non-gov",
+   "lang": "en",
    "severity": "other"
   },
   {
@@ -8435,6 +9658,18 @@
    "severity": "other"
   },
   {
+   "id": "aaa0808f42834adf",
+   "title": "CLMT poised for re-rating as earnings improve",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeUZIM3QwVE9yUjY4bEcyZVh1dGxOTDFwVnBubFF3eUhqRVRxWmVSMEdSMGI4N291M1JSSXU0UGRzVjFfZU9lajNveTlCUFUxNU8zb1BoRkc5eTUzSEdfdHR5Z1JqUkc4ZVNVbHE2TlRYb0dGb0JjSGlzajdzekI3WG41aXBnM2ppUDhWb0xTWWt3ZXFTRnFZd0REc1I2NjRUYWx1NGJYTXdvdw?oc=5",
+   "snippet": "",
+   "published": "2026-12-24T23:05:35+00:00",
+   "source": "The Star",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
    "id": "d105ce4bb8ee68ae",
    "title": "Small-cap volatility puts Bursa’s appeal in focus",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE80UDJTbjJIckFCYlVROVpnT21GbTJwUTg5bXkxak95TTNSdVRXcFBPa2V5M0FCYTRRYk5jRFhZNGwyOS05b1JjMFZGakJDb1JCRmZfcy1rSWpkSkVxU1VKVjUyelVmTnQ1T0JjSnkxblNZX2dvNUJwM0xGM0JyejNXNENKUW1jQTgteDF2Yk1Sd0lDN0RQWnVsZWg4OGdmbGYya0Qyc3dIcF9OdVE?oc=5",
@@ -8453,1242 +9688,6 @@
    "snippet": "",
    "published": "2026-12-24T23:04:02+00:00",
    "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "ba33901bbfdb349c",
-   "title": "闹钟太吵被罚款！男子喊冤：早起上班也是错？ - 国际 - 带你看世界",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sei1TVnhncElUWW9UMzFOd01PSVE1bVlvVnIxRU94TlhxblVfbzZmTlI2UzFSRFNlZGYtWl9qZEpLQktPcjFTS1BuTVJLVXNtdFJaM3hDZTZLaksydWhiLU9qcXFOM2pUVlNKenBfZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:04:00+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "e178fd4fc7c1a375",
-   "title": "From sky-high views to traditional ‘muah chee’, KL offers visitors a different festive experience",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOC1NcGNRdDVfSFByWW1GYmdUUTl3d2J0bml6eFJPRzZtVUExc3BqRE5iR0k2RXJWdkhXYWQta0dtQkE2YVhBZzdhMHljdWw0NVdBd3FoSGdYUkp2TG0zbUZrWjVCT2ZOYU1XS1dPV21hQ2Rmc3dVSDZOWDBlSUJ3dkh3eFozYVVIbHh4YUk1X3NFbVRudTh3cDhwS1M1MzEySHN4Q1I3SVBBd0wxV2hsc3BfYkFUTFQ2S0k2LVlZX2VyWkVZMUROY3o3SmRURlVTTUJPTTc3ZmNxM2x4RVRRZzhKOFAydWPSAewBQVVfeXFMTmNBSEJLSmJwWVJJV1JhUUNDcWpPczNlUHJoUlV0bVVMd1pfU2YxUGo4VWZzRGdvMFR6NFg1dWg3V3c4dkZXZzZWVGRPVGsxZy1ONkIzTDlaNnpYdnZtOHltbHNUa25GYWx6LXhSX3o4S2xBVmtWQ1JBQVFNdFNjd0FVREVrcXhDRVU2eGgtTzZmRVZtUTItaDZiSm5SWmZidEMzT3d3aUt1UEgxdEMtdWhMeFpfaTJmdDZzcTZoeGVKZ2hSZGpVd2hXNXZUeUFDNlFDdF9Bb1dtbEp3ZWhYS05PSHBtVFBmNGh4UGw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:03:20+00:00",
-   "source": "Malay Mail",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "877c29bf428a8738",
-   "title": "Oil steady as Iran fears ease, eyes 40% annual gain",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHRMdjlsMFFOWTJlNW12eXlnbXBhejZvdW1ya0Nuckg2Vng0cjlxNkRJdlk2WUl4VFhiZ0FqRDJQbWlEczczZktISEcwYmY5T1AtOVBwVEc5NVJyRGNMMmY5RzJOOVpIeXJlNFBHOGNaaThuUnExdkRkcEJKeHphSGtOQkR2b3JSajREZC1LbzNheXowUlhyMklucWQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:03:00+00:00",
-   "source": "The Star",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "86410cc5aa744537",
-   "title": "公寓单位失火 毁60% 无伤亡",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1p3Zzd5YTFPSmtHeF9qQ2JxS2NsX2hCTEwzWVlKenRjM0dEckZtN0Q4Y3FsN1Vvd29OblFHc0EtcXgzSlBjN19zMjNNOFRLYlA2VmY2OG9KZFQzT1pjeXBpLS1PMzlqbWI0ZXJfdDVHd3RueEM2SEQzMm5rWTY1bXZ0SEVVenp4OU1uOVFRTUtzTEtKRnFKTkJwbkUyMDU0U3hoLVNjLTAxYk1TQlF2bTJ0WkJLVWZ1N2syWGhRVWp2Mm8wdFZDYkRiTXlYYVE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:02:18+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "major"
-  },
-  {
-   "id": "183841a4eead71a9",
-   "title": "‘Like Oxford Street’: Bukit Bintang draws crowds as festive cheer fills capital",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0dXcHhIbXpKZVlkMGd6QmlmdTJqMVJqalBmNTZ5cGtaTW9FYkp1ajhndzRhSVBNUE1lSE9NVHcxb3dRY2NyTWk1Y25FenBFVHl1ZXdROTBRc3hRMFlnTDczQ3hscHdTdnVnMFZFQURwNmp1a2UxdjhKUmxlcUNtTDFGV3lQSFhDeEQybmFrb0ticDFaNk1uRWZOcjliWWVVYzhOWm11UUwtalJfY1ItNkw5cW1tYmRzTFNYd2pzRmZPZlFwVURaWFZSMDRNTFnSAdQBQVVfeXFMTzNicU1hMHBUVjU3Tk5GUU1vay1UUmtiZjFVSWlsd3JFbG5DNlJnbzJxbHBmNHJSNjlCQld3eEpYZEV2SnpxX09peF84bDhvYm5SRlRpTnVVUzN1MTZKNi1KS0NUb044eF8zQlV5eDZmV19saHdnbTA1TC0xU2hwel9qaTg5MHpsY1FvVy1FdDM2cl90YmloX05ISk9tYmJXLUZYZ0hQQ1RiRHJEcF9kT0lOY2t4czJld3A5dHVoTnd5b3UyR1I0Q2FXWXgtMUI3OU5fLWw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:01:04+00:00",
-   "source": "Malay Mail",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "0960a04f13225954",
-   "title": "Ipoh draws holiday crowds, but parking remains a headache despite manageable traffic",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbE11V19MbEVsX2pGWXRRQUpoZkhSUnFNRjlHMGM0bG9vYnNtWXlNZWt1Wl8zZVRSSkQ0MUF1Ulh5Y0RLQUR3emJ3WmFVYzhTMGVwSkp3N041anV0RVBQWFlCS09zU2hzOHZ5US1LSGZUODBoWGU4M0lhdTlheDZvRVBCbDJLOGlQWmZUNUlLaXJPQUI4bDlZUW5RdkVQM1VJTTVMLWFobVA0UDBreGgyWWx0UW9zcEQ2ajJpeE4xVnEtUVlzUnROOUFPZ1FzcEpMLThoV2lsZjjSAd4BQVVfeXFMTnpSOXJoOTNrd2V1SGFBVVVkOHZ0MTRKSG90aFVlNUU4NTNZdDZmS0NwYkg3ckpQSlg2VlI1bHliTm9jY05mbU8zSlhQZEs3Zkc1QkhHenhtZkhtWkFyRVZ2bkFSWjdFTkhpTTdRZDdBOGxCUVVyQVV2Ml8ya3ZvNHBKWE5GVXBIMTRyR0UyTTZJR216YjN0UVA5N01nMTZuQVQ2WlU4ZVlRcERJYmltTjNaLTVXWTNNMTNLRndsc0tBRWcyXzlmLXlKS3B5UEt5cW1tcmRRcXkwNmdvOFNR?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:01:04+00:00",
-   "source": "Malay Mail",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "859a83c1a1b5741b",
-   "title": "Kesihatan Michael Bolton semakin merosot akibat kanser otak",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb1ZwbmY0a1B3dHU3RmZ5Uzk0QXZGWnpkQ05xRjVwaU0zQ216RGo0QUdUWGI1NGFZNjd6N1BZSGVUNW1rU2w2dTdLSnFUNmptRU9VSEVwZXFKWm12VXNVTXpLZUE3T0tqLUhTcHlYQ2RQTkhDU1hUZ2JzUVp5WlM2dUNXRUp4VDBFLTJQUXFnNTdwM21BbHMyc3lZVFgwMlBFVnlQZm5nVTRzcWNsZjMzenctbXZqOFhhdHVLbzJ3MndSUdIBwgFBVV95cUxQb1ZwbmY0a1B3dHU3RmZ5Uzk0QXZGWnpkQ05xRjVwaU0zQ216RGo0QUdUWGI1NGFZNjd6N1BZSGVUNW1rU2w2dTdLSnFUNmptRU9VSEVwZXFKWm12VXNVTXpLZUE3T0tqLUhTcHlYQ2RQTkhDU1hUZ2JzUVp5WlM2dUNXRUp4VDBFLTJQUXFnNTdwM21BbHMyc3lZVFgwMlBFVnlQZm5nVTRzcWNsZjMzenctbXZqOFhhdHVLbzJ3MndSUQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:00:36+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "6bb623ad755bc476",
-   "title": "Biana’s Christmas wish comes true with a ride to remember",
-   "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/25/bianas-christmas-wish-comes-true-with-a-ride-to-remember",
-   "snippet": "The Sabahan, who turns 69 today, waited decades for the chance to go for a drive and watch the scenery pass by.",
-   "published": "2026-12-24T23:00:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b67a92e7a56a6915",
-   "title": "Sekadar mahu melihat dunia dari tingkap van, impian Biana akhirnya tertunai",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/sekadar-mahu-melihat-dunia-dari-tingkap-van-impian-biana-akhirnya-tertunai",
-   "snippet": "Bagi Biana Petrus yang bakal menyambut ulang tahun kelahiran ke-69 pada Hari Krismas, perjalanan singkat ke pekan Tuaran menjadi kenangan seumur hidup.",
-   "published": "2026-12-24T23:00:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "9e8c827d0ab1347c",
-   "title": "Tidak patuh nasihat bukan derhaka – Pakar | Sinar Harian",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmx5NGJySzEwQ2xLZl9DM2pDbkY2M3JXcEZZOXN1NmpMWjlkMFZVNjRTOThQaTJBbDRvcXh0WVgtTS10WTlJbGtBQWxBeDdmXzdUMWhhRnMzMFBMdU1QTDNJUTZTajliMUpXY0I1bldxQTBHeDIyYVFib2lydDJGdThIR3lXQUs3cFhQNjhtM1NjWFJ3STk4THJkNlVSNlpCZWxDTndSLXUzQdIBXEFVX3lxTE5mdHB0Wk9pcFFwVW1RNUNZeHJ0aG8tUy1YeFo3U2dhX3FpazJQOEhLOEx5eUlxT1RlaXN0Z21NRjdFZ0daRnNtWUpQMGJON2lTV2w4WWpKYUdJVFNf?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:00:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "92c1aac32d58a1d1",
-   "title": "看好文：一点通｜缉毒犬“货不对办” 我们忽略了什么？",
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUWxXaXhXRlY3YmRXdm92S2FaV0tHMm5tQ2VfVTBkdXhBdEdVZENvdXFReE9Oc0lYUTl6MTBnSTA0VlRZSmd0NmxTc2ZyLTloY1BzQ2FVcTRoRXRoRHV3M29TNlN6ZFgxZlB0WFNiY0NzTklUN3FLeE1PcFFPTzFoalAxeUh0QTBjdzdvY2tRbkI1X3NfNkVRTUhJNXR3Q2FRSEtmNE5pMzFLcklMVTNjS3ZXUENXdjhkbHZTV3ZtRFFWcXlHMUxwWENYam0yTTFOeUVYSGlJbTYtTkhMWFpEMjFaTER5Yi1ObDJ6YmlIUnVjNU9ERHE5Q2txZHJuNm9fbEdXbnh0S0pPa2U2NW9jamdiRUhTTmV2Uk03YXcwT0dzS0tDclg2NkNPZXBGcy1XLVRtYnNHUmYwbnhkNjQ3Z2VzRQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T23:00:00+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "6e8146e19a47177d",
-   "title": "Belgium transfers 10 F-16 fighter jets to Ukraine",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/belgium-transfers-10-f-16-fighter-jets-to-ukraine",
-   "snippet": "Belgium's defence minister Theo Francken said the move showed Ukrainians 'are not alone' in the face of 'Russian aggression'.",
-   "published": "2026-12-24T22:55:46+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "312c67fb1ea3afc3",
-   "title": "尚达曼圣诞寄语引长崎钟声故事 吁世人珍视和平",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lRU1CNmpKUzFhc3ZQU0F0MlBqVWF3S1BIaVRJWHNMYy1oS0I5Uy1OdnVqaV85TDFLVFF3SzFwU1h6SlRJbnBHYmVsS0N6UGZhWllqYU5sM3hEUXdMX2JDeTBGM2stVzV5NTg1aGFwZ2FBZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:54:22+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "e95b43c220dfe224",
-   "title": "特朗普将签对华晶片出口管制法案四大看点",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UOV93X1ctUnFNN2VZWkFER3Zya0xLVDlsZFg4dlB0NkhRMUlzZE5DcG12VmVnRkdyQ0lFa1BnenAtMnZWaXktNG9fWlF3RF9rbTJXcWRzM1pNWXM5eVlMSE9xbEptdEgzOXJF?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:52:16+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "bf128ba8cfd88453",
-   "title": "Ribut musim sejuk jejas penerbangan di AS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3NETkhycnB2cWF2X0JCcXJNWmI0MDF3aXZLZnMwUXBfNmwtSE0tRjQtSDNPQ2FVVmNuc3BnUHphMmVHUjh3OGV5UVZaRkRYeTctMXNIdnB3WlRhQXFBMHNWeXRUUEYtbkNVY3JIYVlmZXROQWVDeWhNWXh2NG1lYTgzeTc0THdiUHJhSlppT2VaV0tNY1pXOE9kZlhha0E3VVNBMHJRRDNYaUpHa3BkWFJ4MA?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:50:20+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "43934f4420df2dd8",
-   "title": "特朗普将签法案限制中国获取AI晶片 中方警告反制",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0Q3RlN6ejJwb3NQRkhkWDcySTA4eXpqQkVpOEN5TzhUOUNFMGJmT043UVdrZzYySUFSQm90ek5rZDg4TWhuQXp5NlpPck52bFkwVDVabmlaVUxNVU80bEc4a0dSb2QyR2xteUhJQVRmWF9tVjFDc3o0S25Tal84STlvdmsxZWIxMWtrQk56anRYUk94T0lQXw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:46:15+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "0e8fc3bf24abd05a",
-   "title": "Hezbollah announces Christmas pause on protests",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/hezbollah-announces-christmas-pause-on-protests",
-   "snippet": "The group said that 'Christmas should be an opportunity for the authorities to review their calculations and bets and reverse their unjust decisions.'",
-   "published": "2026-12-24T22:39:05+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "a1a1adbd22c438c5",
-   "title": "Different ways to celebrate Christmas, one reason to come together",
-   "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/25/different-ways-to-celebrate-christmas-one-reason-to-come-together",
-   "snippet": "From camping trips and potluck parties to cherished family reunions, Malaysians are embracing the spirit of the season in their own ways.",
-   "published": "2026-12-24T22:30:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "8571574bb515de16",
-   "title": "MAG sedia 192 penerbangan tambahan sempena Tahun Baharu Cina, Aidilfitri",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLUtDdWsxRVFlSldQczRIT1BmejFyWEhkOV9CN1d6R1JOQlhXaE4yU0EybXdOajRyMk0zUzJ2VmZkNU1ZS0pIQW9uMi1iMk5WS1d5TWpNSmRidjg2cHg2dkZnREFGTUxtbGY5QmZXekxuLTkxLV82U2RJSGo2blRDVDZnQ2tRcGFlZXR5ZWtVWks2ekpxWUppOHVDTi1Zd2VPWk5PLWNVcFJLWFd1WG5yV21GSG12UlF0NGpILU8wV2syd9IBwgFBVV95cUxOLUtDdWsxRVFlSldQczRIT1BmejFyWEhkOV9CN1d6R1JOQlhXaE4yU0EybXdOajRyMk0zUzJ2VmZkNU1ZS0pIQW9uMi1iMk5WS1d5TWpNSmRidjg2cHg2dkZnREFGTUxtbGY5QmZXekxuLTkxLV82U2RJSGo2blRDVDZnQ2tRcGFlZXR5ZWtVWks2ekpxWUppOHVDTi1Zd2VPWk5PLWNVcFJLWFd1WG5yV21GSG12UlF0NGpILU8wV2sydw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:20:31+00:00",
-   "source": "Harian Metro",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "9c8f2b4e33acd1cb",
-   "title": "特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTE4zU2k1Wll0YTVXMHpvZURRc0YwM2xZX1hBQWVqblNiMThMMWxsZFZ2TEJTclRYQjc4SVh1WXRrOXBiTThpQ0FzMFR4NmFhaU5yT0d6SWRMVWt4T3FSZHdLV0tvUy1pMDhV?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:12:24+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "152434edb32ddaf3",
-   "title": "Stocks rise on US-China trade truce in thin pre-Christmas trade",
-   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade",
-   "snippet": "Sentiment was further boosted by easing oil prices after US President Donald Trump said he had no immediate plans for fresh strikes on Iran.",
-   "published": "2026-12-24T22:07:30+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "92b188d1aa890fe2",
-   "title": "达祖丁教授.圣诞节的叩问：谁是这个国家的主人 - 言路 - 冷眼横眉 - 星洲人 - VIP文",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGdOaTVTUElnRzlCcW9jc1Rka2hnd1hFNjZyU0VERVc2RU1LUkdrT1FEXzlJbHlvQmtYMzU0TkJiZmo2dnVzbUFrb1ZJYlplQ3l2N0Ffd3BwbVI4SGtGQW96Y1o2aVVRaWpQcHozTWpmMFk1REw2VjVJYUFVal93d3pn?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:04:08+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "caedd2302ed06f4e",
-   "title": "佘贵生.政局多变，砂盟须做好两手准备 - 言路 - 真心真言 - 星洲人 - VIP文",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzRWdHRreEFway1CTjItUXNuMmd1VFMtU0dyWnNhelQ1ZnFIT0pkR2VLenNCQUtFX0Q0N3hxUXRrZFJKYWNzX1RpWlQwVjhWUmpINE9yeG1YRDR1R3dNY014bDhYeW81QmlReDBnQXp3ejZfR2xvYjIxb3FDS0gxVnNn?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:02:42+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "61002b52229dd896",
-   "title": "Trump says will not veto US chip export control bill",
-   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill",
-   "snippet": "The bill passed with broad bipartisan support in both the House and the Senate, and any veto by the US president would likely have been quickly overridden.",
-   "published": "2026-12-24T22:00:13+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b516ffd2e8ec22d2",
-   "title": "He spent his 20s training to become a Catholic priest and has no regrets",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNEUFBGbkJCRHBaZmRDRThoNXZ0Y1lMY3Q0VjhaUDZWekxPT3k0Rkh0SUdQY0ZiTjVnMlhhd2lLeHpUbHBmbERfTXBTaV8yV2FTc2hhNFFWaEhqWkViSTdIZEI3czJwc2YwalVkazJBZ0FiY0dYMEhLOG43S0MtSmgwb0xZWTh1Mk9pWXo4VG1RYTZvR2VZWUN6bVJnU3ZuYkRfQ05NbVVwZ1lXNFpxMTZXZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:00:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "c35e42a9196d35d3",
-   "title": "Police shooting of bus driver 'effective and proportionate' but lessons remain, experts say",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTdBUDBTd2YxU08tVVJDNjBJcjBkdER4VTd5aGhxdmZxMmRIbGNoUWpONm9SUXRma2JORl9OamFaZTlwZXBiUnBhOE4zWmF1b2VfbmRxeEFac0tjQklkR2Y4cFhKTE1pNUp1d1NQYXRiQTlRVDd2NmNiR09IUHl2Z2NsenZkWVd4allybg?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:00:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b3ca4819e0c08e92",
-   "title": "'I feel quite loved': Singapore's youngest Catholic priest on finding his calling and why this Christmas feels different",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHh0Q0JUQmR2SDlLdFM4dHdOU0g3b0gxa1RqS2JLRkNiVEhKOUtnSHpzaVppaExJelhJbUZNaldJdzJQLXlMSnplZFg4ek5lTTU4VjNpT1lZRVNEbVdZWUFPcU5HVlU3S19rcTNxOHVNa0hDbnRVUnMzNTQ3VVlNVjkzOFB2Uk1qRFFSb2JienU1XzJHbGdzUTNyN0ItQzhoSk55WEhR?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T22:00:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b7a867de80f524ee",
-   "title": "While You Were Sleeping: 5 stories you might have missed, Dec 25, 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVpZeU9rWHRhblp5NlZ2TWk5cUV0S1RtWHZnc3Y2ZlRWRW1kS0lESTB2aWRGQTBTMlhQdW1TRWo4RHo1QlhkSG9FTm4xOEJTaGFtLTBEN3AzWDFDc2x3djBZVjF2LWl1WWZNdV9BUmhnaHpDNGpnbS04bVJzSFJkV3puM0piV293RHFydG9IUGpCdzhmUTNCRlhxTG1xUl9lWl9acg?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:39:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "f3f92e4c225af21f",
-   "title": "Wretched weather in US prompts holiday travel chaos",
-   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/wretched-weather-in-us-prompts-holiday-travel-chaos",
-   "snippet": "According to FlightAware, about 3,300 flights have been delayed, and more than 490 were cancelled nationwide.",
-   "published": "2026-12-24T21:35:43+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "1790cee93896eebf",
-   "title": "Cordova tawar pendidikan ilmu agama berstruktur, tersusun",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemRzak5RTTZRM3BENzZ6UWJURDJTOFhmOTlITXByRm5RQTVZU1dJNXhxWFc2NXphNUJrOExHaURpalFEZ2VxZUd0bEJ6cm96ZEJPdE11dkNIbWxlX1RKcVlnR2M3ejlteXhqYjdkSlVxdTZPS3dZdy1XejBMb2VUaVpEaUxiVXNtdWpZSXBQN0pkZlhYSWtRMXpB?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:30:00+00:00",
-   "source": "Berita Harian SG",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "e1b588bf80bf9e3d",
-   "title": "‘Apabila seorang disakiti, kami semua disakiti’: Ujian keseragaman dalam menangani kebencian terhadap agama",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0lxZHh1NDJJQnZWYTBLR0w3ci1tak1sZUNNaXZVX1E3QUV5LUZrQzlaTkRYQkktOTZ4MVVnRE1ycDhJakE0N0NHMDM5UzZOeUhrTkpYQ05uUXR3dm5JZ1otQm1lVDNxN1VnaFUycjdKbFdURmREcWczZldzeGQwcTFtdnJvRmtTZnRGbjBnTFRkQmxuNDFHRjFFd3NYUjZUeG9SR3FKWHV1X0VaaGRoX21qX0FGMGZEMm1sNENWS3NoMTA1NUx2cEdwbng?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:30:00+00:00",
-   "source": "Berita Harian SG",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "65698aab3ae4ab07",
-   "title": "Layanan mesra, bimbingan umrah jemaah keutamaan Noor Mohamad Services & Travel",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91ZVpaeXpLUkVWQld1Q3lWM2RvS296QndaYkxfRVpSLWNoNU1YUkV1cHFDRlY0endkaEVVWUtLQ3ZFRDFTMnVudWVKMHRtY1VPZlllRXZKVVBPa2c?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:30:00+00:00",
-   "source": "Berita Harian SG",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "e81fd2b81c572493",
-   "title": "Trump to decide within weeks on possible military action against Cuba",
-   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-to-decide-within-weeks-on-possible-military-action-against-cuba",
-   "snippet": "The remarks suggested the US president did not expect an intervention against the island before the end of the year.",
-   "published": "2026-12-24T21:28:42+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "20904b25782ec5fc",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnhHbWZFNURpVFdiWG1teUZ0RU9ta1FPMGJZdjZEUXg4NjlPNndqNjBCb0FLcGVEejFKTEx6N01veW5KdEV1YmthSGMyU1Bjc1puTG1lM0RQYTBuVjZUckt6T0RQVWZTYzB1UG5NOENLdVNHYTJoR2RUWDdDbGlaSjljZTFMRnBHTjZidFJFOTNKckh5c0VhV01NMkQxR25nRlk0VzM3c3E2WUZBNzdqWUtuWTRxZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:19:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "61bc6a5809a8fac6",
-   "title": "Ukraine and Russia say Christmas truce largely holding",
-   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/ukraine-and-russia-say-christmas-truce-largely-holding",
-   "snippet": "The US-brokered truce is the first of three 48-hour ceasefires between Russia and Ukraine to coincide with Western Christmas, Orthodox Christmas and the New…",
-   "published": "2026-12-24T21:15:20+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "46f40cc132a8705f",
-   "title": "首页 | 联合早报 - 享誉新加坡与国际的新闻媒体",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE53NXFhem5YQU04eG5HTlBIYXNmTGtRVU5EZXhQeUVrRlI4SnFiT3p1Q3M3eWtnR0tSMjM4UEJYVQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:12:34+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "7d8c36ccc36a859c",
-   "title": "Ringgit rises for fourth straight day",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmdrMXNMVTBRSmVqekxsaV9fUjNLa01NNTJFY2l0WDhoczRIMXNHRm5nLW5YWk1oM2JtV0lHd19BRmZVVWpiOEk0SXVWVlE5YTNNOWFudWRrU0lSTGN5cTJzOFRKLThEcXU4MzFlcFZUM3pfa0RCNS1NZW9oWEtkekFXWEI4MENKUFg1Q185TGRYRmxfdktKYlhJNzhadWc?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:04:16+00:00",
-   "source": "The Star",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "12977cfd3b8da044",
-   "title": "China Plus One gains nearing end",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOC1KR29TS0dhWHU0OTZEQlRBTVh3QVVzeS1pLUxlMTdXUzlRVXluYWNKU3JKQzBNaHpPcUpOMDE0ekpaYWhkajZ4ODR3WExDVy1VdFRMd216WDYwWEdtQ2tRV2RZeC1Cb1paSWdsenpLM2dYU1JmRVdmRlJaZ2ZoZFNPNHg2NTdFV01TMzZCSEJKVDFEeXpYLQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:03:40+00:00",
-   "source": "The Star",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "c04abec204d02732",
-   "title": "韩咏红：越来越多落马中共高干私看“禁书”？",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mTDRodHE4VmN1NENzTTRLbzRNU3JteHN3Rzc2YlZEbDhBcVFCX1E5Nmp5MXMxZFp4dkN2SkQyYUY4OVdsNGFCZ2UzMXVRLTFmUkpUV2JxLUEwNnVQa0FsMl9hREdnb0p1RVRn?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T21:00:00+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "bf304682b17eeade",
-   "title": "THE GIVERNY RESIDENCES",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uc2w2YkVyUHBKREQ4X1BpVEp4T3RSRlFOM0ZBS1E1aE1aWFZHUmw4SnRocWhOcEdkdnJPM0FBZFdSU1dPbEx0WjhUd0d6a0ZhZWJDMkcwR3c0OU1udEsxSmRnaXluVkE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:56:17+00:00",
-   "source": "Gov.sg (all SG agencies)",
-   "country": "SG",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "a7cdbcef352847e9",
-   "title": "Paris suburb in shock after man throws twin babies from third-floor apartment",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUG5rczh5RDBDMEpRcUdaMEtndk55bnRXZmxNZVdrM3ZXVERGVXNFLV9YSG15WndWejllRFk2V2VFMGI2V0lmbkhfSXRIRFRJQmFWV1RsdW9rb3hrNVhIRjdSRjFxVnM5cUJQTVJOazBKVDBxbW1FSHRHTE5yakZ0Zk0yQkJsa1RWUF84Z0MyZlpUcFVQRlhqb25hcTlkNFVpSWdGVXpxRlhNWDV3dGREZC1MOExCb3o3dE9r?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:44:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "3fae5a49dbdbb5c2",
-   "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWE8zbVdxYlJXd3lnZnUzN3R0ckwwVHdLWjd4cFBNdkpqd2tmTlhkazlWVkZrdjhhajFBNzdURUdRc1p2TjdHTnllSmJrUW5Oa05lSlZOWUdUWGYzUy03VmpiTG05RlpTS21tcE9jTnlvc0t3ckhqLU5sY1g5bXpZejRhc0Uxa0dhU1R2ejd3U1J4TEhSOEdPM0RFM0g1Sm5yY2NHWlFHS1pPeWwzRkZ5UHdMTm8ydmF5NTM3aA?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:33:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "785adac92632c476",
-   "title": "Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0dTUEF0bEtpUl9fVmVsdmROMkY1aTBNczlsdFBsVU5RWHRLVjQ0d3JaVmpLVjROUS1BT2VuVWdZR1dQR0RhNDh2a3BOMmg4dzEyXzJfenRHQTd0amVxbnJWMWpaX2VUN1pXZkxlTi1pbXFISXpOam1HY200Z1lwZGhvOGZIdU9QcGs4cXo1ZU4tR3V6WXlucGNRWThvLW56UEt2YXZDaHFTeGxSOEVvdXFLZzQyaWRvZXp2SGNMWGYyRWJN?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:18:00+00:00",
-   "source": "The Star",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "f328debb443e7380",
-   "title": "Kemboja tahan lebih 32,000 suspek penipuan siber",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1k3RDFyd0cycUpzZnVWZUt1QThIeWxLeGNSVG1DNkNSOTBoa001SXBhWEV4dXltTnBxODFNdEF5OE1ycFJ1REZRZHNFRl9tdUpMUXlObEtQbExEYmNZY3lZeXBFT1FJal9oTlV2LVdjR0g2elBnV005TFNxaDU1dG9FeHY0ZVQ0R2JTemt6NTlBMDk1SFZiaFdVZDBYR0RjZmNwLVF0Wm1POG5UOTh1Y2JSRlJSekNCdzlF?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:15:58+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "6e522f92ebc4d6cb",
-   "title": "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTG9zcmc5V1NMQTZENWxIZ2dZV2pXM3NfVVNxVlpaX3ZKczBTdDNtS3N3d0xscGdWTjhBQVl2NFBlTHVocVE0NkpxWVR0SEpjdmFnOXJBd2QySndfY3R3NDc0WjMyRVVBSzNWcjFLNDdUanRQaFd2VnVZNnd3XzRlT3hLSmJSeWdReE9Gcm5Zam5KYUtyM0NoYUJUQTVodG96RFpnaGxlenV0MWhrM2ZtUzZTMVRCUTQ5TUE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T20:13:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "768062d98e2b639d",
-   "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmk3cE5aeDRadUJ4NFVsNnFqcVZqOU4zaWNPd2NwRS1IblU2MURISmpSSFZqZ1RqN2ZwSHIybk9KTU4tN0htNWpsMGhaVUctX0EwUXlubzY4UnlNUjFZTnd3N1A4UENmOG5HSVlRSFh2VFFEeFRkVW1WOHBFamRPdTd4a1BlOTZXSDZqSmZwSnhCSnZJcUI5UnhLMXhwbzBDd2ppeFIwVFFhWFk?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:46:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "1fee71aaec69800d",
-   "title": "Jack Draper to miss Australian Open as he works his way back from injury",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMF9iOUpsMm5USzVkZUJ0NEMzWkgxR3F2UVFGd3AtNGJfR2pNVC1NMUxBN3V0ckxneV9DRFRiSmxDaUdnWTRzRlFfblhIOWROTUZsTDhYVzJIcmhfZmtnVFlORHJ3cHRCNFhTaTdDbzhYZ2o3RVZrdnhhWlE0aHlRdWJsUlZZVTJHekZlblRJSExOOFFRSktUQTFMX3l1aFdXd01DOWFWelhQOFRMV0E?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:43:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "7e3b6e677fad0dff",
-   "title": "BJP's Om Birla elected as Speaker of 18th Lok Sabha in India",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHJlbkJmZlk1OHlfclhScHRJVXlKbklwWjFpSzdla1dvMnlSbWVFcW5RMHZuQ0RDa09RMjhuSFZDOEJoa3Jhb0dadHZ1OVNUd0NNU1ZsN1NsaEhfLTdrYUNtZEUtWElqNmpKblI1WXVGU0ItOGtQUFM4RnQ2ODNBZWllRTZqSmwzMTItZWZoOEtQTDVSTDVvMnhpYnZ0OE5w?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:28:37+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b87164315c219fea",
-   "title": "早知道",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tQjgzQnN0NkRtN2pCS0hDX3dhQzk4NTh3RDMta192VC1UcG5pWi1nSmdESE5mb0NSekZjNlMxT2ppdWNuWmdJcjk0SjVPQ1ZNd1FYTVhVMjliWW9hUVE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:26:51+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "b9b692f4d8726c8c",
-   "title": "The politics book.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ycUJicWQwdDNpOXV6NVF0NkNDd25RZlJuWWxCUjRLX1VUaVR1SG9EYVFLVVdVbzNxOWdUM01CWTBwWUJ4RTVSWU8tRWFiUWZOcXNfUmN6ODRKYVNCUG1tWTZXX09VVVFsTXlrY0FuMFdzUmRHbTlCN0xhOA?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:21:06+00:00",
-   "source": "Gov.sg (all SG agencies)",
-   "country": "SG",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "2fc01f1cd690bf49",
-   "title": "3,000 pengunjung sambut Ambang Krismas, trafik KL terkawal",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVjJWTG54WkNBbkhveHNONWNQRzJWc1ZrUU9Zc0JEc2JFLU9JTW92aURLZ0RoR2EySXdLOU15U1F2UHVVWk1NNWZ4NXVZUG0tNWFqcmFkR3RqNEkwMFpYTlYxTEtmTDYySUxZeloyQmUyMUpwUmtzUG85eGVVcUJkOW1kUTdlYWNWNFBjYVZxV1J2WTBDTEdfQnVfWHZSNV9QZEd3dWlzeU9kcDJ0dnJOWWxveXJPSUVDTjFNM29jZFBleUhLZzRxd2ppSUI?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:15:01+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "3d4d9c04f739cbb4",
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRENhYkNjaUtnbWlHMWZJNDJNU2RzOXh1RU5QOGd0NDVoYnJmV3JSS3ZXOEdtVk00b3IxVjNjNHppeVI4V3BZa2ZjUFF0eG1VTmE5ZFdlSU5ieGxKa05Eem1TUDRsaDRpSGFyYnZqWW81Um9vaXFHU0s4b3FiWU9CV0VpOVhhNG5JNTFRanZUT2M3T1F3cEJsM2tpVk9yMFVwMEdMZWpyclhNOHgzMDBkWWpneGdTSHR5ZjE5bUVScjY4ODBSNUdN?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:03:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "2df8daf098c466e3",
-   "title": "独家｜加叻大道车祸酿4伤 轿车撞烂撞扁 车内3人奇迹生还",
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWUpzTW45YTlXaG1SQUlFWG5oOXNyb2l5THpRYmJPU0FEMVJJVm9rbzhZT0FkWUtrS0d5MU9nMmg0MXFIT0VRZk9OUEJ2ZFd5cm1weFdLeVlGSHpIUHJmN2xwQjh3VGRxdF9hU3ZHT1lVeGwzd1hoTk51cHNpNlBnMFktSFF6c0pMMEplbGNiekt5bHJGeFFfTkVGWEhSZVRWcm9QWmpnMkFwMTBqWkYtMTVOUllPVGlDVEpSV3ZRY01xOTZhRUpJdzc3ZUtEZnRySWctLXQ2UjdBVGJaR3lqNFVFNmFPRjJmaTlsLWs1eTBrNUxPbXV0cW9RRWZDdkp6WmlfQWVJdHJDTHltOVNUSW1jQ3dobm1JZnZ3SkdzX2N5enJsSXBXTEJrSTNpRzlFOVFKLW1MODNoekFGcVd4dXM5XzZTWG5aV2Y3SkpGX0ZGYk0?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T19:00:16+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "major"
-  },
-  {
-   "id": "6e2663c4d130a7f6",
-   "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRnJUV3N3VVc2ZUtBSHh3SGdqMUVxSnpRelc2SHplWEI2Tm1iMlcxUkd1R3ZnYlBKT0dmaXVGdzBzR05xdi1CLXNSeDhTUDdfQXZVN0ZoVUp1ejRvYUNDbktBYlctbVZSdGhkVkJOWXJlbWpNdUl4NDN6emhySEhLc3BfdXI5bVlMbXJQRWdid1I1dllBRmRQaVdQdlp1OXZSVEdHUU1UV1g1WFo2SFZnMXo5NENTRXNScklUYjhpejgyWGNQWkJRMmh2a0tjUFE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T18:52:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "5738e9c411f9227f",
-   "title": "Belanda larang jualan kaca mata Meta atas isu privasi",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0R1MGsxZlFULVlEVVdQdUtzMTZiM0lYSlNhcWF5cmxpMlBibmcwYk9DaWxWV09LZlVibTB4YlpEd05VdE95M0NTUmxwUE05QmpLWlBKd0wyNE9yRktHVEhEV2VTOURuUnhfYUFIeXFuc3NpRGRudWlNc3ExYk9QS1NJSlVYY05zaFRuSTlEZ1BHUV9YRFRGRm9vVE5uR3JwZkxoeXZ0aU13NGNPX0tlOXJ1UC13Rkl1ZllSQk1KNXVLN3c?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T18:27:28+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "011c7813a2a005e0",
-   "title": "The transnational history of a Chinese family : immigrant letters, family business, and reverse migration",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbnpWaXpoSlRHYlhITzIwYTNGWWlGRE1jTC1WaUJoSGI5VUlUV050WWN3WG9HTEp0bHhlZWJaQzg0azhBSFVaQk1IVU11eGNJSDdNVDBYTjVtUDVoaUQ4bkd3RnZJUkstTlFtVWZoTnhHWTJPQkZ4SmxvMA?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T18:03:14+00:00",
-   "source": "Gov.sg (all SG agencies)",
-   "country": "SG",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "40a62025f9e6a108",
-   "title": "Indonesia tutup laluan pendakian Gunung Rinjani tiga bulan",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVdoMC1CZV9iamIzRmVlUWN6STl1ak5FTUJSZGR4SjFGOFlBNmJqa0I1NlBCQ0pLdzUtR1pIU3pIeGJjaVBwVlFXeEQ2b1Q0THZoSE5BSmNpcFFQanoxejBlbktEWjU0T3RqMlFnRWxYTFc2Nkx2Y1lJQjFDdncwU3VCMFpleGRQbjRVczRpU3BNVWhYT1JOOFlPX210WF84U0J4cVVmWm1UVUpSQ2RWa0ZKYlJRTGlkdy1zUXh4elJqTmJISFp6ay1R?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T17:53:15+00:00",
-   "source": "Gov.my (all MY agencies)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "882d0e9e59181f47",
-   "title": "Norwich name Tomasson as interim head coach after Clement cancer diagnosis",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjI4aVYwaS15LWZOSGMyQzlqcF82dXVpdmhDaGt6bF9VYTdaby1WTC1mSjRKZVVkcVZ5NnF2NVFHZEE2LS1OZkVaRGFRanZpemg0WnVuTjB3UWJXSm5nWXVQY3RlUlhrMGpJcmpHYy1zQVpuZm90bXZRMWVFcEdGeFNVUWV6QTBhd2hNR2FQRWJGY24yTDBLX3FNTVEtYXNHUWZ0MnJwY21XU1VCV1k0TmJBSnlMbFBlVWc?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T17:20:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "dadc48ffa5dbb4a4",
-   "title": "US, China agree to extend trade truce for six months despite chip tensions",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSE9oQXJpeHozLTlUbEh5dlRMSXpyWVZHNXlRYVpHdU9OWmFNWGFPaDJTWkJrVWx5cTBPbnhVZnhXS1lWR1FXdmNHb1VVckJIUURFU01PaEhNUGpCd1VVa1N2aHphQjVPc3NJc0I5T0ZNUkFyTnE2WjZwOXNGb2ZsbGxQdmI2YjM4SW1BUmh5Y1ZHSmJZcFZ2OFhXdW5tblRjOHpkVTMzVGVPbmc?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T17:10:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "a49d97710320b2cf",
-   "title": "上海南京多地 圣诞树突遭拆除",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOd0Q5MDhnZk12UnBwV0NNTy1ENG5idDRJSk5vNU9Dc0wxRGpPekdjeXpRT25SNkhUS0taWWR1SHByX3RRaUZEZUZnMHFKSWNJOVkxREZaVWtvdE51U056VXVjVnNOcTlVaXFKU2ozNDF4eE82OVhZbWFWVzR3NklUZEdZbjlpMkxvY3R1elgzVEJOX2xBempuUmsyMkRJSFR6c3B1ZU1vdTF6eTlYOU13eHFQTWM2d0VRZHlMMGExWlhUWmxBak5GeldmOS0tLWl0Rlg4T1JlZWlvN3I3YVB5UktLNTFkWW15bXAyd0tQUQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T17:03:35+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "0ba586dcf0d49810",
-   "title": "Switzerland Urges Public To Keep Emergency Cash Reserves Amid Rising Cyberattack Risks",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4S3JRSE9mTHpPaERXN29OenZ3T0JUdHhSU0laSHZjZDc1RXc2a3pGaEpoMDN3UTlZbFJKM1lqRnNvUUg5cUpGcnMxSWNlRXJlbXFGVFVuR3dzTkd2eUE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T17:03:29+00:00",
-   "source": "Bernama (state news agency)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "77eaf17e2930e0cd",
-   "title": "迈薇拒警盘查撞警车 追逐后司机落网",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQV2NkTjVsTlhYVWhZTnJQdENCdDU0eUJNaXJkQVB2Q1JibFY2cXFNSXJQUzRHVk4wVll2cEVWa1VvaWt6eGJMa3VydUZrYjBfM0dEM3lfNFI2MTM5NEI0TVY4cHUxVW1BX3BpNXpxaUx0UW56WGdxSXpDNTN3STVqOUJkREFUSG81Yy0wM3dDd1NmUXdEMFNLS1pSazgxYXB6clNBMWJaSDNaRkhSckYxdFFPelR5Y0tzQlRyeG1UYmRzcHRhV01WM0Q5THllY2g4dEtuWHVZYThqLTI3d054LXdLWDNsNFVtUk1OUmo3WFRJNGs2bnBsZHdjTHlCTG5lbW5adnhNUmZCcUpHbEFxTnpMTQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:48:52+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "b0e013dd6a342618",
-   "title": "Nam News Network (NNN) - Eurostar Passengers Targeted With Fake Cancellation Emails After Cyberattack",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GSHZGVURNZXA2cWtDM1ZUTm42NzFnRmZJbGZJbnVHcE9aZTh5NjhydkV5NVlwY1pYVnotakF1NThORHVEY3FqOTFyRk1jUVJRSEFxeERTdklYeXVfcVE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:48:24+00:00",
-   "source": "Bernama (state news agency)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "2f3e3ec74dbd0144",
-   "title": "证券交易平台中断新闻资料",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTNlQUd2azEybEROWjlkWnprQlgwUkptWkZ3dU9FNzJRbGRzS0p3SWJ6eHB0WUJKSjVkN0NBNndXNmdrNjhoX0t1ejh4ZDh4YkNkaHROdEVxak1ZNjFlbWVRUHBHdDJCLXgtNDk5dk9ndURQYTB1QU91MkdoeHdVbDRCdGN5bjhsQjhzS2FUdTZENnRHNWJTT28yQUtsUzZqZzdFSVVn?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:35:21+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "d5d553613a6e4e38",
-   "title": "圣诞节交换礼物禁忌 “送这3样”恐触霉头",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeUZ1VElVamY2MVBxQUduQ182cjlsTURYV1ZqZVBhLUp1V0VyMEIxNVM2b3FaS2xPOXNyVlJxT21jbEM4bGJndDVqWnRrYURzR211NGtCRzBVcVM5Y2FOSnRjUnpOZ0JiWnMtMGFMOTRpSlEzVDZ0NHQ4Z0ZGdGJOa1NTc19qM3g0LUhpUnQ3cHhPWjcxRmlMSDRBOHFCLVRJU29sd0ZzWndRVElVeV9yT3VIcUZlUTh2V0U3NlA0RG1YZG1rV2NxbUVLcjIzUTEtX1N5NXdHSUtWT09jLVBicVRJcTBTS1dRa01iVmFVMGVSTjUyNEwzX2h6aTBDamtsdHR3aUNIYS1NQWZoc0RHVENkYW8?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:23:26+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "451209e6a255a19f",
-   "title": "Nam News Network (NNN) - France’s Interior Ministry Hit By Suspected Cyberattack Targeting Staff Phones",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UOEtPb19OR1VxZEFGeXBlOTd1cThQejZVWUd6cTRZeHdFd3cxSkl2bHhiVzBLQ1VVbmpoS2ZRZ195RWltd183X3JDMjRNRGZ3eHBHNTZOQ2YycTJqekE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:20:07+00:00",
-   "source": "Bernama (state news agency)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "1d1bba1539b0d941",
-   "title": "独家｜平安夜不平安！加叻大道严重车祸",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUnJ1bnBNNEdrbEszRlVWaXowSHdYblJLQWNSbzVTcTFJem9pdjVUMXdJVFBNajhydHFlNUlXSXJKNjFqRXl2VXJMQUNfeEV2RTMyTWtITkFQOW9fR2w1TTJWbkpJLTRWOTFySWpSX0VLWGp4eTJpUjhEalJRZVYzUzVmX0tMczkybGlaUHkxbnhITDFfbUZuRjVldVBNMDBzSVlKcWU1UFBBUXFma0FkeGJvRVZVeHN4WkdGaThOT3BjN1Y2UUlvLXcxTk51NGVleWV0Z2YtMS1TaFRCejZWcDJfeW1LRzV6OHJKTFdnSE44WGQxNDlNRWVCZFlhN0dEZjNOZ1Qxcmg5UTdyQkZuYXNDdmRyOEdfVXJrTDBRQ0QwQ0ExWldmR01iRQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:16:13+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "major"
-  },
-  {
-   "id": "1e2809ec837a769c",
-   "title": "Two Indian sailors missing after tanker struck off Oman",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGc1bFRJekpuY2R4Y1Jlc0xpcG5UdzdrYmJ2a0ZPUUQ5SWY5OXVvNkx0aDh2ZjBpY0t3c2I3clJGTkVqLXJPVy1XTnpQWjVfWlc4RFE1Q3JuYk1RYjAyNS1xQmVYb05VVkxtaXJILTYzcVZxSjM2Nk45VW5sYldCNUVUc20teDFNMDliaHBpcjYwNXZDRTR2QnVfWFBBNnZxQldDbw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:14:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "33bd4da63b030e9b",
-   "title": "Pivotal Role should make an impact in Race 6",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0stWEdpY3ZLWFBnU2VhQ3FFT0Z2SjM5STNHbWVPdHoya0J3cF9PSGVhRnhQYndaYUFLQi00OXNoNnVnQTZtU2Nial81cEtrUk5hWWJlMXNYLW9kc1Z1UV84TWhYNVc0ZktEQ3lDV2Z6TWp0MEVhNTBqei1xdnl3clNweHNDeVgybWRCblZNOA?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:13:18+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "89aa902c109b0b9a",
-   "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEFtejhkd2hCNVQ5bGlLOHVjMGkxdUE0TDhLYjc1dnJQWlJSdHBTSGk5cFVVMnNKcnpiSmliN2ZVd250MHQ4blR3U2VjZXgwdEJHWTNjQTNrN29Ed3VVOGF1bHRkclE3UHdUOEVycTZnOVF3SGJBUDFscXFQTzRDLXctSlBlUlhydmhtYzhlUzRkc1VmSXl6bE10MTdHcUtTM1FkOVJWREE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T16:08:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "23b2252aefdf5b06",
-   "title": "Johari ready to explain to Umno decision to remain minister",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-ready-to-explain-to-umno-decision-to-remain-minister",
-   "snippet": "The Umno vice-president says he is willing to attend an emergency party meeting to clarify his position.",
-   "published": "2026-12-24T16:00:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "cec3b6f9b41f95c9",
-   "title": "Johari sedia perjelas pendirian junjung titah Agong",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/johari-sedia-perjelas-pendirian-junjung-titah-agong",
-   "snippet": "Naib Presiden Umno Johari Abdul Ghani kata beliau sedia beri penjelasan sekiranya Umno panggil mesyuarat tergempar.",
-   "published": "2026-12-24T15:58:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "5f61dcfd9fe53402",
-   "title": "纽约地铁袭击案 受害者不止一个",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONHlwWllRb0F5bVNPenhuWFFHN0FFREoweElyeURTSEw0SUFWVXozWFBqT3FWNkUzZXYydTg2cm9ERDFWWkdJU0RmVmdJekdENnZhWHA3RmVCZUxnVndTQ19pYjdNblU4NGpiUjZRRENTTlBCd3lCVEY3VEhXc1cybksySklnc18yUlZRUXhQN215clQ3RFQtc0M1WDNGT0dVbVdoc0k5QmxTMTJHaXV5UnBmU2xYUGFjMjYxaTE4ZmttbEt5alp4ajZVcFhVVHJjNWs0S1lqUU54U0prRUhfSEIyNVlxV29Ed2JrQ2V2SnFmN0RjSkxYSVlRQQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:55:51+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "c73bbf7ec242a171",
-   "title": "Kuantan diramal banjir bermula Sabtu",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEx0d09iMHNyN212ekZ1ai1yNXJlYnFxTkxMN19McG4zYVBXSzd4cVpLLVpJRkxQUVA0ZElKSGFLck1NeHhJckVjQkUxd2RpSDY5cWwtLTh3dHdyLWJCTExZN1lZNjlRekxOblVqdEZfS3hLaTFGWlVucEh3R2oxalozWlk0dGtNS0xqMHZOTUzSAZYBQVVfeXFMUHl3bHpvZTdLZzdnZlBIYmM4RTVQQTNLM1VUQy1Dd3BwQWJJc3BYSGNuQ0FuTWZ0STc5ekZZVVFzV1F1SkxMWTI5SFhtb001b2s1ZGxNTUhUTVJjQkMyVWgyQVhTZi16Zm5YZVMya0lSNDMyRGNWTi1YMkllZi1QZ3JwMXlJbDJnY2NrMHF0MzROY2dmQTJ3?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:53:28+00:00",
-   "source": "Harian Metro",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "9f706c84f7b01b30",
-   "title": "Asia Tonight - Thu 24 Dec 2026",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNVRZYnRKSFJjakU3b2VtQ1k5SXZUUXZDNTdLZFdkdnRaVkRVTE9nQk9VYzVMY0gxdHRrVEQ5NFVHZ1Jnd3ktQkxNbkJOQzlUREVTbXo5eGt4ZjhKM0UyeG1GRU9KRHJMY1F6RDZHNXhoMlFpZGhESkQ1b2EwSFE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:48:19+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "049d206cb220337c",
-   "title": "East Asia Tonight - Thu 24 Dec 2026",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcFl5VTRqaG0yT2JnaTZWX0RLTE5tUGFCVFpNM1VJUFlsX1RBa2lvWUJvNTRUODFpMzNvZFNqZF8yR3I4WE9BUnIwYmFnQnl6ZUJrVnlTb3pJdy1xRkVHOTlFWGxpa0hOZXlHQTB1dzNsQzFzSUFhVUh3QXNNQ3k5Y0xMYlB0UQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:48:19+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "d236a2d484c0ecc1",
-   "title": "Ornamental fish industry: Would you pay S$100,000 for a fish?",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdGxRbmlMZnU3bWh4RHBON3k5NHk1WUMxWXhiY1hwR21tZUxCektiQ0RnWmdfS0tTMnlEMzcyMmtzWkNxcmJ3bjNZUUNRV3dRSlRobVJzdlozNFNmdmFmM1J0YUpMOHZNSERTazF0Y2pvenJnTEFlQ19CM0wwN2xtaWhLWTN3NEpta3JvbHpXWDR6Uzg?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:47:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "f27b2a3343f35939",
-   "title": "Foreign travellers must complete digital arrival cards before entering Malaysia",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/foreign-travellers-must-complete-digital-arrival-cards-before-entering-malaysia",
-   "snippet": "Foreign visitors must complete the Malaysia Digital Arrival Card three days before arrival, with exemptions for certain categories.",
-   "published": "2026-12-24T15:46:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "8be0bc20e1693065",
-   "title": "交特大决定去留 刘天球：巫统暂缓政治危机",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSm00dTExVUFnQUlFSTB0T1FjSlp3Vi10a1dYNkF3S1RRYmF6YWJNdmVwZ3F0cFpmYmNyYkl3djFrY3lEWDVHdVM0M0p6WGhZQWpsOE03eXFvTThlRlY1SGlQN3h2VU1ZSU80TDBLZjh0eWtTaC1mTUFVdVJZeTFtRVV6ZTBmbkJBZUpTU3JQSEY2dk42Y2h6TmE3ZkstU3R2a2lLdnlyd3h6UlRKUjVvSjl1V1NMUVUwa1NFZW1JOW53V1hQUzlKUUJ1WmpwYVNNbVZZa09fZGJLMmxReXFyRDBiM2tYdHRoOXFQd1UybTNWSnc0Z2Z5clRqYXRFSnl4TllhME9OQm9DTm52SHNRUEgycS1qVEx2Tkk2aDQzWTNwclRBTWJ6OTEtSU02VTNyc1hydlRsZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:45:06+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "35138a09fc13abb4",
-   "title": "两京十五日",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81UUtBVy1sS1hJaC1zcXBkNXhnV0VSaS14NllwVms4RjI5V3ZyUkY5XzEyOFdUeVRidzNicXdjYVNqb000VXVGRjBCZ2xsT056WmcwSUtlblZwM2xoMjRJVm1B?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:42:40+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "7bac324e91f9d88f",
-   "title": "Fatal bus chase: Employer of bus driver apologises for 'pain, distress' caused",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWVHOGtmYlNwX3hIOHpiWkNna0tZcGdEMUt4eUR3UndZYTBJbmIyRWRuTEJKN1VLdHVzTS1ocllIY1BYcXJvLWsxSW5ibnNpWjF3SURIVFN1YXRPSWNwbThncmp2R3BwbFd5eFVwakRmM0xWakJKd0lvaktGSzhNUHRRbk1GMlNfd21uckwtS3Yza2xRSGk2RTQ1V2Vxd3ZBT29xLXlHYS1hWUo5WVZCZ0Fwcw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:42:29+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "fatal"
-  },
-  {
-   "id": "5d8e495439f99c9c",
-   "title": "Pesona 'Cold Supermoon' terakhir 2026",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdG92aG9UVTgtc2xHdl9odS1LWjhieGNJd1cyd3A4RUU5cUNiNnlQZ19TMXcwbk1rdXN3Ri1ZLUtBQ2JWdzBTWkxId1VZb3ZEZ2pXYzc1R194Uk1XX2o3eXU2dkpzUmZCX1JmM1RJTWZUdzM5RmU3bTJZN2x2R3hHd0dSYUdhSUZpRTU3WHc1VmVYYXN6di1QRllDaFBlcHfSAZ8BQVVfeXFMTnRvdmhvVFU4LXNsR3ZfaHUtS1o4YnhjSXdXMndwOEVFOXFDYjZ5UGdfUzF3MG5Na3Vzd0YtWS1LQUNiVncwU1pMSHdVWW92RGdqV2M3NUdfeFJNV19qN3l1NnZKc1JmQl9SZjNUSU1mVHczOUZlN20yWTdsdkd4R3dHUmFHYUlGaUU1N1h3NVZlWGFzenYtUEZZQ2hQZXB3?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:38:32+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "2058853942fa0124",
-   "title": "Iconic shopping belt Orchard Road hosts big open-air party on Christmas Eve",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2FDSGVVTGlfak40aUZma1hObUZaOFlhd0hMSVVXXzUwRUduUy1lTFNXRzRXQ2x5QXRwdHJQSm5QSlRyUEtUVDh1VkZTZ0pfczR5NTJHUjBqTmF6Wll4cURaQVctWGl6cno4VmJ0eFYwYmVTeVpQSUktTno2aU5HWFhhMDFESTVyRGVveQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:37:08+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "a99d3525388fa257",
-   "title": "Fatal bus chase: Who will pay for the damage, where can affected motorists seek recourse?",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RSEpkSGc4ajVYZ19HNUxqQjFxTkJ5YmdSRDloLTVURUJRMGlVTmduZnJnM0tEYzI1eG9NWEpqbEpjeFhRWk5WRnRndXA1eFRWZ2t1dWNwV201WGo2ZlVqdUVZdDBqMVdmQzZSbi1mRkd3ckxaYk9faDVqa1JWQQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:28:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "fatal"
-  },
-  {
-   "id": "d303a1c13bee770e",
-   "title": "27 maut ketika hadiri majlis pengebumian jenazah | Sinar Harian",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzhiVkpCTGVGTWVXUUdpVTN4X1ZyRlUyYkxnUVBoaHVoQ29JNkZlclI4Znhra1JDZGFYa29sQkV2ay1PS21NelkxNjVRRGNhM21wbHRmbmFfT1IxMXdhUWtaem5QTkcyNlVPeDhPTWNwVHRxTXdGOVVZVDJTTVFFVTFlZHdvWFY1RWN0Ni1VNVRrQ2NjZy1CV2s1Sk9MaFlYYmR30gFcQVVfeXFMTzIySnJVbmNsOVRMWGtURUR0VXVJS3VsUG14MGxySHFKQ0diQV9MeGNJdmg3ZnVDZGg0RTNtcG1JdmVXTGNOU2ZrMkx3LWNkYlREaVhOTWtfQTBsaUg?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:24:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "fatal"
-  },
-  {
-   "id": "fa7689f91f4c0610",
-   "title": "Pochettino perlukan 'pahlawan' dalam fasa perpindahan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNG1IRkFEclZGMjdEcGxzQUN3UlAxaFNYeG1mYmxUNHJpb21uU1FkRjlfeG1tUnRKTGt2eDE3RjFobmdlYkFBeVUtalF6QjQtQXRFTms1eTNMalU3cGZrWGdrYzl6N1RBS3JhajkxWDFvd1V2VGpmUmJYcUlYd0hQU0hWZFJXNWZVRm9ucG9UWkViY21OWk1fZFNHRXJaUHpzN0xZWUhkQkllZXYxUHpQSWRDQ1NBTGc0SjdB0gGuAUFVX3lxTE9fdk5FczNwYmhjeXFlT0xnb0NpMVVyQUljd3Q1eGNiQ2x2Rk94a3hMai1VWDlRS0hCZTUxbnR0bThjdHE4TTZaQlYxUThldmhXR3BpOGJGejNmZWxCbjJPdDhmOFUteW03VHRSd1U2aXpYMWk3WjVmZnd4NnlwTkd1YTNSNnZ3dnE0d0VfemNPUlR3NGZHRHRzMzF5bDRPLXoxd3k1VHdtN1piQ1FuUQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:23:17+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "d362da6eb1afd9cb",
-   "title": "Agong ucapan selamat ulang tahun keputeraan Tunku Idris",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1dnNlozbzBfZzVmMi1EUk1hVlR0WDJwZDJzN0tFVmVrOW93OU45NEVYUVJIRkJXQ3ZscjkzdmpPTHhnYk51RnJ2UkFoMjQzWUQ3M2VGUURfUnAyVEFVMk5ma1ZBSlRIV05IR2U0UXY3Ylo4Yk1VT3ZNSDQ0dmNqekhDZGVfYjFMZXJ6TkpWWEV6V3FsZzUwWU1TUVNMQ1VnNXR3WTdIeFZVcldHWkl0RU9pWGQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:21:57+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "8727d92af8842434",
-   "title": "指威胁隐私 荷兰法院叫停Meta智能眼镜销售",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95cWlUZlNFMTNDU29MalpiYmVlazdvdGZ2d0ZqdmlVZDBrakVieUVNdHVpVHk4ei1JUk5hOVkyZkJNTFlHYVM2UV83T1pCeHlJQ1RzNlRGUEpTTWd3dTU4SWw3NUlYSVprdHUw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:19:06+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "267737cfca748b99",
-   "title": "Kestabilan, perpaduan, keharmonian semakin penting dalam suasana politik semakin mencabar",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/kestabilan-perpaduan-keharmonian-semakin-penting-dalam-suasana-politik-semakin-mencabar",
-   "snippet": "Berbeza pandangan tidak bermakna harus bermusuhan dan berbeza kepercayaan tidak menghalang daripada hidup sebagai saudara, kata TPM Fadillah Yusof.",
-   "published": "2026-12-24T15:15:48+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "e7ec640fcbc9f5fa",
-   "title": "Rare Christmas Eve supermoon draws crowds at Marina Barrage",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXFYSEpvUXJqLTZraE1pNlhoWTduclVmNjB3N3ZzNWFhbnEzN200YVYzSmd5NjAzd2xjWk5tdlM2Tmk2VThZdjhGNjR3Y1g0NmF6R1BNRGVhSmU4WHpvSHN0QnlPN0NhOWNBa3o3czhxOE5LWThVd2xUcU9faGpXeWpuRHYzZUxObHVtZ2VlYm5TaWt4YmI2aFpEekkwcGk1bkFOWg?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:12:22+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "3192ce063a9068ca",
-   "title": "Cambodia raids 1,018 online scam sites, arrests 32,650 suspects",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/24/cambodia-raids-1-018-online-scam-sites-arrests-32-650-suspects",
-   "snippet": "Authorities also froze more than US$300 million in bank accounts and seized hundreds of thousands of electronic devices.",
-   "published": "2026-12-24T15:10:29+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "34317b727ebbfc94",
-   "title": "Agong zahir ucapan selamat ulang tahun keputeraan Tunku Idris",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS3lCaGs5WVNCQ0pLbm9Od0M3ZENCb1FSTDRQb2pDX2JZang2TDc0aEtwQU9jM21GUnRqeU1DMk9OWDRjSUNWWFlNUzRDSUtrV3JWS2lFcU11eGVxdUotc0pPWU03eFFsWVdTWGMtdE1uTkdySjhzSXczV0g3aVZjdWlER3ZUdU4xaHp1bk1FSWFXZTBqVjl2cDVRTFJJOGZzb1ZzaW1qTFVuU2hyQ0JZUW930gG3AUFVX3lxTE50SGptOW10VUlMeG1MYmd2bUFWT0taOXk0YmtvZk9HWjNnZXozdDctdERSS0lMb3BpeU1ud01xeUJaX0YzSHN0VzVzVm05ZkpDeEdYd21NQVFTU0tBSUh3YW5Qb2ZUd1V3TGtsYnQwNnhuXzZ3ak5WcFlwU0pBeEFWSkNuREFxY1JRUXB0eGNESDRKeGY0WDkwT3NrTW9Fd2NJTlA3M1d3cWEweGdlMm1STGEydjhZZw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:07:04+00:00",
-   "source": "Harian Metro",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "4d9c32f1083c2043",
-   "title": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSTQtVUZESDk3ZmY1ejRXeVU1RjdQckZlUjV2ZERJY1hpamhTNjZkZF9yTTlCY0lmOGJSNnYzRG96aWJieXhJVldNakIzT0FXZTNTeEdXdmptNHFGeEhGQm5oYU9FdFVybnJIaVFFMndGYXBfOTJmaHN0Y2Z5eVQtSkd6MFE4WjBGOGhUUmNnSkx5dXBvbE9nSUFsWk9Geko0LW1wcGdRU01LMVVHbEE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:06:00+00:00",
-   "source": "CNA",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b2e806fdf8cae9bc",
-   "title": "2026压轴“超级冷月” 平安夜点亮全球夜空",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObEdGNkRzOXlmMFBYanFzLVVyblIwQzNyb3p2c243bmpmWTh2dXlBeFYxTW9PdHlyMXpLdnNiVFJsSEtqWHRZMkNxYUdzMHVjeExZSzFoNC1Vd05RbUVncGthYlpWeElPNG5YbG5nekNBOTBkUHctMjJ6VkxOejU2SHlhakVZVDNYMTBuRUlYRW8wb041eEZINXlSQ3dlODNQTFZMUVVhTUhMb3VJZ1l6Y0dJdWxKSm1tWUtuY1BXLU9Ha19sS09wemJnUmowNy10RTdJSk9QZllWbWEwQlk3ZWlVOEhYeG1xOFRsV29mVWV0Tm44aEFrQ001ajFPbkY1TEJnVnFfWTdMWnZE?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:05:34+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "309ce0d8afddf19a",
-   "title": "狮城有约 | 8分看视界：巴士司机撞毁多车 200多个鸟笼轰然坠地",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1doamdjcHJxaEJJeW1rbzQyRlhwd2RRVUZ2WXd4ME1CYVAwb21uWE9UTmw3Y2Q0Uy03MVhkT0xjdFRSVjlEUC10LXdyWWhrYXo2Tm1BVDJ2Q3NMRTJsZEg4UGtBSU9hekx1ME1SQkZwRER1WGRpMG92Q0JMTXdXNmkwdlVQcEZHOWxsVUF2X19Ed0laTUNKWmJLUGZfUDBxVlE5RDl5ZmZBTVA3TjlLb1duMkFCS3RaNGc?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:00:54+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "7224c6799c9f3307",
-   "title": "百格｜90万盏灯、206个充气圣诞人物 奥地利夫妻打造全球最亮圣诞屋",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5QlFER1dDVnBwQ2ppVUhpSWNjN1U2TW9IRlJCMEF4WXI5TV9nVWFEZDJrY3pFQkhHX2ZDN0dDLTB6bGxWTnZtOGxJaG8xZzBzemdyVjk4bEhwNGV3MERuYXB0LUYzelhVdmhOOTVRbWM0X1pM?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T15:00:11+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "b3d6215edc8924b3",
-   "title": "Maresca 'haramkan' telefon bimbit ketika malam sambutan Krismas City",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYU2ZYYkw0TXFwOEhUN0YwUTR6MGtYR1NNb0ZtUUM3TVlzUGQzRXQ0SnhHeTN4b2Z3Y3g1Wi1xaTN4a21Md3NKUmRIN3ctbG9hQTJ1T3NWcEpBcENTNEswUzNTYkFQaG5Ub3Y1T9IBwgFBVV95cUxPWjZqa0lOVU9Ra3NNeXVpVll1ZnFHX2lmeVQtOFEwZGhtVy00akZueVZIVWdnQ0I1TjNPcDE3V2dRZ3AtVzNQeFhVQ05YaDFvWng1QUhOcVBNbFpVbEFHcUJ1dHUtaGFuMjZidE9GWXZwT3NlamZNTXBnMXRMeEFVbFoxM0FLMHlIWVhiYjVlZzdIamV3NHdROER6dHBNaXE0MWVKbUt4Tm9uUmhOVXZ3WW44azN6SDI5blpteUFNT1U5Zw?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T14:59:05+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "ed7a9a88bbe4da5c",
-   "title": "Pemergian Dr Hamid Arshat: 'Terlalu banyak jasanya buat saya dan Maryam' - Mawar Karim | Sinar Harian",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOHhkWlBCNl91RThudm1xaFlsOXhqM09OZEMySi1mUzFiRTVOOHlTc3R0SFhnNW9pbFdWb3NhY012bmcya1V6bl8tV2ZrbGVuUjZjdjNlNWh1dDlyYUFHb0pkRDhpSGZtVTY0c2ltcDJfc0VWMUxvUnpncXNseENSS0ZyaElyMkxlS045NjJ2TkppcnFob1ZWcmh0eFFUZF9DZzU2NWxHVmptUXZuR29BTEVKMXNqRV9mRnZSbXlQWnJMek1ZZWh2MDU3QU5GSjVGTHBwV0c3Mmx5SlVFRVBGSno1bm4xQdIBXEFVX3lxTFBpV05DTXA2dTdKMU1nTml4b1FHZk5KT3Mycl93WHB6NTdJWkQ2cTYtMWoybTJwUTlQOWoybDAzaXNvZHVLeVFsMDlmUjhmVThwdlV3dldmckZnWkVK?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T14:58:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "402b25e9ba556e1c",
-   "title": "Business News | Lianhe Zaobao",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Va05SVE9wTERsM1p5TGhoVkUxWWVrSERMX2JlUGt3cHVFMWp5TDBCT3JzUTgwcUo4ajc0a1duelRiTFZJQVQwYVdScW1rTkJobC0ya0xBdFo?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T14:56:39+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "63831e73a176df7a",
-   "title": "Police seize RM4.78 million in untaxed cigarettes in Subang Jaya",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/police-seize-rm4-78-million-in-untaxed-cigarettes-in-subang-jaya",
-   "snippet": "They believe the property was used as a collection and sorting centre before the cigarettes were distributed to overseas markets.",
-   "published": "2026-12-24T14:56:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "5a77e1752f477865",
-   "title": "蒙古国寒冬遭“白灾” 近八成国土被积雪覆盖",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95b2JzdXVZbnRVNEtqaFpQS05JcXM4eHRtTmowRk9jLTJuT3NIaUpBcVZLVENYUnIxU2tYUE1hR2h3TGx6WVV3SGtBX093a2hVZjl5T0dDN3BNd0g0SE5BMHJGUDNvMzR6RkNr?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T14:55:31+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "7a488237f36066e5",
-   "title": "Perkukuh persefahaman, toleransi kata PAS dalam ucapan Krismas",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/perkukuh-persefahaman-toleransi-kata-pas-dalam-ucapan-krismas",
-   "snippet": "Setiausaha Agungnya Takyuddin Hassan menyifatkan kepelbagaian agama, bangsa dan budaya sebagai khazanah negara yang perlu dipelihara.",
-   "published": "2026-12-24T14:54:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "e41949ab869bcb31",
-   "title": "巴士连撞多车事件时间线",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5MktCdndFNWZuOG12TlAtSFc1WkoydzIzZzhDV1RhQmxqaDNVelpLSjRGVjV4SnI2emhmXzR0S2N3XzhmLVNYRW04QWVQbFQxLVE0OVNWTTRoMmNsNVhKWXY1djU?oc=5",
-   "snippet": "",
-   "published": "2026-12-24T14:51:42+00:00",
-   "source": "8world",
    "country": "SG",
    "group": "non-gov",
    "lang": "zh",
