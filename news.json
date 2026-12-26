@@ -1,20 +1,23 @@
 {
- "updated": "2026-12-26T07:45:22.303344+00:00",
+ "updated": "2026-12-26T14:43:57.804356+00:00",
  "sources": [
   {
    "name": "Gov.sg (all SG agencies)",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "CNA",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "The Straits Times",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Mothership",
@@ -23,38 +26,45 @@
   },
   {
    "name": "Berita Harian SG",
-   "ok": true,
-   "count": 43
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Lianhe Zaobao",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "8world",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Gov.my (all MY agencies)",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Bernama (state news agency)",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "The Star",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Malay Mail",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Free Malaysia Today",
@@ -63,36 +73,462 @@
   },
   {
    "name": "Berita Harian",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Harian Metro",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Sinar Harian",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Sin Chew Daily",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "China Press",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Oriental Daily",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "stories": [
+  {
+   "id": "368ddef1d1ea7868",
+   "title": "Ethiopia rejects Sudan’s accusations of backing RSF attacks",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
+   "snippet": "Ethiopian prime minister Abiy Ahmed says his government instructed Rapid Support Forces fighters to stay away from the border and pledged to prevent attacks on…",
+   "published": "2026-12-26T14:00:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "062f5b3c86d8c7cd",
+   "title": "Examiners warned to follow SOPs after teacher seen marking SPM papers at cinema",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/examiners-warned-to-follow-sops-after-teacher-seen-marking-spm-papers-at-cinema",
+   "snippet": "The examination board says non-compliance could result in termination of examiners’ services and action taken under the Official Secrets Act 1972.",
+   "published": "2026-12-26T13:44:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "501486f6d4a92737",
+   "title": "Pro-Iran group warns Baghdad residents to stay away from US embassy",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/pro-iran-group-warns-baghdad-residents-to-stay-away-from-us-embassy",
+   "snippet": "The group's security chief called on people to 'get at least 250m away' from the US embassy, saying the Iraqi authorities had crossed a 'red line' by detaining…",
+   "published": "2026-12-26T13:40:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "5585a056d883ca56",
+   "title": "Pekan, Rompin diramal banjir",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pekan-rompin-diramal-banjir",
+   "snippet": "Daerah Pekan dan Rompin berkemungkinan dilanda banjir bermula hari ini hingga Isnin.",
+   "published": "2026-12-26T13:33:16+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "2056664f80b59402",
+   "title": "DR Congo says Ebola outbreak death toll tops 7,000",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/dr-congo-says-ebola-outbreak-death-toll-tops-7-000",
+   "snippet": "Government figures show the Bundibugyo Ebola outbreak has killed 7,021 people, with nearly 14,000 confirmed cases across eight provinces.",
+   "published": "2026-12-26T13:29:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "fdfd29005fb232c6",
+   "title": "UTM students develop 3D-printed prosthetic hand for Palestinian children",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/utm-students-develop-3d-printed-prosthetic-hand-for-palestinian-children",
+   "snippet": "The device was developed through a project launched in July with the involvement of Palestinian students.",
+   "published": "2026-12-26T13:28:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "233edbaca1b28e41",
+   "title": "2 killed in crash involving driving school car in Kuala Selangor",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/2-killed-in-crash-involving-driving-school-car-in-kuala-selangor",
+   "snippet": "The car is believed to have veered off the road at Sunsuria Ixora Eco Park before overturning.",
+   "published": "2026-12-26T12:49:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "11f4575260b8aabc",
+   "title": "Netanyahu calls for fresh anti-govt protest a week after violent clashes",
+   "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/netanyahu-calls-for-fresh-anti-govt-protest-one-week-after-violent-clashes",
+   "snippet": "Police have deployed reinforced units and announced road closures in Tel Aviv ahead of Saturday's demonstration.",
+   "published": "2026-12-26T12:43:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "828ade56a97eff55",
+   "title": "Putin appoints Ukraine occupation official to lead Arctic region",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/putin-appoints-ukraine-occupational-govt-official-to-lead-arctic-region",
+   "snippet": "Semyon Mashkautsan, who led Russia's Moscow-held administration in Ukraine's Kherson region, replaces Andrei Chibis, who was arrested last month on corruption…",
+   "published": "2026-12-26T12:33:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "b11d0ae52d99365d",
+   "title": "Kedai nombor ramalan 4D kembali beroperasi di Kedah",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kedai-4d-buka-semula-di-kedah",
+   "snippet": "Adun Bakar Arang kata kebanyakan kedai 4D di daerah Kuala Muda, termasuk di Sungai Petani, kembali beroperasi.",
+   "published": "2026-12-26T12:13:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "83cd70de35480317",
+   "title": "Iraqi delegation in Iran for talks on tanker attacks, armed groups",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-armed-groups",
+   "snippet": "The delegation will discuss Baghdad's recent efforts to bring pro-Iran armed groups under state control, an Iraqi security source says.",
+   "published": "2026-12-26T11:33:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "bfa7db389de83db8",
+   "title": "4D shops reopen in PAS-led Kedah after nearly 4 years",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/4d-shops-reopen-in-pas-led-kedah-after-nearly-4-years",
+   "snippet": "Bakar Arang assemblyman Adam Loh says most 4D shops in the Kuala Muda district, including Sungai Petani, are back in business.",
+   "published": "2026-12-26T11:25:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "aa59707cbbbf5653",
+   "title": "Pengerusi BN Sabah utus surat kepada PM, sedia teruskan khidmat menteri",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pengerusi-bn-sabah-utus-surat-kepada-pm-sedia-teruskan-khidmat-menteri",
+   "snippet": "Arthur Joseph Kurup menjunjung titah perintah Yang di-Pertuan Agong berhubung kesinambungan perkhidmatan.",
+   "published": "2026-12-26T11:19:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "6bd79eff860a112f",
+   "title": "Russia attacks Kyiv after Christmas ceasefire, 1 person killed",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/russia-attacks-kyiv-after-christmas-ceasefire-1-person-killed",
+   "snippet": "The Russian drone and missile strikes wounded 13 people and cut power to parts of the capital, according to Ukrainian officials.",
+   "published": "2026-12-26T11:06:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "f7fb629e3ad75700",
+   "title": "In letter to PM, BN’s Kurup says he will continue as minister",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/in-letter-to-pm-bn-s-kurup-says-he-will-continue-as-minister",
+   "snippet": "The BN vice-chairman says he will comply with the Agong's order for all ministers and deputy ministers to remain in the government.",
+   "published": "2026-12-26T11:03:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "07443e4c2b99ea65",
+   "title": "Kekal dalam kerajaan, jaga hubungan dengan Istana, Hassan seru Zahid",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kekal-dalam-kerajaan-jaga-hubungan-dengan-istana-hassan-seru-zahid",
+   "snippet": "Hassan Abdul Karim mengingatkan Pengerusi BN Zahid Hamidi bahawa beliau mungkin berhadapan dengan Sultan Ibrahim selepas pilihan raya kelak.",
+   "published": "2026-12-26T10:57:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "c54f6981809d6e20",
+   "title": "South Korea to begin work on nuclear-powered submarine",
+   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
+   "snippet": "President Lee Jae Myung says Seoul is securing the budget and starting detailed design work while continuing talks with Washington to obtain nuclear fuel for…",
+   "published": "2026-12-26T10:45:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "96b35e839639e44b",
+   "title": "Stay in govt, keep good ties with palace, Zahid told",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/stay-in-govt-keep-good-ties-with-palace-zahid-told",
+   "snippet": "PKR's Hassan Karim reminds the BN chairman that he would face the same king if BN-PN win GE16 and he becomes the next prime minister.",
+   "published": "2026-12-26T10:41:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "3880280871d5a856",
+   "title": "El Nino-linked flooding, landslides kill 17 in Ecuador",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/el-nino-linked-flooding-landslides-kill-17-in-ecuador",
+   "snippet": "Landslips swept away homes and buried people in Ecuador's northwestern coastal region of Esmeraldas, prompting the dispatch of rescue teams.",
+   "published": "2026-12-26T10:34:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "32e77e9cb5f6427d",
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
+   "snippet": "Around 15,000 Awami League supporters, some armed with machetes and Molotov cocktails, gathered in Faridpur district, a stronghold of ousted prime minister…",
+   "published": "2026-12-26T10:12:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "fc3c04cab9ef1faf",
+   "title": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/kota-kinabalu-air-quality-very-unhealthy-landfill-fire-enters-11th-day",
+   "snippet": "The Kota Kinabalu area health office advises the public to take precautionary measures to minimise health risks arising from air pollution.",
+   "published": "2026-12-26T09:49:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "major"
+  },
+  {
+   "id": "d12c9165289ae0ec",
+   "title": "Sultan Selangor tentukan MB baharu selepas pulang bercuti",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sultan-selangor-tentukan-mb-baharu-selepas-pulang-bercuti",
+   "snippet": "Sultan Sharafuddin Idris Shah kini bercuti di luar Selangor sejak 23 Dis lepas, menurut setiausaha sulitnya.",
+   "published": "2026-12-26T09:48:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "68cd8fb0915276a1",
+   "title": "Heavy snow leads Japanese airlines to cancel over 100 flights",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/snow-leads-japanese-airlines-to-scrap-over-100-flights",
+   "snippet": "Japan Airlines cancelled more than 80 flights to and from Hokkaido and Tottori, while All Nippon Airways scrapped around 30, as officials warned of severe…",
+   "published": "2026-12-26T09:42:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "5b58471e99c1eb5d",
+   "title": "Selangor sultan to appoint new MB after returning from holiday",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/selangor-sultan-to-appoint-new-mb-after-returning-from-holiday",
+   "snippet": "Sultan Sharafuddin Idris Shah is on vacation until Jan 2, says his aide.",
+   "published": "2026-12-26T09:41:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "0adea9f9514ea87b",
+   "title": "Heavy snowfall, avalanche kill 7 in Indian Kashmir",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/heavy-snowfall-avalanche-kill-7-in-indian-kashmir",
+   "snippet": "Three people, including a four-year-old child, died in an avalanche in Tulail, while four others were killed when a boulder struck their car near Banihal,…",
+   "published": "2026-12-26T09:35:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "f77f2f9348b123e6",
+   "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump",
+   "snippet": "The spacewalk follows a Christmas Eve sortie outside the International Space Station during which Joshua Kutryk and Anil Menon detached two ammonia fluid lines…",
+   "published": "2026-12-26T09:12:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "0f36665b8f0ec938",
+   "title": "Body of man reported missing found floating in Klang lake",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-man-reported-missing-found-floating-in-klang-lake",
+   "snippet": "Klang Utara deputy police chief Rahimi Zainol says the case has been classified as a sudden death.",
+   "published": "2026-12-26T09:10:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
+   "id": "f5e206ffc2d75919",
+   "title": "Tuntutan berulang Filipina ke atas Sabah tiada tujuan bermakna, kata Hajiji",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/tuntutan-berulang-filipina-ke-atas-sabah-tiada-tujuan-bermakna-kata-hajiji",
+   "snippet": "Ketua menteri berkata, rakyat Sabah telah buat keputusan lebih 6 dekad lalu untuk bentuk Malaysia bersama-sama Sarawak, Tanah Melayu dan Singapura.",
+   "published": "2026-12-26T09:04:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "97212bfde7b17378",
+   "title": "UK to ban unlicensed gambling firms from sponsoring Premier League clubs",
+   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/uk-bans-unlicensed-gambling-firms-from-sponsoring-premier-league-clubs",
+   "snippet": "The ban, which takes effect in August, will cover sponsorship and physical advertising, including kit branding, pitch-side hoardings, stadium signage, and…",
+   "published": "2026-12-26T08:51:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "b6cc761dcc180f53",
+   "title": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/repeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila",
+   "snippet": "The chief minister says the people of Sabah decided more than six decades ago to form Malaysia together with Sarawak, Malaya and Singapore.",
+   "published": "2026-12-26T08:45:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "3017c877c22a5f06",
+   "title": "Technical glitch affecting thousands at JB CIQ complex resolved after 2 hours",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/technical-glitch-affecting-thousands-at-jb-ciq-complex-resolved-after-2-hours",
+   "snippet": "Immigration director-general Zakaria Shaaban says the technical problem affected immigration clearance at the country’s entry and exit points.",
+   "published": "2026-12-26T08:39:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "0c237bad99b4b36f",
+   "title": "USMNT’s Balogun on Man United’s radar for Pochettino reunion",
+   "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/26/usmnt-s-folarin-balogun-on-man-united-s-radar-for-pochettino-reunion",
+   "snippet": "Manchester United manager Mauricio Pochettino is keen to reunite with US striker Folarin Balogun, who is also attracting interest from Juventus and AC Milan,…",
+   "published": "2026-12-26T08:33:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "61056ab298565036",
+   "title": "3 lagi bungkusan dipercayai isi bunga ganja ditemukan di pantai Terengganu",
+   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/3-lagi-bungkusan-dipercayai-isi-bunga-ganja-ditemukan-di-pantai-terengganu",
+   "snippet": "Sebelum ini, polis kesan 3 bungkusan serupa dengan anggaran berat keseluruhan 46.3kg di kawasan pesisir pantai Marang, Setiu dan Dungun.",
+   "published": "2026-12-26T08:16:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "319e2d9893f5162f",
+   "title": "Indonesia denies plans to acquire Russian S-400 air defence system from Turkey",
+   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/indonesia-denies-plans-to-acquire-russian-s-400-air-defence-systems-from-turkey",
+   "snippet": "Indonesia's defence ministry says there is no agreement or government decision to purchase the missile system, denying a Reuters report that Turkey was…",
+   "published": "2026-12-26T08:15:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
+  {
+   "id": "ee1474265a7639fc",
+   "title": "Illegal coal mine blast kills 8 in India",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/illegal-coal-mine-blast-kills-8-in-india",
+   "snippet": "The blast occurred at a banned 'rat-hole' mine in Meghalaya's East Jaintia district, where miners crawl through narrow underground tunnels to extract coal.",
+   "published": "2026-12-26T07:50:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
+  },
   {
    "id": "bd681b4fde6d4845",
    "title": "10 tahun lawan MND, Ummu Nasibah meninggal dunia",
@@ -166,6 +602,18 @@
    "severity": "major"
   },
   {
+   "id": "f4695117489e7a5e",
+   "title": "Boko Haram attack on Chadian military patrol kills 56 soldiers, says army",
+   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-says-army",
+   "snippet": "Army spokesman General Chanane Issakha Acheikh says more than 200 Boko Haram militants, including four senior leaders, were killed in the clash near the Niger…",
+   "published": "2026-12-26T07:25:40+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "fatal"
+  },
+  {
    "id": "44df5ee8f8df34d1",
    "title": "朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mcFhJaXc1Xy02UmJmZXlHbVIyZWhDYUtqNzh0eG40cWo3STB2RHQxS2dmelZCUzNpWnZraVZpVkNJMHg4VE5hT0JtX1VuQWJ5TXEyamtBR3NXSjdVU3dPcGNjUm5lWFJvVTNr?oc=5",
@@ -188,6 +636,18 @@
    "group": "gov",
    "lang": "ms",
    "severity": "fatal"
+  },
+  {
+   "id": "9d2f7e4d4aaf0bf2",
+   "title": "Continuous rain forecast for 4 states",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/continuous-rain-forecast-for-4-states",
+   "snippet": "MetMalaysia says several areas in Terengganu, Pahang and Johor will be wet until tomorrow, and Sarawak from Monday until Tuesday.",
+   "published": "2026-12-26T07:20:00+00:00",
+   "source": "Free Malaysia Today",
+   "country": "MY",
+   "group": "non-gov",
+   "lang": "en",
+   "severity": "other"
   },
   {
    "id": "c490c5954681e58d",
@@ -350,7 +810,7 @@
    "title": "Remand extended for diplomat in Nepal medical fee scandal",
    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/remand-extended-for-diplomat-in-nepal-medical-fee-scandal",
    "snippet": "The extension was issued following an application by the Malaysian Anti-Corruption Commission.",
-   "published": "2026-12-26T06:47:13+00:00",
+   "published": "2026-12-26T06:47:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -458,7 +918,7 @@
    "title": "Sangka baik, beri peluang kepada menteri Umno, kata pemimpin Amanah",
    "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sangka-baik-beri-peluang-kepada-menteri-umno-kata-pemimpin-amanah",
    "snippet": "Khalid Samad bagaimanapun berkata, Zahid Hamidi perlu digantikan dengan pemimpin Umno lain kerana cuba jatuhkan kerajaan.",
-   "published": "2026-12-26T06:30:15+00:00",
+   "published": "2026-12-26T06:30:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -602,7 +1062,7 @@
    "title": "Give Umno ministers benefit of the doubt, says Amanah leader",
    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/give-umno-ministers-benefit-of-the-doubt-says-amanah-leader",
    "snippet": "Khalid Samad says, however, that Ahmad Zahid Hamidi must be replaced with another Umno leader for trying to topple the government.",
-   "published": "2026-12-26T06:11:32+00:00",
+   "published": "2026-12-26T06:11:00+00:00",
    "source": "Free Malaysia Today",
    "country": "MY",
    "group": "non-gov",
@@ -9247,450 +9707,6 @@
    "country": "MY",
    "group": "non-gov",
    "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "0df7d3733af947de",
-   "title": "Unity govt has produced results, no need to change it, says MP",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/unity-govt-has-produced-results-no-need-to-change-it-says-mp",
-   "snippet": "Selayang MP William Leong says the political stability resulting from the administration has delivered many positive returns in terms of economic performance…",
-   "published": "2026-12-25T08:51:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "ae2d84c8c27d105f",
-   "title": "Boost eWallet resumes after Dec 15 security suspension; DuitNow QR, money transfers remain offline",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRDdab1J4NldwTUNUMkdweHFjUXlkUTRhYkRDVGlqdFdHQVpNbFNSbW92TktsdHpoUXNLM0w0WXY1NlNNdGd4dEdHdnB5RndGeEYzenlrSGNocWhpYk5NOVBzSkwzQ2FJRGVCWkNiNy1fMnV6dlBFLVZjN29xNXFWbmhUbTJ2bThDYVlhOGN6Sm5XRWN4RnYyM1Z2V1FIR0NXelphbHFCMDhGUEI5ZXRGNW4tc3JNaXFIN2xqUlRyclZLZWRzNUxiOHJQM3BYOGx2MWpzdzR4dHhESzBvQWZ2WEJ6YjVrd9IB6wFBVV95cUxPQVNlOGhMdVF1VTdpN1pwUWQ1dHRaeEVKbmF4WWVwdUk2UkV4eFVCLW1INFNTZkloRHVyQnpvQWxyeXZQMU9RRF93aTdocDNhTzhueVpoWVFwMEs0MU9RM0pSd0V4ZkwyQlRQVTJCSk5STkxFc3Z3ZFF1WlVHaTBsVy1nUG1UbG1EX1oxOHphVDJwQ2FmRHpsZ29HUmgtWGxSY0xRTFRpQjlaRkpCUUpCbk5ENm5tTDIxejdycjNtQ1pNSjZxZDdFWnQtRTk4NklFYWxNamhfV1VFUXZhWVVHZFQtVU5HVFd2OExJ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:49:30+00:00",
-   "source": "Malay Mail",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "0ca3f99ec8d16e33",
-   "title": "Sistem dalam talian kastam Korea Selatan digodam, data peribadi 860,000 pengembara terdedah",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWhsWDJMQUVscldGYkFqOG0zZ25JQVg2Z3hscDVXSThGSkZFUnR6anItRnRaWlBrWkNyR3BzSjFibjJ1UkVDd29RLS02TEtPdFlhZG9tNlU1VkFobGYxVXU0emRUZVJGckpsdElTalg2ZmZvMFhjMUJ1eVoyeXoyeVVMSnRZaHluR0haZnhlVnN6Z2FLdGVXUFhNeDV5ZlpidGRVWTIwTFF3eEVvRFJNSlRWdXgyMGlnYzNkTHJQdTdKX09QZnfSAcYBQVVfeXFMTjlobFgyTEFFbHJXRmJBajhtM2duSUFYNmd4bHA1V0k4RkpGRVJ0empyLUZ0WlpQa1pDckdwc0oxYm4ydVJFQ3dvUS0tNkxLT3RZYWRvbTZVNVZBaGxmMVV1NHpkVGVSRnJKbHRJU2pYNmZmbzBYYzFCdXlaMnl6MnlVTEp0WWh5bkdIWmZ4ZVZzemdhS3RlV1BYTXg1eWZaYnRkVVkyMExRd3hFb0RSTUpUVnV4MjBpZ2MzZExyUHU3Sl9PUGZ3?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:48:17+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "2779a7ff9f0f1d58",
-   "title": "中国多地商场提前拆圣诞树 北上广仍现圣诞装饰 | 国际",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CNWcxWWRoTjNPbVQ0bGJ3Z3FFeHI0LTlQUzRjNHV2NEJCZExDRk1sVnhIVUYyazR5aEsyTmwzUnRYNVFSczN0ckFyMkhrdnM5QlRBbHlnR29EdEJVZ3VfVlVmSC0yNm41dnEtM2l1VUNHR2hyWE1PZQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:48:00+00:00",
-   "source": "Oriental Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "352f64bd602b4463",
-   "title": "Pemain berkualiti jadi buruan Aidil",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa21uNk1PcjJxM2NTaHFaZFkzakZ2R1dDMXd2TUxYaG9zTHg1LTQzN2EzUG9VeVA5cTdzdnJ5V2NGcDBDMG1JcnVIT1BfVUoxbnFvSkJscHVWSWdBdGxvVkpBakVfYjA4SU9qQkp4TUFudG1fTkNfN05RMUJ3WjM0Ykd2cjdISG1SdHdJbTU3aVdPZXpnWDl1Z25WR0oxeHPSAZ8BQVVfeXFMTmttbjZNT3IycTNjU2hxWmRZM2pGdkdXQzF3dk1MWGhvc0x4NS00MzdhM1BvVXlQOXE3c3ZyeVdjRnAwQzBtSXJ1SE9QX1VKMW5xb0pCbHB1VklnQXRsb1ZKQWpFX2IwOElPakJKeE1BbnRtX05DXzdOUTFCd1ozNGJHdnI3SEhtUnR3SW01N2lXT2V6Z1g5dWduVkdKMXhz?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:47:12+00:00",
-   "source": "Harian Metro",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "0e4bd6bd065a12b1",
-   "title": "Minyak sawit Indonesia, Malaysia dalam kapal sama bukan bukti seludup - Kastam | Sinar Harian",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE04M09WYXNCVzdQbEpkREJ6aEFXd3h1c0MwMW0tZ0lCcVpaNWRIMUFDd1p0SFVoOEtobkFma01BVlhRNE1kUzFPSk9tY3VWSHNSUGRIcXNLdDdxQ3B2ZkJiajhqdzZUUHNkZzZocC1FLXF6Y2ZvcWJabWRJamFCaHljOEoxS0xvQjRuUlFRb3A3bnlOYy01eXBfdTYwc2xpM1l2TmlHUmxjejF6NHhYaWRkWl9VYkRNeHgyNDdwLVc0UGtBbUItVG1OQ3QwMGdMWDVj0gFcQVVfeXFMTkUtSDdWbldlTFVZVlZxaWJnckJPQWJmc2hWLURnSXVDYl9RS2NjOFJWQU40OU40X2JSWmY1S0JnLS1zZEMyQnBfSWVUR1lLRnhyMDJsNm9TN0ZTMU0?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:47:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "6bbca40ea9f8a9a6",
-   "title": "Minyak sawit Indonesia, Malaysia dalam kapal sama bukan bukti seludup - Kastam",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE04M09WYXNCVzdQbEpkREJ6aEFXd3h1c0MwMW0tZ0lCcVpaNWRIMUFDd1p0SFVoOEtobkFma01BVlhRNE1kUzFPSk9tY3VWSHNSUGRIcXNLdDdxQ3B2ZkJiajhqdzZUUHNkZzZocC1FLXF6Y2ZvcWJabWRJamFCaHljOEoxS0xvQjRuUlFRb3A3bnlOYy01eXBfdTYwc2xpM1l2TmlHUmxjejF6NHhYaWRkWl9VYkRNeHgyNDdwLVc0UGtBbUItVG1OQ3QwMGdMWDVj?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:47:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "d03e389a0924623d",
-   "title": "患者做CT跌落后身亡 广东医附院：涉事技师暂停工作",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TamIxSUhVS3ZBTGlDbUlkQmU3RkI1am53dmx0dlh4ekN3ajQxNXdQZEJCWTMySndxaEoxaG0wRER5ZURxY014WXQ5UXJKU0FuMDdXcS1MNEV1SXRKSkZqVVlTWm5JajU3Q3Aw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:46:07+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "fatal"
-  },
-  {
-   "id": "56d0fcd558bb95b1",
-   "title": "Sabah milik Malaysia, Wisma Putra perlu hantar bantahan diplomatik kepada Filipina - Ronald Kiandee | Sinar Harian",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdUxqalJQLTdrTkZkRzczc2k5SHYtbV9kekg3RGVvTDZGLWNERVQ5cGdjZUN4dGlwRkJLMWFBV1FlY3dkQzNfQlJHQTJaaEFuYmsxSVZYMHlkdm1RaGREV1NOem5JTE82b3UtYWhDdHVRemZoaHhsOGRTVTFua2luRElsbW5pczRtbzRVZkpPTGdzOWx0T0Y0eWpaZEdKbUw2U3hzOE11YXNWa21lUW40WkM3ZFlGWkZJR0g1WUtHUTFkTGpiUGQ3ZWpmeVBfVVNsNERZWUIzVktXSGlXT1ZmRVA0ZXFvckxBUXFtNHpOV0RwQdIBXEFVX3lxTE9VNVV0RW5NTWEzbEZ3eE1QSjg1SENDZWM0eWNWQUd4RUdQblJaWTdZVGpDSTc3bnBiNzQyWkxxMUNwMTA0UXQwME9FczMzS2x1RGJ3Z1JocDlJVHZE?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:46:00+00:00",
-   "source": "Sinar Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "e66f4afcb9bb5365",
-   "title": "Lady Nancy goes for four in a row",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemRFaE9TTjRIWlZydmNlS0Q1akZyTjBLS2l3UTNLNENDVHpIR1VBMVlFU1hZcnVXYllNVEJLa0o5ZmEzT19Wa0FQbFlWR05NLTl1TGtkemlsd0FYTkZVYVA5Z2hQNnVzaWtPUHg2SjVMN0lyYU1FeHFsN3pqN0ZLVQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:45:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "ede221f096cd9afa",
-   "title": "Trafik di lebuh raya utama mulai perlahan sempena cuti umum",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUhQRVRzRXI4eDdmSW4xcGN3NXFad0hGQWdCV3d1YVB6dmIydU5EWkh4SjNyTEZYbU9Yb3NjcV9MVEwzTElBTmQyWjVWX2sxbFVoeWpQM1R3VVFweW1WeFFFQllzU1Q0enIxNFFpd3I2eW9zQW5jRVN2SEZiVkZIREFTTnJ1OHJZWEp1bjFBdmZSN3BhVExHS0d1SFV5N0QxN3VrSWwxTVVKZVl2ZHpTM2c3UmlPMWRiMi1wS0oyd9IBvwFBVV95cUxPVUhQRVRzRXI4eDdmSW4xcGN3NXFad0hGQWdCV3d1YVB6dmIydU5EWkh4SjNyTEZYbU9Yb3NjcV9MVEwzTElBTmQyWjVWX2sxbFVoeWpQM1R3VVFweW1WeFFFQllzU1Q0enIxNFFpd3I2eW9zQW5jRVN2SEZiVkZIREFTTnJ1OHJZWEp1bjFBdmZSN3BhVExHS0d1SFV5N0QxN3VrSWwxTVVKZVl2ZHpTM2c3UmlPMWRiMi1wS0oydw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:44:23+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "7d9407891591b283",
-   "title": "China rescues four Malaysian sailors in South China Sea",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTk54RzdWSl9TdWZacEY0cFpQSFN4M0s2Q3dVcHRNMm9rZ1o0UnNJdXZDREpZM1htbURDOWFpN1dYSlJDcWRXdTdaWHBYRG1OaHZxaE1JSW1aXzdZaFpFVmR2UzFvdlJxUkdJZkV4a2lzRjhVVGFJZERVcTBZQU44T2ZObWVMOUMtUXV3dTRQZFlpemJiQnQwdmdoS0hqY1o3RVkzX1pNYUY2T0ZpWGQzcjNHaTljVl9LOEE?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:43:00+00:00",
-   "source": "The Star",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "f5311e820d0e1c35",
-   "title": "860,000 People’s Data May Have Been Exposed In AI-Assisted Hack Of South Korea’s Customs Site",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FQUM1NmNBZExldUdxeER0N2xxaUs4c3NvWWJGRWpndlJoSEk4S282YlRKTWdPNGhHMlhyaEhfUGFzN29VeGxCNkVPbVN0bGtvLWRzdkdPU0dFQzEyVzE5aTFR?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:42:00+00:00",
-   "source": "Bernama (state news agency)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "3ae5b3449de1228e",
-   "title": "Isu campur minyak sawit, tiada kesalahan dikesan – Kastam",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDM1R002OWtVV3hzeWN4SmxNLW4wT1ZCZ3NvdnF5V2pEcTRCRVJkbVhhd2c4TklaMHUyMkVmWFVmSG5lSkJSQnIyRWZPSUpQTEpIMk9mTUxKa2M3OGZmUTVMaXpYaGZCaDVfUU95MWpQUGZDQnFGWGZvM3NXYmNKNUN5T3lSOEhoTkc3NjZFQ2pBYnVOWF8yanZJXzdoQjd6ZTBhZlJ4OHhLU25IZER6bENSRGJVeHVBRmJ4b1BmMFTSAcYBQVVfeXFMTlBpamJLdUdxaWp2d1lFa2ZuZGpVZ0NPWDZYM2diSjZFOE8wVmliRTRnVWE5N1hFem9RdkFQRW5UZTVnQWZkaVNRM05Qc1Yyb0ZpdUlqaWhiQWp2SjFIUFo0Q09CUWJOaUhjWi11cm5WVUhBSjkxZVRiaG1UQzVaTW12V0hqeWh6MDdSMXdWaDZnY01oLVRscEthZlRrTDFXQXZpRlpWa1hQbE9ZN05fM1NVMHNlcGdhTWh4bkUwVV9WZ3JoUjJB?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:41:07+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "4c3bd7b5e69b37fc",
-   "title": "Akses SISPAA, Aplikasi Respons Rakyat gunakan MyDigital ID mulai 18 Januari",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmdBTjJtcHdFdVh6WjVPMHFVb2FsdXJraDNKMWxSR2NGVDRVWGl6a0NnLVBLZ0VCSlNoM0NIbGx5enljTEQxazUxRkd2MklodFFVVE15cVhIX0xiTE5pSU00dnJQeTBFUjhvRzZWNm5GYm1WNFZEeDUyNG5UTkJQcVRheC11NFdQVFpxLXVQb2lmaHFrWVpkWll6eFk1NmN6dGo3VU9mZEdidWdUUURNcE1WbjF0MDdFNVRKeG1rZ09HVDBHcnFUbHREV05QVWlTcy11bWlR0gHIAUFVX3lxTE5EWUtSMThHTHNMZU1MMk01MDNiZVBuVnVIcnhTMXktUkxoeVVveVd3M3B4OFRuVlI1TDhnTG41ZzNUdzVTVTlJS1ZFa3EwbWVxTjhsZmc2YVNzLTAtR3JDQTFNdGlJN3pOSERiZ3o4MHdEcVIxWUViZFNLcVNpVFpfQ1pkS3h2eXRMclpzYmppREpQZl9GT21iWkF4bE5FMWp6ekJmdTJ6cDJ5NzVyYWlWb0M0V3ZVTzNHMHNYaF8tZkxVWkF4R05x?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:39:24+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "57e68aa7a90fe1b8",
-   "title": "游客错把杨幂当路人竟获女神亲自掌镜拍照",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQXk4cDN5dW9GUmsycEJ3b2VVLUYzaFM3RWstOVVIU3BrRXVJNWtBV3BTVVhNalpHWjF3ME4xakZrOGwxNEYwbWRIUWZ4eHo2MENQRUUtRmNYVEpXQ1FlZXlzQkNpSXZCUUNUWE8wUTB5STVSM3lmWHI1aV9RMVlSMDVwV2JneDFHbS1kR1B2M1NIbE04b1pOdm05N20yWkx3UFhNX0JzR2FKN09RQUFCZ0c5d09lU1BzRXdhWXZsQndmVVlTNVpSb1NYbUZ6djlSOVRCOE5RSkM4Q1gtYUlzMWVZSDRGQ21SRXdNaUJ5cmZIUXFaUGVxZ1RuWDZDT3NYZ0dGcEdQdnE0MWV5eXJNUlYwczBuVUNvUVgxRUpSTkJ1ZENGTnA2bW9n?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:39:15+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "a93057a3518b3fe5",
-   "title": "北美电影票房破100亿美元 十年来最佳",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTVaM2N2YjBNYXBmSTRCdzhaS2ZhSUxieXlITjNmOVJIZEtDSDI0ZFJTa3FDX3BhdExMbVd5Q0VaRHJrcGVpdENHSzNybWl6WGxUc2lNMlhNNVljRmVOel9uamZqZVJTeHhfZzRZRUFhaUJaUDBIUEJzcll0V0xnZ0pKZlE5TGIyOHdnTGk2Nmt2VXo4MnhzeUpzeDM?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:39:12+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "1a81eb3ba5f6d7ec",
-   "title": "垃圾回收车在榜鹅组屋附近起火 所幸无人受伤",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSVhselJ3TVNHZEwwSEZVRExtTHFGd01GMFpyUjBkbHBDVWdaREpHNFR5S01WQ3RncG5nMmlSdTFEOTlSSXdJUlpoSTN2TURDTV9kbG5aWlR5enhxT0NBSGN4MHFBN0ZzNmFFeTZNUjh0M0RFc3VIaw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:38:19+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "major"
-  },
-  {
-   "id": "3e34a2e59a5b31a2",
-   "title": "Bina badan kembali ke Sukan SEA 2027, Mike harap sokongan MSN",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHJ0Nl9BeFk3ZGlJZHdIZ1l6aXFINkZBWWRoejMxTDBQS21rWDJNQkpQU1FtOTZHT3NneXpxa3lLYklIT0cwUE9UbUY0ckppdDdrcVd5SEkyMnRralViek13U2FIQ0c5eUV6SWJWd0o0YnkxMERyTjhnNUIzM09mREhlZXZPYkxHZGZvNVlndFhvTUR3NlZCcVEzYjF0dTRuQnlUYk9lWk44NU4wN0dfdWZ1VE5rSU11N2VDbVY5Q3jSAcABQVVfeXFMTlRydDZfQXhZN2RpSWR3SGdZemlxSDZGQVlkaHozMUwwUEtta1gyTUJKUFNRbTk2R09zZ3l6cWt5S2JJSE9HMFBPVG1GNHJKaXQ3a3FXeUhJMjJ0a2pVYnpNd1NhSENHOXlFekliVndKNGJ5MTBEck44ZzVCMzNPZkRIZWV2T2JMR2RmbzVZZ3RYb01EdzZWQnFRM2IxdHU0bkJ5VGJPZVpOODVOMDdHX3VmdVROa0lNdTdlQ21WOUN4?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:35:56+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "2077baf1822fa6d1",
-   "title": "Awas ! Kerang-kerangan Kuala Penyu bahaya dimakan",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnFfZk9pdlBEajk1cW51UlVNelpYRlZFOEttU3kxR0p2NXhSbEI0Y190V2tWckotTkVJb240MkNvSy0yT2c3bjFsNjBQYUx4ZHViNUxaSUVnWWUwS1FmSXlmNEk5ampORUxkbkRQX0RnMzlLaFpwSFJhaU04LUFNU056SFpISTYzWFNqOGVCNW9XcFM0OTdfbHR2NE8zMUs1SVAzcHFOdFJjMmlMUGfSAa4BQVVfeXFMTVZxX2ZPaXZQRGo5NXFudVJVTXpaWEZWRThLbVN5MUdKdjV4UmxCNGNfdFdrVnJKLU5FSW9uNDJDb0stMk9nN24xbDYwUGFMeGR1YjVMWklFZ1llMEtRZkl5ZjRJOWpqTkVMZG5EUF9EZzM5S2hacEhSYWlNOC1BTVNOekhaSEk2M1hTajhlQjVvV3BTNDk3X2x0djRPMzFLNUlQM3BxTnRSYzJpTFBn?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:35:18+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "4f632730be8e53ce",
-   "title": "Anggota TDM terjatuh ke Sungai Sedili",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODcwQlVWOThLZlFtdVpnaHpmYnFrMjVMeDVTYkdweHJ4Sm1KUU45MTVxYzlhcFllYmlHV3VXVFVrNG9YNi1ja0w5OFVLU001WmtKYThrUkZLNGZka1dpVGpveXVfb19xLWR6VS16Y1psOEdKc1N2NFhIZkx4UzJWVWh6SEdKMG8yNi1DMW1oVFVDRURWVEtSYkNMc9IBmwFBVV95cUxNODcwQlVWOThLZlFtdVpnaHpmYnFrMjVMeDVTYkdweHJ4Sm1KUU45MTVxYzlhcFllYmlHV3VXVFVrNG9YNi1ja0w5OFVLU001WmtKYThrUkZLNGZka1dpVGpveXVfb19xLWR6VS16Y1psOEdKc1N2NFhIZkx4UzJWVWh6SEdKMG8yNi1DMW1oVFVDRURWVEtSYkNMcw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:34:53+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "eb88eda3b948cb36",
-   "title": "Soldier missing after falling into Sungai Sedili in Kota Tinggi during army exercise",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2xuOF8tWmg2Q20zdWtMMDZETU9lb21fYVd4ZUUzQkc5TWhvTk1GYUlLWVZ0cDJiQXJ2eW04UE9JVHMtU0FDZnd0ckhtY3pWeGVvV2FQcjRqLWtOSktLbld0dlBobzZRVkh4elVfSWpfMTVfWkNDTC1rQUVyaUoxaWVIWFdYajlqR19oVEp1X3dmdkdhNW9JRmUzZ3RqRWFPcnRBR2hvYjVGM2dkelVsZ0hfUW1ERWxDN3lfR1kxNVpDWlBEcFJuMEp6cU9lVWdUZ1cxc0g1Q3A1QdIB3wFBVV95cUxPTW9LQWNma2o4OFM4QTdqS1loeUJiaHJqQUxSbVlZWV9YYTY3NnpCVkpqSTNEZ05TTmVqel91cEJWRlRNWE5vOG9hQ3NISHdpeHFqX3hVTWZaOUJKUG50OGZ5UTZLaWxKMFVTNUhCTXFfZUJqTTZZSVdCWk5KSGxDVi04SVI1SmhLczlqR3NVY3AxdkV6S25tS1QwdThfYVdtWVdjQ05Rc01td01jZVdZNlhXTzJNZGQtU3ROY0ljYUVUNkRwR0NhemZqaTF3c0x6YjNZQzExeG5uRUN1dFNJ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:34:46+00:00",
-   "source": "Malay Mail",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "1b2228e163d6ce44",
-   "title": "中国外交部批日借悼念战死者之名美化侵略历史",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GYkZ1cl8wS2ZzcjZ5X3k0MFh3RjQ2NlBlXzQzblo5a0dLMHJONXVrRUlSQ3MzTWlCQkVKemlibkYtQU9YSGdvOUxaSlFmaHVjSnNyb0ZHajl2WUlkMDYzRG9rbFp4UUdyYW1n?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:34:03+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "2ac5c2837ec2aa29",
-   "title": "广东少年做CT检查坠床身亡 涉事技师被暂停临床工作",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSnR4QmQ3NE40Mnk1MFRVWTBuNU83dkJqTEhUT1RGYTZvcFpjdDNjYXU0QjZjbWllWWdNRmpTeXFZdGlQSlNGZEZueDk0Yy1aUkxLYnlUaXB4MUthRTUxWEpDY21FcXVqY1phVkg2WE9XdTItcXo4d0d2el9qbkE?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:32:38+00:00",
-   "source": "8world",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "fatal"
-  },
-  {
-   "id": "054abd503b867071",
-   "title": "网传2.3亿条客户信息在暗网兜售 招商银行否认泄露",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wZDNBUDJVcnlVZl9kS2pnUzJaRzZoRnA2SU1Hd0xkRXp5V0o2aFpXQ3h3VzBvMlNRa0NDRWdqTHdmbmQxcjB1dW9VYkJmZWRpSEpraXVza3VheWEtYmIxcjQtR3ZDb1gwS3hZ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:32:00+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "37e811312a05c19f",
-   "title": "China plans unmanned lunar lander test in 2027 ahead of crewed mission",
-   "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/china-plans-unmanned-lunar-lander-test-in-2027-ahead-of-crewed-mission",
-   "snippet": "The Lanyue 1 lander will initially touch down on the lunar surface without a crew before taking off again, according to the China Manned Space Agency.",
-   "published": "2026-12-25T08:32:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "da74a9754bb22d39",
-   "title": "‘Nak bubar sebab apa?’ PM tegaskan kerajaan masih stabil",
-   "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/nak-bubar-sebab-apa-pm-tegaskan-kerajaan-masih-stabil",
-   "snippet": "Anwar Ibrahim berkata, kerajaan sedia ada dalam keadaan stabil kerana masih dapat sokongan 128 Ahli Parlimen.",
-   "published": "2026-12-25T08:30:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "b961d66a45916c3a",
-   "title": "指政府态度强硬引起一些人不满 安华不点名抨击借种族宗教之名敛财者 | 国内",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5S0lHTHZvNUk5dm1OWTBMdXVGdU4zakUzUnk1dmcycXFjcndMLXF1U1BSdzJka3NmQXRVMWdGQzNFU0R2dUpkNEJZVnFYcGpYQnYzcmtXS1lTU2pBNFRlZzFXVUNxZUxZd1ZSYzV5bw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:29:00+00:00",
-   "source": "Oriental Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "e3b311a02050ccdd",
-   "title": "字节大模型研发一号人物 传吴永辉将离职返硅谷",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQanVGMlhWSTdMSFBBOTJ1eVE0WklVY0JLSFJvZGtxUzVEaTdsSVZ0a2didkx2cnYtUmlETnNlTDFvVUZ3R1MxZ29IMF9Ha3duSmU4aU1Xel94RnFvSjhOSmIzSkNSU0kzLVhCSU9RMEwyU1N2MHpPRGlDVG9Hc2diYWs0bWRKZjFsRjU2RXJ1S05EOUZ4WE5aSGRuRHlPV1VNTFpmMU1KZGJEWkw3VDE4OUxwYjNxaG9hY0NRbk5qZkxadUliR0ZRV05nZ3J6clRUTVlSQW1kZEozYVl5WTJTbW5GZnFLZU9ZVk5BeGtEWUxvM2J3N1l2Ui1SUGlGZ3R6ZDZuQjJOaDVlUTNsZlBtWDFadDQ2VDQ2U1ZvSVZ2Q0NGVTdES0FYQU1DdHNyU2NVSHcyMnBJNElNZURWWGdqcXM3cWlBTmRlOFBsdm0yYw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:28:00+00:00",
-   "source": "China Press",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "c808becddf0942d5",
-   "title": "Polis tahan 20 individu disyaki salah guna dadah",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcm00ZndTV1h0WXcwQnhadHVsZVE0amt1NlVoQnEyMmlpOVVLLXVKWDExb3RpbkpBSEs5R25JVHpaM0RqSjVIdnFZWlRILTlMc3pFR0ZjODJGa0lVUnZRX1FINHFLdXh3RGZUYUJ5cUE4ZTA5QkNlRENDOTA2bzhab0N1eExkSHdLT3ZGZWNGbDZoSnlKd25oWnB4ZUo4Nk90ZFVNWXN5V0NfUdIBqgFBVV95cUxOcm00ZndTV1h0WXcwQnhadHVsZVE0amt1NlVoQnEyMmlpOVVLLXVKWDExb3RpbkpBSEs5R25JVHpaM0RqSjVIdnFZWlRILTlMc3pFR0ZjODJGa0lVUnZRX1FINHFLdXh3RGZUYUJ5cUE4ZTA5QkNlRENDOTA2bzhab0N1eExkSHdLT3ZGZWNGbDZoSnlKd25oWnB4ZUo4Nk90ZFVNWXN5V0NfUQ?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:27:53+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "0675e8f48955dbbe",
-   "title": "暖势力| 星洲网Sin Chew Daily Malaysia Latest News and Headlines",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQWJ5Ym83Q0t2RGdaMFFzb0FhaXZuLVh6R2h1TFNrdnZvenVFOUpZZFFaejFtalloWjFOTUV1WF95SUU1NjR0SGtXb3BWWnFncUJuRkdtOXFaeVFLYXBTak1pVlB2cjZoWE9WbzVINHE?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:25:57+00:00",
-   "source": "Sin Chew Daily",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "51b2c957c0be3436",
-   "title": "'Kita masih ada setahun, kenapa nak bubar Parlimen? - Anwar",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlhSdWFZY0dkWHlscXc2c1kxeFRXYjRoZjllTVBqdnFhOXpqajc0NEswLTBHUWR0d1pUM3RBaG0xdzAzQnQwNWx3NHNyWGhJb0pETHhXTTk0aHZiUEpTYUFja1hLQm5nQVFMQUxsYkhUTEdJX3NSNVRjNnA5TjFZVXhab3VnWHNHYlY4RFB3RzUyWkdxQzQ5dzZVZngxYzRvWUY3MzJua2VYWVJmcF9JM0hDRdIBuAFBVV95cUxOTHl6ajJ4ODl4TDBBUXYxN2F0Q0t1eS16b1RXUk5DY3dSZGRfOXJWSl9hN2drTlAyRUUzcXFIcE1YVWZlSko5YVJ5U0pFOVRZWkhmblF6MG4yWkxPV1NycC12bnpleFBRZllqZjhHSlprSVhzbEZSUkFsU3N3TkoxN2JrNV9yS0ZFQzdzVWlqLVN1LTVzbTFOdmRGa0hHMnQwQzNHaG5TbV9mVm8xUmdxNUIzOGsydzgy?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:25:12+00:00",
-   "source": "Berita Harian",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "ms",
-   "severity": "other"
-  },
-  {
-   "id": "0c8c9d77ac0b6487",
-   "title": "China says US should ‘cease threats of force’ against Cuba",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnA0bFNkZWJCYWpVRmRnR0J5cVBPQ0JDLUUtTWp3blJBd2w5NDBpc2J4QzNHc0RMU21LbjdwYS01TlJscW1qNFpQUFVURC1iQVYyOE5yZUhfZjRXT2pBcHhUdzhpaF9WdktvaDR2TVFxVm9BVU85aHRuUkZZYUVLVHFtc1ViOHlub29SLWNUNUNDSjFvOWR3eUdLNWFvUzlGREZvcmlBaE4?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:24:00+00:00",
-   "source": "The Straits Times",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "d1fed8b4c38f5327",
-   "title": "圣诞节也曾是禁忌？美国圣诞节的历史变迁",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wS1lVMHN2LXlrU2o2TURWc29TY0VScjMzQ1hrSl9UaUk3VGw0TW1UT0M2ajZ4ZlZoYXAxZGF2cVNXdFV5TW5MNzhILW80RC1kNlIzN0tEdU5iTl9PWVF6N0dJdmo4SHQ4cVkw?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:23:35+00:00",
-   "source": "Lianhe Zaobao",
-   "country": "SG",
-   "group": "non-gov",
-   "lang": "zh",
-   "severity": "other"
-  },
-  {
-   "id": "408766473f60ef02",
-   "title": "BERNAMA - Malaysian National News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TaE1BV3FEQXdHQ2thazBSTkM0THVVZXBsbi1PNnk3OHVqcmRMbnhneFJNbG9UaHBTa2tfQ2I2T0M?oc=5",
-   "snippet": "",
-   "published": "2026-12-25T08:22:28+00:00",
-   "source": "Bernama (state news agency)",
-   "country": "MY",
-   "group": "gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "ddef6725ed890daa",
-   "title": "Desire for power behind calls to dissolve Parliament, says Anwar",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/only-desire-to-seize-power-drives-calls-for-parliament-s-dissolution-says-anwar",
-   "snippet": "The prime minister says there is no reason to dissolve Parliament as the unity government retains the support of 126 MPs.",
-   "published": "2026-12-25T08:22:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
-   "severity": "other"
-  },
-  {
-   "id": "ece4d5ecd48eb2ad",
-   "title": "Anwar discusses peace process with Myanmar president by phone",
-   "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/anwar-discusses-peace-process-with-myanmar-president-by-phone",
-   "snippet": "The prime minister says constructive dialogue with Myanmar's leadership and all stakeholders is crucial, particularly in addressing security issues.",
-   "published": "2026-12-25T08:21:00+00:00",
-   "source": "Free Malaysia Today",
-   "country": "MY",
-   "group": "non-gov",
-   "lang": "en",
    "severity": "other"
   }
  ]
